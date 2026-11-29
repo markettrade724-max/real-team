@@ -1,13 +1,13 @@
 {
-  "runId": "2026-11-29T0935",
+  "runId": "2026-11-29T1353",
   "mode": "inventor",
   "success": false,
-  "timestamp": "2026-11-29T09:45:21.038Z",
-  "totalDuration": "600.0s",
+  "timestamp": "2026-11-29T13:53:43.814Z",
+  "totalDuration": "10ms",
   "budget": {
-    "total": 29,
+    "total": 40,
     "limit": 40,
-    "left": 11,
+    "left": 0,
     "keys": [
       {
         "key": "KEY_1",
@@ -20,12 +20,12 @@
       },
       {
         "key": "KEY_2",
-        "total": 9,
+        "total": 20,
         "limit": 20,
-        "left": 11,
+        "left": 0,
         "exhausted": false,
         "library": 0,
-        "agents": 9
+        "agents": 20
       }
     ]
   },
@@ -43,16 +43,10 @@
     "totalEpisodes": 54,
     "gamesDone": 1
   },
-  "agents": {
-    "invention": {
-      "success": false,
-      "duration": "600.0s",
-      "error": "Timeout after 600s"
-    }
-  },
+  "agents": {},
   "summary": {
-    "total": 1,
+    "total": 0,
     "passed": 0,
-    "failed": 1
+    "failed": 0
   }
 }
