@@ -1,0 +1,45 @@
+{
+  "name": "echo_of_self_annihilation",
+  "label": "Echo of Self-Annihilation",
+  "domain": "weapons",
+  "godotFeature": "GPUParticles3D, ShaderMaterial, Resource Management",
+  "poeticVision": "To feel the wrenching realization that survival demands the sacrifice of who you once were. Each shot echoes with the ghost of a fading memory, a desperate trade-off between life and self, leaving an irreplaceable void within Lyra.",
+  "usage": "This script, `echo_of_self_annihilation.gd`, should be attached to a Node3D in your scene (e.g., Lyra's weapon or character node) that will be responsible for firing the memory projectiles.\n\n**Prerequisites:**\n1.  **Create `memory_fragment.gd`:** Create a new GDScript file named `memory_fragment.gd` and paste the following code into it:\n\tgdscript\n\tclass_name MemoryFragment extends Resource\n\n\t@export var id: String = \"\"\n\t@export var kinetic_force: float = 1.0\n\t@export var spatial_distortion: float = 0.0\n\t@export var emotional_burst: Color = Color(1, 1, 1, 1)\n\t@export var description: String = \"A fading echo of who I was.\"\n\t\n2.  **Input Action:** For the test functionality, add an input action named `fire_echo_test` (e.g., mapped to a mouse click or keyboard key) in `Project -> Project Settings -> Input Map`.\n\n**Setup in Godot Editor:**\n1.  Attach `echo_of_self_annihilation.gd` to a `Node3D` (e.g., a `Spatial` node representing the weapon's muzzle).\n2.  (Optional) Create a `GPUParticles3D` scene with a pre-configured `ParticleProcessMaterial` and `draw_pass` (e.g., a `QuadMesh`). Drag this scene into the `Projectile Scene` slot in the Inspector for the `EchoOfSelfAnnihilation` node. If left empty, a default particle system will be created programmatically.\n3.  Set `Projectile Speed` and `Projectile Lifetime` as desired.\n4.  Set `Identity Integrity Node Path` to the NodePath of a node that manages Lyra's overall identity and can handle the `on_memory_sacrificed(memory_fragment: MemoryFragment)` method (e.g., Lyra's main character script or a dedicated game manager).\n\n**How to use in code:**\nCall the `fire_echo()` method, passing a `MemoryFragment` instance and the `Transform3D` from which the projectile should be spawned (e.g., the weapon's global transform).\n\ngdscript\n# Example of firing an echo from another script (e.g., Lyra's character controller)\n@onready var echo_weapon = $\"Path/To/EchoOfSelfAnnihilationNode\"\n\nfunc _process(delta: float) -> void:\n\tif Input.is_action_just_pressed(\"fire_ability\"):\n\t\tvar current_memory = get_random_memory_from_inventory() # Your game's logic to select a memory\n\t\tif current_memory:\n\t\t\techo_weapon.fire_echo(current_memory, global_transform) # Pass Lyra's current transform\n\n\nWhen `fire_echo()` is called:\n-   A `GPUParticles3D` projectile is created at the `spawn_transform`.\n-   Its visual appearance is modified by a `ShaderMaterial` that applies deterioration and color based on the sacrificed `MemoryFragment`.\n-   The `MemoryFragment` is conceptually removed from Lyra's identity, and a placeholder message is printed. If an `identity_integrity_node_path` is set, it attempts to call `on_memory_sacrificed` on that node.",
+  "parameters": [
+    {
+      "name": "projectile_scene",
+      "type": "PackedScene",
+      "default": "null",
+      "description": "Optional: A pre-configured GPUParticles3D PackedScene to instantiate for projectiles. If null, a default particle system is created programmatically."
+    },
+    {
+      "name": "projectile_speed",
+      "type": "float",
+      "default": "50.0",
+      "description": "The base speed of the projectile. This is multiplied by the MemoryFragment's kinetic_force."
+    },
+    {
+      "name": "projectile_lifetime",
+      "type": "float",
+      "default": "2.0",
+      "description": "The duration (in seconds) the projectile particles will exist before being freed."
+    },
+    {
+      "name": "identity_integrity_node_path",
+      "type": "NodePath",
+      "default": "null",
+      "description": "The NodePath to a node responsible for managing Lyra's identity integrity. This node should have an 'on_memory_sacrificed(memory_fragment: MemoryFragment)' method."
+    }
+  ],
+  "dependencies": [
+    "memory_fragment.gd (custom Resource script)",
+    "GPUParticles3D (node)",
+    "ParticleProcessMaterial (resource)",
+    "ShaderMaterial (resource)",
+    "QuadMesh (resource, for default particles)"
+  ],
+  "verdict": "A brilliant, agonizing fusion of combat and self-sacrifice, where every shot fired tears a piece from the soul, leaving an unforgettable echo of what was lost.",
+  "impact": "This mechanic will force players into agonizing, high-stakes decisions, making every combat encounter a desperate trade-off between physical survival and the erosion of Lyra's very identity. The visual representation of fading memories as projectiles will constantly remind the player of the irreversible cost, creating a profound sense of grief and urgency that permeates every action. It transforms resource management into a deeply personal and emotionally resonant struggle for self-preservation.",
+  "score": 93,
+  "inventedAt": "2026-11-29T09:46:57.262Z"
+}

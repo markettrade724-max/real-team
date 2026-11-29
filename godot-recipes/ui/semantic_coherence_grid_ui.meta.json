@@ -1,0 +1,52 @@
+{
+  "name": "semantic_coherence_grid_ui",
+  "label": "The Scrambled Lexicon",
+  "domain": "ui",
+  "godotFeature": "TextServer, Control nodes with ShaderMaterial, GDScript, AnimationPlayer",
+  "poeticVision": "You will feel the creeping horror of meaning dissolving. Your very understanding of the world, your sense of self, will fray and fragment on screen. Words you rely on will scramble, disappear, or be replaced by chilling whispers from the Silence, making every decision a desperate attempt to grasp fading reality.",
+  "usage": "Attach this `semantic_coherence_grid_ui.gd` script to a `Control` node in your Godot scene. This script will automatically create a `GridContainer` and `AnimationPlayer` as children. It initializes a grid of `Label` nodes, each representing a conceptual keyword. Each `Label` is assigned a unique `ShaderMaterial` instance, allowing for individual visual corruption effects. To corrupt or restore a keyword, call `corrupt_keyword(\"KeywordName\", KeywordState.CORRUPTED)` or `restore_keyword(\"KeywordName\")` from another script, referencing this `Control` node. The `keyword_state_changed` signal can be used by other game systems to react to changes in Lyra's understanding, for example, disabling abilities if 'Purpose' is dissolved or making certain UI elements unintelligible if 'Threat' is corrupted. The `initial_keywords`, `corruption_color`, `default_glitch_speed`, `default_whisper_prefix`, and `animation_duration` parameters can be adjusted in the editor.",
+  "parameters": [
+    {
+      "name": "initial_keywords",
+      "type": "PackedStringArray",
+      "default": "[\"Mother\", \"Home\", \"Purpose\", \"Threat\", \"Lyra\", \"Memory\"]",
+      "description": "Initial set of conceptual keywords to display in the lexicon grid."
+    },
+    {
+      "name": "corruption_color",
+      "type": "Color",
+      "default": "Color.RED",
+      "description": "The base color used for visual corruption effects on the keywords."
+    },
+    {
+      "name": "default_glitch_speed",
+      "type": "float",
+      "default": "2.0",
+      "description": "The base speed for the glitch and distortion animations applied to corrupted keywords."
+    },
+    {
+      "name": "default_whisper_prefix",
+      "type": "String",
+      "default": "\"S_>\"",
+      "description": "A prefix added to keywords when they are replaced by a 'Silence Whisper' text."
+    },
+    {
+      "name": "animation_duration",
+      "type": "float",
+      "default": "0.5",
+      "description": "The duration in seconds for the visual state transition animations (e.g., normal to corrupted)."
+    }
+  ],
+  "dependencies": [
+    "Control",
+    "GridContainer",
+    "Label",
+    "AnimationPlayer",
+    "Shader",
+    "ShaderMaterial"
+  ],
+  "verdict": "The Scrambled Lexicon masterfully weaves the terror of cognitive decay into the very fabric of the player's perception, making the battle for identity a visceral, on-screen reality.",
+  "impact": "This invention will profoundly deepen the player's immersion into Lyra's struggle against forgetting, transforming the UI from a mere display into a dynamic, hostile landscape reflecting her fractured mind. Every glance at the lexicon will reinforce the creeping dread of the Silence, forcing players to confront the tangible cost of memory loss and making every decision a desperate fight for cognitive clarity.",
+  "score": 95,
+  "inventedAt": "2026-11-29T09:44:33.500Z"
+}

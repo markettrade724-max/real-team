@@ -1,0 +1,45 @@
+{
+  "name": "perceptual_mnemonic_bleed",
+  "label": "The Bleed of Forgotten Sight",
+  "domain": "shaders",
+  "godotFeature": "Screen-space CanvasItem/Spatial shaders with custom sampler2D uniforms and procedural noise",
+  "poeticVision": "The player experiences reality as a flickering canvas where parts of the environment momentarily 'forget' what they are, bleeding through fragments of lost, unrelated memories or raw, un-remembered data. This isn't just distortion; it's a visual 'mis-recollection' by the world itself, showing glimpses of what was, what might have been, or the sheer void of forgotten self, directly superimposed onto the immediate, perilous present. It's the terror of seeing your own mind unravel the world, actively replacing the real with the phantom, forcing a constant re-evaluation of what is truly there.",
+  "usage": "To use this shader for a full-screen post-processing effect in Godot 4.6.2:\n1. Create a new `ShaderMaterial` resource (e.g., `res://materials/bleed_material.tres`).\n2. Assign this `perceptual_mnemonic_bleed.gdshader` file to the `Shader` property of the `ShaderMaterial`.\n3. Create a `CanvasLayer` node in your scene (e.g., named `PostProcessLayer`). Set its `Layer` property to a high value (e.g., 100) to ensure it renders on top of everything else.\n4. As a child of the `CanvasLayer`, add a `TextureRect` node. Set its `Layout` to `Full Rect` to make it cover the entire viewport.\n5. Assign the `ShaderMaterial` created in step 1 to the `Material` property of the `TextureRect`.\n6. In the `ShaderMaterial` inspector, assign a `Texture2D` resource to the `memory_atlas` uniform. This texture should contain abstract patterns, fragmented images, or raw data that represents the 'lost memories'.\n7. You can dynamically control the `memory_integrity`, `trauma_level`, `bleed_speed`, and `bleed_intensity` uniforms from a GDScript by accessing the `material` property of the `TextureRect` (e.g., `get_node(\"PostProcessLayer/TextureRect\").material.set_shader_parameter(\"memory_integrity\", lyra_memory_state)`).",
+  "parameters": [
+    {
+      "name": "memory_atlas",
+      "type": "sampler2D",
+      "default": "null",
+      "description": "A texture containing abstract patterns, fragmented images, or raw data to be 'bled' onto the screen, representing lost memories."
+    },
+    {
+      "name": "memory_integrity",
+      "type": "float",
+      "default": "1.0",
+      "description": "Represents Lyra's current memory state. A value of 1.0 means perfect memory (minimal bleed), 0.0 means fully forgotten (maximum bleed)."
+    },
+    {
+      "name": "trauma_level",
+      "type": "float",
+      "default": "0.0",
+      "description": "Represents recent trauma experienced by Lyra. A value of 0.0 means no trauma, 1.0 means high trauma, increasing the intensity and frequency of the bleed effect."
+    },
+    {
+      "name": "bleed_speed",
+      "type": "float",
+      "default": "1.0",
+      "description": "Controls the speed at which the memory fragments flicker and shift across the screen."
+    },
+    {
+      "name": "bleed_intensity",
+      "type": "float",
+      "default": "0.5",
+      "description": "Determines the maximum opacity or strength of the memory bleed effect when it occurs. A higher value makes the fragments more visible."
+    }
+  ],
+  "dependencies": [],
+  "verdict": "The world itself weeps forgotten truths, painting Lyra's unraveling mind onto the very fabric of reality, a genius stroke of visual terror.",
+  "impact": "This mechanic will fundamentally alter the player's perception of the game world, transforming it into a dynamic, unreliable canvas that mirrors Lyra's disintegrating identity. It will force constant vigilance and re-evaluation, blurring the lines between reality and phantom memory, thereby deepening the sense of psychological tension and the profound grief of self-loss. Every visual 'mis-recollection' becomes a direct, visceral reminder of Lyra's struggle against forgetting, making the environment an active antagonist and a constant source of narrative information.",
+  "score": 92,
+  "inventedAt": "2026-11-29T09:40:49.109Z"
+}

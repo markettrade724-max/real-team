@@ -1,0 +1,30 @@
+{
+  "name": "mnemic_identity_mirror_stalker",
+  "label": "The Echo-Mirror Hunter",
+  "domain": "ai",
+  "godotFeature": "Custom Resource types for Memory Fragments, signal-driven BehaviorTree (or Utility AI) adaptation, and Shader-based visual distortions for mirrored memories.",
+  "poeticVision": "The horrifying realization that every piece of your past you reclaim becomes a weapon in the hands of your pursuers. This entity learns your deepest vulnerabilities, your former strategies, your lost loved ones, and uses them to create illusions, traps, or even counter your every move. It's not just a hunter; it's a distorted reflection of who you *were*, eroding who you *are*. You feel the constant dread that your pursuit of self-knowledge is actively feeding the beast meant to erase you.",
+  "usage": "This script defines the 'MnemicIdentityMirrorStalker' which adapts its behavior based on Lyra's collected and lost memories. To use it:\n\n1.  **Create GlobalSignals Autoload:** Create a new GDScript file named `global_signals.gd` (e.g., in `res://scripts/global_signals.gd`) with the following content:\n    gdscript\n    extends Node\n\n    signal memory_collected(fragment: Resource)\n    signal memory_lost(fragment: Resource)\n    \n    Then, go to Project -> Project Settings -> Autoload tab, add `global_signals.gd` and name it `GlobalSignals`.\n\n2.  **Create MemoryFragment Resources:** In the Godot editor, right-click in the FileSystem dock -> New -> Resource. Select `MemoryFragment` (it will appear as an option because it's an inner class of `MnemicIdentityMirrorStalker` with `class_name`). Save these resources (e.g., `res://memories/combat_skill.tres`). Set their `trait_type` (e.g., \"CombatSkill\") and `trait_value` (e.g., \"SwordMastery\").\n\n3.  **Create Illusion Scene:** Design a `PackedScene` (e.g., `res://scenes/illusion.tscn`) that will be instantiated by the stalker as an illusion. This scene could contain a `MeshInstance3D` with the `mirror_distortion_shader.gdshader` applied.\n\n4.  **Create Mirror Distortion Shader:** Create a new `ShaderMaterial` and assign a new `Shader` to it. Save the shader as `mirror_distortion_shader.gdshader` with the following GLSL code:\n    glsl\n    shader_type spatial;\n    render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_lambert, specular_schlick_ggx;\n\n    uniform sampler2D texture_albedo: hint_albedo;\n    uniform vec4 albedo : source_color = vec4(1.0);\n    uniform float distortion_strength: hint_range(0.0, 1.0) = 0.1;\n    uniform float distortion_speed: hint_range(0.0, 10.0) = 1.0;\n    uniform float noise_scale: hint_range(0.1, 10.0) = 1.0;\n\n    float rand(vec2 co) {\n        return fract(sin(dot(co.xy, vec2(12.9898, 78.233))) * 43758.5453);\n    }\n\n    float noise(vec2 p) {\n        vec2 ip = floor(p);\n        vec2 fp = fract(p);\n        fp = fp * fp * (3.0 - 2.0 * fp);\n        return mix(mix(rand(ip), rand(ip + vec2(1.0, 0.0)), fp.x), \n                   mix(rand(ip + vec2(0.0, 1.0)), rand(ip + vec2(1.0, 1.0)), fp.x), fp.y);\n    }\n\n    void fragment() {\n    \tvec2 base_uv = UV;\n    \tfloat time_offset = TIME * distortion_speed;\n\n    \tvec2 distortion_uv = base_uv + vec2(\n    \t\tnoise(base_uv * noise_scale + time_offset) - 0.5,\n    \t\tnoise(base_uv * noise_scale * 1.1 + time_offset * 0.8) - 0.5\n    \t) * distortion_strength;\n\n    \tvec4 albedo_tex = texture(texture_albedo, distortion_uv);\n    \tALBEDO = albedo.rgb * albedo_tex.rgb;\n    \tALPHA = albedo.a * albedo_tex.a;\n    }\n    \n    Apply this `ShaderMaterial` as an override material to the `MeshInstance3D` of the stalker itself and to any illusion meshes.\n\n5.  **Integrate Stalker:** Add a `MnemicIdentityMirrorStalker` node to your scene. Assign its `mesh_to_distort` property to the `MeshInstance3D` child of the stalker that should show distortion. Assign its `illusion_scene` property to your created `illusion.tscn`.\n\n6.  **Trigger Memory Events:** In your game logic (e.g., when Lyra picks up a memory shard), emit the `memory_collected` signal:\n    `GlobalSignals.memory_collected.emit(your_memory_fragment_resource)`\n    Similarly, for memory loss:\n    `GlobalSignals.memory_lost.emit(your_memory_fragment_resource)`\n\nThe stalker will automatically update its internal `knowledge_base` and adapt its behavior and visual distortion.",
+  "parameters": [
+    {
+      "name": "mesh_to_distort",
+      "type": "MeshInstance3D",
+      "default": "null",
+      "description": "The MeshInstance3D node on the stalker that will display visual distortion based on learned memories. Requires a ShaderMaterial with the mirror_distortion_shader.gdshader applied as an override."
+    },
+    {
+      "name": "illusion_scene",
+      "type": "PackedScene",
+      "default": "null",
+      "description": "A PackedScene that the stalker can instantiate as an illusion to exploit Lyra's personal attachments. This scene should ideally use the mirror_distortion_shader.gdshader for visual consistency."
+    }
+  ],
+  "dependencies": [
+    "global_signals.gd (Autoload singleton with 'memory_collected' and 'memory_lost' signals)",
+    "mirror_distortion_shader.gdshader (Shader for visual distortion effects, applied to stalker's mesh and illusions)"
+  ],
+  "verdict": "A chilling reflection of self-loss, this hunter weaponizes identity against its very seeker, forging an unforgettable and deeply personal struggle for survival.",
+  "impact": "This invention transforms the core pursuit of identity into a terrifying double-edged sword. Players will experience profound dread as every recovered memory, every piece of their past, actively empowers their relentless pursuer. It creates a deeply personal and psychological battle, forcing players to constantly weigh the cost of self-knowledge against immediate survival. The evolving nature of the hunter ensures dynamic encounters, making every chase a unique and unforgettable struggle against a distorted reflection of oneself.",
+  "score": 95,
+  "inventedAt": "2026-11-29T09:42:02.409Z"
+}

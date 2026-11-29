@@ -1,0 +1,59 @@
+{
+  "name": "mnemonic_gravitas_fluctuation",
+  "label": "Ephemeral Gravitas: Echoes of Self",
+  "domain": "movement",
+  "godotFeature": "CharacterBody3D properties (gravity_scale, linear_damp, custom force resistance) manipulated dynamically in _physics_process.",
+  "poeticVision": "The player will experience the terrifying fragility of their own existence. As Lyra's memories fade, her physical being grows lighter, almost ethereal. Movement becomes more agile but dangerously ungrounded; she slides further, jumps higher but with less control, and is easily thrown by the Silence's attacks or the tremors of a crumbling memory-world. Recovering a memory shard brings a tangible, weighty return of self, a momentary grounding force that allows her to resist being flung into the void, to push through crumbling obstacles, and to feel, momentarily, truly real again. The constant shift in her physical gravitas will make the world feel different underfoot, reflecting the ebb and flow of her identity.",
+  "usage": "Attach this script to Lyra's CharacterBody3D node. Configure the min/max gravity, damp, and knockback multipliers in the Inspector to fine-tune the physical feel. Call `_on_memory_shard_recovered(amount)` when Lyra successfully recovers a memory fragment to increase her identity cohesion. Call `_on_memory_lost(amount)` when Lyra loses a memory (e.g., due to a Silence attack or failing a challenge) to decrease her cohesion. Call `apply_external_force(force_vector)` when Lyra is hit by an enemy or affected by an environmental hazard to apply a force whose impact is scaled by her current identity cohesion.",
+  "parameters": [
+    {
+      "name": "identity_cohesion",
+      "type": "float",
+      "default": "100.0",
+      "description": "Current identity cohesion (0-100). Directly influences gravity, linear damp, and resistance to external forces. Higher values mean more grounded and stable."
+    },
+    {
+      "name": "min_gravity_scale",
+      "type": "float",
+      "default": "0.1",
+      "description": "The gravity_scale applied to Lyra when her identity_cohesion is 0 (most ethereal)."
+    },
+    {
+      "name": "max_gravity_scale",
+      "type": "float",
+      "default": "1.0",
+      "description": "The gravity_scale applied to Lyra when her identity_cohesion is 100 (most grounded, typically default CharacterBody3D gravity)."
+    },
+    {
+      "name": "min_linear_damp",
+      "type": "float",
+      "default": "0.1",
+      "description": "The linear_damp applied to Lyra when her identity_cohesion is 0 (least air resistance/friction, slides further)."
+    },
+    {
+      "name": "max_linear_damp",
+      "type": "float",
+      "default": "0.5",
+      "description": "The linear_damp applied to Lyra when her identity_cohesion is 100 (most air resistance/friction, stops faster)."
+    },
+    {
+      "name": "min_knockback_multiplier",
+      "type": "float",
+      "default": "0.5",
+      "description": "The multiplier applied to external forces when Lyra's identity_cohesion is 100 (less knockback)."
+    },
+    {
+      "name": "max_knockback_multiplier",
+      "type": "float",
+      "default": "3.0",
+      "description": "The multiplier applied to external forces when Lyra's identity_cohesion is 0 (more knockback)."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D"
+  ],
+  "verdict": "Lyra's very being becomes a fragile echo, her gravitas a shifting testament to the weight of a vanishing self.",
+  "impact": "This mechanic will fundamentally alter how players perceive and interact with Lyra's world. Every jump, every encounter with a hunter, every crumbling platform will be a direct, physical manifestation of her fading or returning identity. It transforms the abstract concept of self-loss into a tangible, constantly shifting challenge, forcing players to adapt their movement and combat strategies on the fly. The feeling of being dangerously ungrounded or momentarily weighted will create a profound emotional connection to Lyra's struggle for self, making the player viscerally feel the 'grief of self-loss' and the 'adrenaline of survival' simultaneously.",
+  "score": 92,
+  "inventedAt": "2026-11-29T09:37:23.158Z"
+}

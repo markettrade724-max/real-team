@@ -1,0 +1,53 @@
+{
+  "name": "mnemonic_semantic_coherence_shader",
+  "label": "Perceptual Paradox Weave",
+  "domain": "Visuals & Effects",
+  "godotFeature": "Spatial Shader, Vertex Displacement, Custom Data Textures",
+  "poeticVision": "The world ceases to hold its form, not just crumbling, but actively betraying your perception. A solid wall might visually ripple into an illusory gap, a stable floor might twist into a dizzying void, or an exit might visually reconfigure into an impassable dead-end, only for its true nature to flicker into existence as memory briefly reasserts itself. It’s the terror of the environment lying to your eyes, blurring the line between reality and the unraveling of your own mind, making every physical obstacle a psychological gauntlet.",
+  "usage": "This shader is designed to be applied to a MeshInstance3D in Godot. Create a new ShaderMaterial resource for your mesh, assign this .gdshader file to it, and then set the 'noise_texture' uniform to a grayscale noise texture (e.g., a Perlin noise texture). Adjust 'coherence_strength' (from 1.0 for normal to 0.0 for full paradox), 'paradox_intensity', 'distortion_speed', and 'distortion_scale' to achieve the desired visual effect of the environment unraveling. Lower 'coherence_strength' will cause more aggressive vertex displacement and visual inconsistencies, simulating the environment betraying perception and memory loss.",
+  "parameters": [
+    {
+      "name": "coherence_strength",
+      "type": "float",
+      "default": "1.0",
+      "description": "Controls the overall memory coherence. 1.0 means full coherence (no distortion), 0.0 means no coherence (maximum distortion and unraveling)."
+    },
+    {
+      "name": "paradox_intensity",
+      "type": "float",
+      "default": "2.0",
+      "description": "The overall strength of the visual distortion and vertex displacement."
+    },
+    {
+      "name": "distortion_speed",
+      "type": "float",
+      "default": "1.0",
+      "description": "The speed at which the distortion and visual inconsistencies animate over time."
+    },
+    {
+      "name": "distortion_scale",
+      "type": "float",
+      "default": "2.0",
+      "description": "The scale of the noise pattern used for vertex displacement, affecting the size of the ripples/shifts."
+    },
+    {
+      "name": "base_color",
+      "type": "vec4",
+      "default": "vec4(1.0, 1.0, 1.0, 1.0)",
+      "description": "The base color of the material when coherence is high."
+    },
+    {
+      "name": "noise_texture",
+      "type": "sampler2D",
+      "default": "null",
+      "description": "A grayscale texture (e.g., Perlin noise) used to generate the patterns for vertex displacement and visual inconsistencies."
+    }
+  ],
+  "dependencies": [
+    "A Texture2D resource for the 'noise_texture' uniform."
+  ],
+  "verdict": "The world itself becomes a treacherous mirror, reflecting the fracturing mind within, where every step is a gamble against the lies of perception.",
+  "impact": "This invention will fundamentally transform the player's perception of the game world, turning the environment into an active, deceptive antagonist. It will induce a constant state of paranoia and uncertainty, forcing players to question every visual cue and rely on intuition or fragmented memory to navigate. This deepens the psychological horror of Lyra's identity loss, making the very fabric of the world a visceral manifestation of her unraveling mind, where every physical obstacle is also a psychological gauntlet.",
+  "score": 85,
+  "inventedAt": "2026-11-29T09:38:24.279Z"
+}

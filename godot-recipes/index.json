@@ -1,5 +1,532 @@
 [
   {
+    "name": "mnemonic_structural_echoes",
+    "label": "Ghost Architectures",
+    "domain": "Time & Memory",
+    "godotFeature": "Godot Physics Engine (RigidBody3D, StaticBody3D), ShaderMaterial, Tween, VisibilityNotifier3D",
+    "poeticVision": "The player feels the crushing weight of a past reality trying to reassert itself, or the fleeting hope of a stable memory that might allow passage. It's the anxiety of balancing on the edge of what *was* versus what *is*, knowing that any 'solid' ground is merely a hallucination that might vanish underfoot, or that a 'collapsed' path might briefly reform, requiring precise timing. The very architecture of memory is treacherous, becoming a dynamic ally or enemy that Lyra must exploit to survive while it dissolves around her.",
+    "usage": "1. Create a new StaticBody3D scene. Name it appropriately (e.g., 'MemoryEcho').\n2. Attach this GDScript file ('mnemonic_structural_echoes.gd') to the StaticBody3D node.\n3. Add a MeshInstance3D child to the StaticBody3D. Name it 'MeshInstance3D'. Assign a Mesh (e.g., BoxMesh) to it.\n4. Create a new ShaderMaterial for the MeshInstance3D. Load the 'mnemonic_structural_echoes.gdshader' (provided separately) into this ShaderMaterial.\n5. Add a CollisionShape3D child to the StaticBody3D. Name it 'CollisionShape3D'. Assign a Shape (e.g., BoxShape3D) that matches the Mesh.\n6. Add a VisibilityNotifier3D child to the StaticBody3D. Name it 'VisibilityNotifier3D'. Adjust its AABB to encompass the object.\n7. Add a Tween child to the StaticBody3D. Name it 'Tween'.\n8. Configure the 'initial_coherence', 'decay_rate', 'transition_duration', 'solid_collision_layer', and 'ethereal_collision_layer' properties in the Inspector for the StaticBody3D node.\n9. Ensure your player or other interacting bodies have their collision masks set to interact with the 'solid_collision_layer' when the echo is solid.",
+    "parameters": [
+      {
+        "name": "initial_coherence",
+        "type": "float",
+        "default": "1.0",
+        "description": "Initial memory coherence, affecting starting solidity and visual state. Ranges from 0.0 (fully ethereal) to 1.0 (fully solid)."
+      },
+      {
+        "name": "decay_rate",
+        "type": "float",
+        "default": "0.05",
+        "description": "Rate at which memory coherence decays per second when the object is visible to the player."
+      },
+      {
+        "name": "transition_duration",
+        "type": "float",
+        "default": "0.5",
+        "description": "Duration (in seconds) of the visual and collision state transitions when coherence changes."
+      },
+      {
+        "name": "solid_collision_layer",
+        "type": "int",
+        "default": "1",
+        "description": "The collision layer this object will occupy when its memory coherence makes it solid. It will also mask this layer, colliding with objects on it."
+      },
+      {
+        "name": "ethereal_collision_layer",
+        "type": "int",
+        "default": "2",
+        "description": "The collision layer this object will occupy when its memory coherence makes it ethereal. It will mask no layers, effectively becoming non-collidable."
+      }
+    ],
+    "dependencies": [
+      "StaticBody3D",
+      "MeshInstance3D",
+      "CollisionShape3D",
+      "VisibilityNotifier3D",
+      "Tween",
+      "mnemonic_structural_echoes.gdshader"
+    ],
+    "verdict": "In the crumbling theatre of memory, every step is a gamble against oblivion, where the very stage beneath Lyra's feet dissolves into the echoes of what once was.",
+    "impact": "The player will experience constant environmental instability, transforming every path into a treacherous gamble. This mechanic forces split-second decisions, precise movement, and a perpetual awareness of the dissolving world, amplifying the game's core themes of memory loss and urgent survival. It ensures that the environment is never a static backdrop but an active, dynamic threat and a potential, fleeting ally.",
+    "score": 85,
+    "inventedAt": "2026-11-29T09:48:51.713Z"
+  },
+  {
+    "name": "echo_of_self_annihilation",
+    "label": "Echo of Self-Annihilation",
+    "domain": "weapons",
+    "godotFeature": "GPUParticles3D, ShaderMaterial, Resource Management",
+    "poeticVision": "To feel the wrenching realization that survival demands the sacrifice of who you once were. Each shot echoes with the ghost of a fading memory, a desperate trade-off between life and self, leaving an irreplaceable void within Lyra.",
+    "usage": "This script, `echo_of_self_annihilation.gd`, should be attached to a Node3D in your scene (e.g., Lyra's weapon or character node) that will be responsible for firing the memory projectiles.\n\n**Prerequisites:**\n1.  **Create `memory_fragment.gd`:** Create a new GDScript file named `memory_fragment.gd` and paste the following code into it:\n\tgdscript\n\tclass_name MemoryFragment extends Resource\n\n\t@export var id: String = \"\"\n\t@export var kinetic_force: float = 1.0\n\t@export var spatial_distortion: float = 0.0\n\t@export var emotional_burst: Color = Color(1, 1, 1, 1)\n\t@export var description: String = \"A fading echo of who I was.\"\n\t\n2.  **Input Action:** For the test functionality, add an input action named `fire_echo_test` (e.g., mapped to a mouse click or keyboard key) in `Project -> Project Settings -> Input Map`.\n\n**Setup in Godot Editor:**\n1.  Attach `echo_of_self_annihilation.gd` to a `Node3D` (e.g., a `Spatial` node representing the weapon's muzzle).\n2.  (Optional) Create a `GPUParticles3D` scene with a pre-configured `ParticleProcessMaterial` and `draw_pass` (e.g., a `QuadMesh`). Drag this scene into the `Projectile Scene` slot in the Inspector for the `EchoOfSelfAnnihilation` node. If left empty, a default particle system will be created programmatically.\n3.  Set `Projectile Speed` and `Projectile Lifetime` as desired.\n4.  Set `Identity Integrity Node Path` to the NodePath of a node that manages Lyra's overall identity and can handle the `on_memory_sacrificed(memory_fragment: MemoryFragment)` method (e.g., Lyra's main character script or a dedicated game manager).\n\n**How to use in code:**\nCall the `fire_echo()` method, passing a `MemoryFragment` instance and the `Transform3D` from which the projectile should be spawned (e.g., the weapon's global transform).\n\ngdscript\n# Example of firing an echo from another script (e.g., Lyra's character controller)\n@onready var echo_weapon = $\"Path/To/EchoOfSelfAnnihilationNode\"\n\nfunc _process(delta: float) -> void:\n\tif Input.is_action_just_pressed(\"fire_ability\"):\n\t\tvar current_memory = get_random_memory_from_inventory() # Your game's logic to select a memory\n\t\tif current_memory:\n\t\t\techo_weapon.fire_echo(current_memory, global_transform) # Pass Lyra's current transform\n\n\nWhen `fire_echo()` is called:\n-   A `GPUParticles3D` projectile is created at the `spawn_transform`.\n-   Its visual appearance is modified by a `ShaderMaterial` that applies deterioration and color based on the sacrificed `MemoryFragment`.\n-   The `MemoryFragment` is conceptually removed from Lyra's identity, and a placeholder message is printed. If an `identity_integrity_node_path` is set, it attempts to call `on_memory_sacrificed` on that node.",
+    "parameters": [
+      {
+        "name": "projectile_scene",
+        "type": "PackedScene",
+        "default": "null",
+        "description": "Optional: A pre-configured GPUParticles3D PackedScene to instantiate for projectiles. If null, a default particle system is created programmatically."
+      },
+      {
+        "name": "projectile_speed",
+        "type": "float",
+        "default": "50.0",
+        "description": "The base speed of the projectile. This is multiplied by the MemoryFragment's kinetic_force."
+      },
+      {
+        "name": "projectile_lifetime",
+        "type": "float",
+        "default": "2.0",
+        "description": "The duration (in seconds) the projectile particles will exist before being freed."
+      },
+      {
+        "name": "identity_integrity_node_path",
+        "type": "NodePath",
+        "default": "null",
+        "description": "The NodePath to a node responsible for managing Lyra's identity integrity. This node should have an 'on_memory_sacrificed(memory_fragment: MemoryFragment)' method."
+      }
+    ],
+    "dependencies": [
+      "memory_fragment.gd (custom Resource script)",
+      "GPUParticles3D (node)",
+      "ParticleProcessMaterial (resource)",
+      "ShaderMaterial (resource)",
+      "QuadMesh (resource, for default particles)"
+    ],
+    "verdict": "A brilliant, agonizing fusion of combat and self-sacrifice, where every shot fired tears a piece from the soul, leaving an unforgettable echo of what was lost.",
+    "impact": "This mechanic will force players into agonizing, high-stakes decisions, making every combat encounter a desperate trade-off between physical survival and the erosion of Lyra's very identity. The visual representation of fading memories as projectiles will constantly remind the player of the irreversible cost, creating a profound sense of grief and urgency that permeates every action. It transforms resource management into a deeply personal and emotionally resonant struggle for self-preservation.",
+    "score": 93,
+    "inventedAt": "2026-11-29T09:46:57.262Z"
+  },
+  {
+    "name": "mnemonic_structural_desynthesis",
+    "label": "The Architecture of Forgetting",
+    "domain": "world",
+    "godotFeature": "PhysicsServer3D for dynamic collision and structural integrity manipulation, ShaderMaterial for visual state transitions, AnimationPlayer for collapse/reconstruction.",
+    "poeticVision": "The player will experience profound destabilization as the very ground beneath them, the walls enclosing them, and the pathways ahead physically desynchronize and vanish, or become treacherous, mirroring Lyra's internal loss of self. Each architectural rupture is a visceral reminder of a memory unravelling, forcing split-second decisions not just about navigation but about what identity fragments are critically holding the world together. There's a constant, terrifying question: \"If I lose *this* memory, will the path ahead simply cease to exist?\"",
+    "usage": "Attach this script to a Node3D that acts as a container for an architectural piece. This Node3D should have a MeshInstance3D, a StaticBody3D, and optionally an AnimationPlayer as direct children. Configure the 'memory_tag' to associate this piece with a specific memory. A central 'Memory Manager' (not provided in this recipe) would then call the 'desynthesize()' or 'resynthesize()' methods on instances of this script when the corresponding memory is lost or recovered. The MeshInstance3D should use a ShaderMaterial with a shader that exposes a float uniform named 'desynthesis_factor' (or whatever 'desynthesis_shader_param' is set to) to control the visual transition.",
+    "parameters": [
+      {
+        "name": "memory_tag",
+        "type": "String",
+        "default": "default_memory",
+        "description": "Unique identifier for the memory associated with this architectural piece."
+      },
+      {
+        "name": "initial_state_coherent",
+        "type": "bool",
+        "default": "true",
+        "description": "If true, the piece starts in a solid, coherent state. Otherwise, it starts desynthesized."
+      },
+      {
+        "name": "coherent_collision_layer",
+        "type": "int",
+        "default": "1",
+        "description": "Collision layer when the piece is coherent."
+      },
+      {
+        "name": "coherent_collision_mask",
+        "type": "int",
+        "default": "1",
+        "description": "Collision mask when the piece is coherent."
+      },
+      {
+        "name": "desynthesized_collision_layer",
+        "type": "int",
+        "default": "0",
+        "description": "Collision layer when the piece is desynthesized (e.g., 0 to disable collision)."
+      },
+      {
+        "name": "desynthesized_collision_mask",
+        "type": "int",
+        "default": "0",
+        "description": "Collision mask when the piece is desynthesized (e.g., 0 to disable collision)."
+      },
+      {
+        "name": "desynthesized_body_mode",
+        "type": "PhysicsServer3D.BodyMode",
+        "default": "PhysicsServer3D.BODY_MODE_STATIC",
+        "description": "Physics body mode when desynthesized (e.g., STATIC for vanishing, RIGID for collapsing)."
+      },
+      {
+        "name": "desynthesis_duration",
+        "type": "float",
+        "default": "0.5",
+        "description": "Duration of the visual desynthesis/resynthesis animation in seconds."
+      },
+      {
+        "name": "desynthesis_shader_param",
+        "type": "String",
+        "default": "desynthesis_factor",
+        "description": "Name of the shader uniform parameter controlling the desynthesis effect."
+      },
+      {
+        "name": "animation_collapse_name",
+        "type": "String",
+        "default": "collapse",
+        "description": "Name of the AnimationPlayer animation to play when desynthesizing."
+      },
+      {
+        "name": "animation_reconstruct_name",
+        "type": "String",
+        "default": "reconstruct",
+        "description": "Name of the AnimationPlayer animation to play when resynthesizing."
+      }
+    ],
+    "dependencies": [
+      "MeshInstance3D (child node)",
+      "StaticBody3D (child node)",
+      "AnimationPlayer (child node, optional)",
+      "ShaderMaterial (applied to MeshInstance3D, using mnemonic_structural_desynthesis.gdshader)"
+    ],
+    "verdict": "A brilliant mechanism that transmutes the abstract agony of self-loss into the visceral, crumbling architecture of a forgotten world, forcing players to confront their identity with every collapsing step.",
+    "impact": "This invention fundamentally transforms environmental interaction from static backdrops into dynamic, existential threats. Players will constantly question the stability of their world, making every step a gamble against forgetting. It elevates navigation from a purely physical challenge to a deeply personal struggle for identity, where the very ground beneath Lyra's feet is a manifestation of her crumbling self.",
+    "score": 92,
+    "inventedAt": "2026-11-29T09:45:36.825Z"
+  },
+  {
+    "name": "semantic_coherence_grid_ui",
+    "label": "The Scrambled Lexicon",
+    "domain": "ui",
+    "godotFeature": "TextServer, Control nodes with ShaderMaterial, GDScript, AnimationPlayer",
+    "poeticVision": "You will feel the creeping horror of meaning dissolving. Your very understanding of the world, your sense of self, will fray and fragment on screen. Words you rely on will scramble, disappear, or be replaced by chilling whispers from the Silence, making every decision a desperate attempt to grasp fading reality.",
+    "usage": "Attach this `semantic_coherence_grid_ui.gd` script to a `Control` node in your Godot scene. This script will automatically create a `GridContainer` and `AnimationPlayer` as children. It initializes a grid of `Label` nodes, each representing a conceptual keyword. Each `Label` is assigned a unique `ShaderMaterial` instance, allowing for individual visual corruption effects. To corrupt or restore a keyword, call `corrupt_keyword(\"KeywordName\", KeywordState.CORRUPTED)` or `restore_keyword(\"KeywordName\")` from another script, referencing this `Control` node. The `keyword_state_changed` signal can be used by other game systems to react to changes in Lyra's understanding, for example, disabling abilities if 'Purpose' is dissolved or making certain UI elements unintelligible if 'Threat' is corrupted. The `initial_keywords`, `corruption_color`, `default_glitch_speed`, `default_whisper_prefix`, and `animation_duration` parameters can be adjusted in the editor.",
+    "parameters": [
+      {
+        "name": "initial_keywords",
+        "type": "PackedStringArray",
+        "default": "[\"Mother\", \"Home\", \"Purpose\", \"Threat\", \"Lyra\", \"Memory\"]",
+        "description": "Initial set of conceptual keywords to display in the lexicon grid."
+      },
+      {
+        "name": "corruption_color",
+        "type": "Color",
+        "default": "Color.RED",
+        "description": "The base color used for visual corruption effects on the keywords."
+      },
+      {
+        "name": "default_glitch_speed",
+        "type": "float",
+        "default": "2.0",
+        "description": "The base speed for the glitch and distortion animations applied to corrupted keywords."
+      },
+      {
+        "name": "default_whisper_prefix",
+        "type": "String",
+        "default": "\"S_>\"",
+        "description": "A prefix added to keywords when they are replaced by a 'Silence Whisper' text."
+      },
+      {
+        "name": "animation_duration",
+        "type": "float",
+        "default": "0.5",
+        "description": "The duration in seconds for the visual state transition animations (e.g., normal to corrupted)."
+      }
+    ],
+    "dependencies": [
+      "Control",
+      "GridContainer",
+      "Label",
+      "AnimationPlayer",
+      "Shader",
+      "ShaderMaterial"
+    ],
+    "verdict": "The Scrambled Lexicon masterfully weaves the terror of cognitive decay into the very fabric of the player's perception, making the battle for identity a visceral, on-screen reality.",
+    "impact": "This invention will profoundly deepen the player's immersion into Lyra's struggle against forgetting, transforming the UI from a mere display into a dynamic, hostile landscape reflecting her fractured mind. Every glance at the lexicon will reinforce the creeping dread of the Silence, forcing players to confront the tangible cost of memory loss and making every decision a desperate fight for cognitive clarity.",
+    "score": 95,
+    "inventedAt": "2026-11-29T09:44:33.500Z"
+  },
+  {
+    "name": "semantic_auditory_dissociation",
+    "label": "The Silence's Whisper of Meaninglessness",
+    "domain": "audio",
+    "godotFeature": "AudioServer with custom AudioEffect plugins and real-time AudioBus manipulation",
+    "poeticVision": "The world's sounds unravel, not into chaos, but into an unsettling tapestry of meaningless vibration. As Lyra loses herself, the comforting or alarming anchors of sound detach, leaving her to interpret raw acoustic data without the blueprint of memory. A hunter's roar might sound like a distant lullaby, a loved one's plea like static, forcing a frantic re-learning of reality through sheer, panicked observation, mirroring Lyra's own desperate fight to re-anchor her mind.",
+    "usage": "The code-agent should instantiate this `semantic_auditory_dissociation.gd` script as a Node in the scene tree (e.g., as a child of a global AudioManager or GameState node). It must configure the `affected_bus_names` array in the Inspector to include the names of the audio buses that should be affected (e.g., \"DangerCues\", \"Dialogue\", \"Environmental\"). These buses must be pre-configured in Godot's Project Settings -> Audio -> Buses. The `effect_strength_curve` should be assigned a `Curve` resource to define how Lyra's normalized memory loss (0.0 to 1.0) maps to the intensity of the audio effects. When Lyra's memory loss state changes, the code-agent calls the `apply_dissociation_effect(memory_loss_normalized: float)` method on this node, passing a value from 0.0 (no memory loss, no effect) to 1.0 (full memory loss, maximum effect). This will dynamically add, update, or remove `AudioEffectDistortion` and `AudioEffectChorus` on the specified audio buses, making sounds progressively more distorted and 'swimmy' as memory loss increases, forcing the player to re-interpret auditory information.",
+    "parameters": [
+      {
+        "name": "affected_bus_names",
+        "type": "Array[String]",
+        "default": "[\"DangerCues\", \"Dialogue\", \"Environmental\"]",
+        "description": "Names of the audio buses to apply dissociation effects to. These buses must exist in Project Settings -> Audio -> Buses."
+      },
+      {
+        "name": "effect_strength_curve",
+        "type": "Curve",
+        "default": "null",
+        "description": "A Curve resource that maps Lyra's normalized memory loss (0.0 to 1.0) to the overall strength of the dissociation effects (0.0 to 1.0)."
+      },
+      {
+        "name": "max_distortion_drive",
+        "type": "float",
+        "default": "0.8",
+        "description": "The maximum drive value for the distortion effect when memory loss is at its peak (1.0). Ranges from 0.0 to 1.0."
+      },
+      {
+        "name": "max_chorus_rate",
+        "type": "float",
+        "default": "1.5",
+        "description": "The maximum rate (in Hz) for the chorus effect when memory loss is at its peak (1.0). Ranges from 0.0 to 10.0."
+      },
+      {
+        "name": "max_chorus_depth",
+        "type": "float",
+        "default": "0.8",
+        "description": "The maximum depth (normalized, 0.0-1.0) for the chorus effect when memory loss is at its peak (1.0). This is internally scaled to milliseconds."
+      }
+    ],
+    "dependencies": [
+      "AudioServer",
+      "AudioEffectDistortion",
+      "AudioEffectChorus",
+      "Curve"
+    ],
+    "verdict": "A symphony of forgotten meanings, this invention masterfully twists the familiar into a terrifying echo of Lyra's dissolving self, forcing players to hear the silence of their own unraveling.",
+    "impact": "This mechanic will profoundly deepen the player's empathy for Lyra's struggle. It transforms auditory cues from simple information into a constant, unsettling puzzle, forcing players to actively re-interpret their environment. Every sound becomes a potential trap or a false comfort, amplifying the game's core themes of identity loss and desperate survival. The world itself becomes a mirror of Lyra's fracturing mind, making the player feel her disorientation and panic firsthand, directly impacting their ability to survive and make meaningful choices.",
+    "score": 92,
+    "inventedAt": "2026-11-29T09:43:20.365Z"
+  },
+  {
+    "name": "mnemic_identity_mirror_stalker",
+    "label": "The Echo-Mirror Hunter",
+    "domain": "ai",
+    "godotFeature": "Custom Resource types for Memory Fragments, signal-driven BehaviorTree (or Utility AI) adaptation, and Shader-based visual distortions for mirrored memories.",
+    "poeticVision": "The horrifying realization that every piece of your past you reclaim becomes a weapon in the hands of your pursuers. This entity learns your deepest vulnerabilities, your former strategies, your lost loved ones, and uses them to create illusions, traps, or even counter your every move. It's not just a hunter; it's a distorted reflection of who you *were*, eroding who you *are*. You feel the constant dread that your pursuit of self-knowledge is actively feeding the beast meant to erase you.",
+    "usage": "This script defines the 'MnemicIdentityMirrorStalker' which adapts its behavior based on Lyra's collected and lost memories. To use it:\n\n1.  **Create GlobalSignals Autoload:** Create a new GDScript file named `global_signals.gd` (e.g., in `res://scripts/global_signals.gd`) with the following content:\n    gdscript\n    extends Node\n\n    signal memory_collected(fragment: Resource)\n    signal memory_lost(fragment: Resource)\n    \n    Then, go to Project -> Project Settings -> Autoload tab, add `global_signals.gd` and name it `GlobalSignals`.\n\n2.  **Create MemoryFragment Resources:** In the Godot editor, right-click in the FileSystem dock -> New -> Resource. Select `MemoryFragment` (it will appear as an option because it's an inner class of `MnemicIdentityMirrorStalker` with `class_name`). Save these resources (e.g., `res://memories/combat_skill.tres`). Set their `trait_type` (e.g., \"CombatSkill\") and `trait_value` (e.g., \"SwordMastery\").\n\n3.  **Create Illusion Scene:** Design a `PackedScene` (e.g., `res://scenes/illusion.tscn`) that will be instantiated by the stalker as an illusion. This scene could contain a `MeshInstance3D` with the `mirror_distortion_shader.gdshader` applied.\n\n4.  **Create Mirror Distortion Shader:** Create a new `ShaderMaterial` and assign a new `Shader` to it. Save the shader as `mirror_distortion_shader.gdshader` with the following GLSL code:\n    glsl\n    shader_type spatial;\n    render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_lambert, specular_schlick_ggx;\n\n    uniform sampler2D texture_albedo: hint_albedo;\n    uniform vec4 albedo : source_color = vec4(1.0);\n    uniform float distortion_strength: hint_range(0.0, 1.0) = 0.1;\n    uniform float distortion_speed: hint_range(0.0, 10.0) = 1.0;\n    uniform float noise_scale: hint_range(0.1, 10.0) = 1.0;\n\n    float rand(vec2 co) {\n        return fract(sin(dot(co.xy, vec2(12.9898, 78.233))) * 43758.5453);\n    }\n\n    float noise(vec2 p) {\n        vec2 ip = floor(p);\n        vec2 fp = fract(p);\n        fp = fp * fp * (3.0 - 2.0 * fp);\n        return mix(mix(rand(ip), rand(ip + vec2(1.0, 0.0)), fp.x), \n                   mix(rand(ip + vec2(0.0, 1.0)), rand(ip + vec2(1.0, 1.0)), fp.x), fp.y);\n    }\n\n    void fragment() {\n    \tvec2 base_uv = UV;\n    \tfloat time_offset = TIME * distortion_speed;\n\n    \tvec2 distortion_uv = base_uv + vec2(\n    \t\tnoise(base_uv * noise_scale + time_offset) - 0.5,\n    \t\tnoise(base_uv * noise_scale * 1.1 + time_offset * 0.8) - 0.5\n    \t) * distortion_strength;\n\n    \tvec4 albedo_tex = texture(texture_albedo, distortion_uv);\n    \tALBEDO = albedo.rgb * albedo_tex.rgb;\n    \tALPHA = albedo.a * albedo_tex.a;\n    }\n    \n    Apply this `ShaderMaterial` as an override material to the `MeshInstance3D` of the stalker itself and to any illusion meshes.\n\n5.  **Integrate Stalker:** Add a `MnemicIdentityMirrorStalker` node to your scene. Assign its `mesh_to_distort` property to the `MeshInstance3D` child of the stalker that should show distortion. Assign its `illusion_scene` property to your created `illusion.tscn`.\n\n6.  **Trigger Memory Events:** In your game logic (e.g., when Lyra picks up a memory shard), emit the `memory_collected` signal:\n    `GlobalSignals.memory_collected.emit(your_memory_fragment_resource)`\n    Similarly, for memory loss:\n    `GlobalSignals.memory_lost.emit(your_memory_fragment_resource)`\n\nThe stalker will automatically update its internal `knowledge_base` and adapt its behavior and visual distortion.",
+    "parameters": [
+      {
+        "name": "mesh_to_distort",
+        "type": "MeshInstance3D",
+        "default": "null",
+        "description": "The MeshInstance3D node on the stalker that will display visual distortion based on learned memories. Requires a ShaderMaterial with the mirror_distortion_shader.gdshader applied as an override."
+      },
+      {
+        "name": "illusion_scene",
+        "type": "PackedScene",
+        "default": "null",
+        "description": "A PackedScene that the stalker can instantiate as an illusion to exploit Lyra's personal attachments. This scene should ideally use the mirror_distortion_shader.gdshader for visual consistency."
+      }
+    ],
+    "dependencies": [
+      "global_signals.gd (Autoload singleton with 'memory_collected' and 'memory_lost' signals)",
+      "mirror_distortion_shader.gdshader (Shader for visual distortion effects, applied to stalker's mesh and illusions)"
+    ],
+    "verdict": "A chilling reflection of self-loss, this hunter weaponizes identity against its very seeker, forging an unforgettable and deeply personal struggle for survival.",
+    "impact": "This invention transforms the core pursuit of identity into a terrifying double-edged sword. Players will experience profound dread as every recovered memory, every piece of their past, actively empowers their relentless pursuer. It creates a deeply personal and psychological battle, forcing players to constantly weigh the cost of self-knowledge against immediate survival. The evolving nature of the hunter ensures dynamic encounters, making every chase a unique and unforgettable struggle against a distorted reflection of oneself.",
+    "score": 95,
+    "inventedAt": "2026-11-29T09:42:02.409Z"
+  },
+  {
+    "name": "perceptual_mnemonic_bleed",
+    "label": "The Bleed of Forgotten Sight",
+    "domain": "shaders",
+    "godotFeature": "Screen-space CanvasItem/Spatial shaders with custom sampler2D uniforms and procedural noise",
+    "poeticVision": "The player experiences reality as a flickering canvas where parts of the environment momentarily 'forget' what they are, bleeding through fragments of lost, unrelated memories or raw, un-remembered data. This isn't just distortion; it's a visual 'mis-recollection' by the world itself, showing glimpses of what was, what might have been, or the sheer void of forgotten self, directly superimposed onto the immediate, perilous present. It's the terror of seeing your own mind unravel the world, actively replacing the real with the phantom, forcing a constant re-evaluation of what is truly there.",
+    "usage": "To use this shader for a full-screen post-processing effect in Godot 4.6.2:\n1. Create a new `ShaderMaterial` resource (e.g., `res://materials/bleed_material.tres`).\n2. Assign this `perceptual_mnemonic_bleed.gdshader` file to the `Shader` property of the `ShaderMaterial`.\n3. Create a `CanvasLayer` node in your scene (e.g., named `PostProcessLayer`). Set its `Layer` property to a high value (e.g., 100) to ensure it renders on top of everything else.\n4. As a child of the `CanvasLayer`, add a `TextureRect` node. Set its `Layout` to `Full Rect` to make it cover the entire viewport.\n5. Assign the `ShaderMaterial` created in step 1 to the `Material` property of the `TextureRect`.\n6. In the `ShaderMaterial` inspector, assign a `Texture2D` resource to the `memory_atlas` uniform. This texture should contain abstract patterns, fragmented images, or raw data that represents the 'lost memories'.\n7. You can dynamically control the `memory_integrity`, `trauma_level`, `bleed_speed`, and `bleed_intensity` uniforms from a GDScript by accessing the `material` property of the `TextureRect` (e.g., `get_node(\"PostProcessLayer/TextureRect\").material.set_shader_parameter(\"memory_integrity\", lyra_memory_state)`).",
+    "parameters": [
+      {
+        "name": "memory_atlas",
+        "type": "sampler2D",
+        "default": "null",
+        "description": "A texture containing abstract patterns, fragmented images, or raw data to be 'bled' onto the screen, representing lost memories."
+      },
+      {
+        "name": "memory_integrity",
+        "type": "float",
+        "default": "1.0",
+        "description": "Represents Lyra's current memory state. A value of 1.0 means perfect memory (minimal bleed), 0.0 means fully forgotten (maximum bleed)."
+      },
+      {
+        "name": "trauma_level",
+        "type": "float",
+        "default": "0.0",
+        "description": "Represents recent trauma experienced by Lyra. A value of 0.0 means no trauma, 1.0 means high trauma, increasing the intensity and frequency of the bleed effect."
+      },
+      {
+        "name": "bleed_speed",
+        "type": "float",
+        "default": "1.0",
+        "description": "Controls the speed at which the memory fragments flicker and shift across the screen."
+      },
+      {
+        "name": "bleed_intensity",
+        "type": "float",
+        "default": "0.5",
+        "description": "Determines the maximum opacity or strength of the memory bleed effect when it occurs. A higher value makes the fragments more visible."
+      }
+    ],
+    "dependencies": [],
+    "verdict": "The world itself weeps forgotten truths, painting Lyra's unraveling mind onto the very fabric of reality, a genius stroke of visual terror.",
+    "impact": "This mechanic will fundamentally alter the player's perception of the game world, transforming it into a dynamic, unreliable canvas that mirrors Lyra's disintegrating identity. It will force constant vigilance and re-evaluation, blurring the lines between reality and phantom memory, thereby deepening the sense of psychological tension and the profound grief of self-loss. Every visual 'mis-recollection' becomes a direct, visceral reminder of Lyra's struggle against forgetting, making the environment an active antagonist and a constant source of narrative information.",
+    "score": 92,
+    "inventedAt": "2026-11-29T09:40:49.109Z"
+  },
+  {
+    "name": "mnemonic_semantic_coherence_shader",
+    "label": "Perceptual Paradox Weave",
+    "domain": "Visuals & Effects",
+    "godotFeature": "Spatial Shader, Vertex Displacement, Custom Data Textures",
+    "poeticVision": "The world ceases to hold its form, not just crumbling, but actively betraying your perception. A solid wall might visually ripple into an illusory gap, a stable floor might twist into a dizzying void, or an exit might visually reconfigure into an impassable dead-end, only for its true nature to flicker into existence as memory briefly reasserts itself. It’s the terror of the environment lying to your eyes, blurring the line between reality and the unraveling of your own mind, making every physical obstacle a psychological gauntlet.",
+    "usage": "This shader is designed to be applied to a MeshInstance3D in Godot. Create a new ShaderMaterial resource for your mesh, assign this .gdshader file to it, and then set the 'noise_texture' uniform to a grayscale noise texture (e.g., a Perlin noise texture). Adjust 'coherence_strength' (from 1.0 for normal to 0.0 for full paradox), 'paradox_intensity', 'distortion_speed', and 'distortion_scale' to achieve the desired visual effect of the environment unraveling. Lower 'coherence_strength' will cause more aggressive vertex displacement and visual inconsistencies, simulating the environment betraying perception and memory loss.",
+    "parameters": [
+      {
+        "name": "coherence_strength",
+        "type": "float",
+        "default": "1.0",
+        "description": "Controls the overall memory coherence. 1.0 means full coherence (no distortion), 0.0 means no coherence (maximum distortion and unraveling)."
+      },
+      {
+        "name": "paradox_intensity",
+        "type": "float",
+        "default": "2.0",
+        "description": "The overall strength of the visual distortion and vertex displacement."
+      },
+      {
+        "name": "distortion_speed",
+        "type": "float",
+        "default": "1.0",
+        "description": "The speed at which the distortion and visual inconsistencies animate over time."
+      },
+      {
+        "name": "distortion_scale",
+        "type": "float",
+        "default": "2.0",
+        "description": "The scale of the noise pattern used for vertex displacement, affecting the size of the ripples/shifts."
+      },
+      {
+        "name": "base_color",
+        "type": "vec4",
+        "default": "vec4(1.0, 1.0, 1.0, 1.0)",
+        "description": "The base color of the material when coherence is high."
+      },
+      {
+        "name": "noise_texture",
+        "type": "sampler2D",
+        "default": "null",
+        "description": "A grayscale texture (e.g., Perlin noise) used to generate the patterns for vertex displacement and visual inconsistencies."
+      }
+    ],
+    "dependencies": [
+      "A Texture2D resource for the 'noise_texture' uniform."
+    ],
+    "verdict": "The world itself becomes a treacherous mirror, reflecting the fracturing mind within, where every step is a gamble against the lies of perception.",
+    "impact": "This invention will fundamentally transform the player's perception of the game world, turning the environment into an active, deceptive antagonist. It will induce a constant state of paranoia and uncertainty, forcing players to question every visual cue and rely on intuition or fragmented memory to navigate. This deepens the psychological horror of Lyra's identity loss, making the very fabric of the world a visceral manifestation of her unraveling mind, where every physical obstacle is also a psychological gauntlet.",
+    "score": 85,
+    "inventedAt": "2026-11-29T09:38:24.279Z"
+  },
+  {
+    "name": "mnemonic_gravitas_fluctuation",
+    "label": "Ephemeral Gravitas: Echoes of Self",
+    "domain": "movement",
+    "godotFeature": "CharacterBody3D properties (gravity_scale, linear_damp, custom force resistance) manipulated dynamically in _physics_process.",
+    "poeticVision": "The player will experience the terrifying fragility of their own existence. As Lyra's memories fade, her physical being grows lighter, almost ethereal. Movement becomes more agile but dangerously ungrounded; she slides further, jumps higher but with less control, and is easily thrown by the Silence's attacks or the tremors of a crumbling memory-world. Recovering a memory shard brings a tangible, weighty return of self, a momentary grounding force that allows her to resist being flung into the void, to push through crumbling obstacles, and to feel, momentarily, truly real again. The constant shift in her physical gravitas will make the world feel different underfoot, reflecting the ebb and flow of her identity.",
+    "usage": "Attach this script to Lyra's CharacterBody3D node. Configure the min/max gravity, damp, and knockback multipliers in the Inspector to fine-tune the physical feel. Call `_on_memory_shard_recovered(amount)` when Lyra successfully recovers a memory fragment to increase her identity cohesion. Call `_on_memory_lost(amount)` when Lyra loses a memory (e.g., due to a Silence attack or failing a challenge) to decrease her cohesion. Call `apply_external_force(force_vector)` when Lyra is hit by an enemy or affected by an environmental hazard to apply a force whose impact is scaled by her current identity cohesion.",
+    "parameters": [
+      {
+        "name": "identity_cohesion",
+        "type": "float",
+        "default": "100.0",
+        "description": "Current identity cohesion (0-100). Directly influences gravity, linear damp, and resistance to external forces. Higher values mean more grounded and stable."
+      },
+      {
+        "name": "min_gravity_scale",
+        "type": "float",
+        "default": "0.1",
+        "description": "The gravity_scale applied to Lyra when her identity_cohesion is 0 (most ethereal)."
+      },
+      {
+        "name": "max_gravity_scale",
+        "type": "float",
+        "default": "1.0",
+        "description": "The gravity_scale applied to Lyra when her identity_cohesion is 100 (most grounded, typically default CharacterBody3D gravity)."
+      },
+      {
+        "name": "min_linear_damp",
+        "type": "float",
+        "default": "0.1",
+        "description": "The linear_damp applied to Lyra when her identity_cohesion is 0 (least air resistance/friction, slides further)."
+      },
+      {
+        "name": "max_linear_damp",
+        "type": "float",
+        "default": "0.5",
+        "description": "The linear_damp applied to Lyra when her identity_cohesion is 100 (most air resistance/friction, stops faster)."
+      },
+      {
+        "name": "min_knockback_multiplier",
+        "type": "float",
+        "default": "0.5",
+        "description": "The multiplier applied to external forces when Lyra's identity_cohesion is 100 (less knockback)."
+      },
+      {
+        "name": "max_knockback_multiplier",
+        "type": "float",
+        "default": "3.0",
+        "description": "The multiplier applied to external forces when Lyra's identity_cohesion is 0 (more knockback)."
+      }
+    ],
+    "dependencies": [
+      "CharacterBody3D"
+    ],
+    "verdict": "Lyra's very being becomes a fragile echo, her gravitas a shifting testament to the weight of a vanishing self.",
+    "impact": "This mechanic will fundamentally alter how players perceive and interact with Lyra's world. Every jump, every encounter with a hunter, every crumbling platform will be a direct, physical manifestation of her fading or returning identity. It transforms the abstract concept of self-loss into a tangible, constantly shifting challenge, forcing players to adapt their movement and combat strategies on the fly. The feeling of being dangerously ungrounded or momentarily weighted will create a profound emotional connection to Lyra's struggle for self, making the player viscerally feel the 'grief of self-loss' and the 'adrenaline of survival' simultaneously.",
+    "score": 92,
+    "inventedAt": "2026-11-29T09:37:23.158Z"
+  },
+  {
+    "name": "mnemic_chronal_flux",
+    "label": "Mnemic Chronal Flux",
+    "domain": "time",
+    "godotFeature": "PhysicsServer (for localized time-scale adjustments), Godot's '_process' and '_physics_process' delta manipulation, AudioServer (for pitch/speed shifts)",
+    "poeticVision": "The player will experience moments where the very fabric of time warps around Lyra, accelerating or decelerating based on the stability of her memories. As the Silence closes in or a memory crumbles, time itself seems to rush past, blurring her perception, making every action desperate and frantic. But in the fleeting grasp of a fresh memory fragment, the world will briefly slow, offering a precious, agonizing moment of clarity and control amidst the chaos, a stark reminder of what she fights to reclaim.",
+    "usage": "To use the Mnemic Chronal Flux system:\n\n1.  **Create `mnemic_chronal_flux.gd`**: Save the provided GDScript code as `mnemic_chronal_flux.gd` in your project.\n2.  **Add to Scene**: Create a new `Node` in your main scene (e.g., named \"GameManager\") and attach `mnemic_chronal_flux.gd` to it. This node will automatically add itself to the \"mnemic_flux_manager\" group.\n3.  **Create `chronal_affected_node.gd`**: Create a new GDScript file named `chronal_affected_node.gd` with the following content:\n\n    gdscript\n    # chronal_affected_node.gd\n    # Base class for nodes that are affected by Mnemic Chronal Flux.\n    # These nodes will use a scaled delta time provided by the MnemicChronalFlux manager.\n\n    extends Node\n\n    class_name ChronalAffectedNode\n\n    var _chronal_scaled_delta: float = 0.0 # This will be updated by the manager\n\n    func _ready() -> void:\n    \t# Register with the global MnemicChronalFlux manager\n    \tif get_tree().has_group(\"mnemic_flux_manager\"):\n    \t\tvar manager = get_tree().get_first_node_in_group(\"mnemic_flux_manager\")\n    \t\tif manager and manager.has_method(\"register_affected_node\"):\n    \t\t\tmanager.register_affected_node(self)\n    \t\telse:\n    \t\t\tpush_warning(\"MnemicChronalFlux manager not found or not correctly set up.\")\n    \telse:\n    \t\tpush_warning(\"MnemicChronalFlux manager group 'mnemic_flux_manager' not found.\")\n\n    func _exit_tree() -> void:\n    \t# Unregister when leaving the scene\n    \tif get_tree().has_group(\"mnemic_flux_manager\"):\n    \t\tvar manager = get_tree().get_first_node_in_group(\"mnemic_flux_manager\")\n    \t\tif manager and manager.has_method(\"unregister_affected_node\"):\n    \t\t\tmanager.unregister_affected_node(self)\n\n    # This method is called by the MnemicChronalFlux manager to provide the scaled delta\n    func apply_chronal_delta(scaled_delta: float) -> void:\n    \t_chronal_scaled_delta = scaled_delta\n\n    # Inheriting classes should override _process and _physics_process to use _chronal_scaled_delta.\n    # Example for an inheriting class (e.g., PlayerCharacter.gd):\n    #\n    # extends ChronalAffectedNode\n    #\n    # @export var speed: float = 10.0\n    #\n    # func _physics_process(delta: float) -> void:\n    #     var actual_delta = _chronal_scaled_delta if _chronal_scaled_delta > 0 else delta\n    #     # Use actual_delta for physics calculations (e.g., CharacterBody3D.move_and_slide)\n    #     # For CharacterBody3D: move_and_slide(velocity * actual_delta)\n    #     pass\n    #\n    # func _process(delta: float) -> void:\n    #     var actual_delta = _chronal_scaled_delta if _chronal_scaled_delta > 0 else delta\n    #     # Apply animations, visual effects, etc. using actual_delta\n    #     pass\n    \n\n4.  **Make Nodes Affected**: For any `Node` (e.g., Lyra, enemies, projectiles) that should be affected by the time flux, change its script to `extends ChronalAffectedNode`. In its `_process` and `_physics_process` methods, use the `_chronal_scaled_delta` variable for all time-dependent calculations (movement, animation, timers, etc.) instead of the default `delta` parameter.\n\n5.  **Create `chronal_distortion.gdshader`**: Create a new `Shader` resource (e.g., `chronal_distortion.gdshader`) with the following GLSL code:\n\n    glsl\n    // chronal_distortion.gdshader\n    // A simple spatial shader to visually distort objects based on time scale.\n\n    shader_type spatial;\n    render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_lambert, specular_schlick_ggx;\n\n    uniform float time_scale : hint_range(0.0, 2.0) = 1.0;\n    uniform float distortion_strength : hint_range(0.0, 0.1) = 0.01;\n    uniform float distortion_speed : hint_range(0.0, 10.0) = 5.0;\n    uniform vec4 distortion_color : source_color = vec4(0.0, 0.5, 1.0, 0.5); // Blueish tint\n\n    void vertex() {\n    \t// Simple vertex distortion based on time_scale\n    \tfloat distort_amount = (1.0 - time_scale) * distortion_strength;\n    \tVERTEX.x += sin(TIME * distortion_speed * time_scale + VERTEX.y) * distort_amount;\n    \tVERTEX.y += cos(TIME * distortion_speed * time_scale + VERTEX.x) * distort_amount;\n    \tVERTEX.z += sin(TIME * distortion_speed * time_scale + VERTEX.z) * distort_amount;\n    }\n\n    void fragment() {\n    \t// Tint objects more as time scale deviates from normal\n    \tfloat time_deviation = abs(1.0 - time_scale);\n    \tALBEDO = mix(ALBEDO, distortion_color.rgb, time_deviation * distortion_color.a);\n    \tALPHA = ALPHA * (1.0 - time_deviation * 0.2); // Slight transparency\n    }\n    \n\n6.  **Apply Visual Distortion**: For affected `CanvasItem` or `Node3D` objects, create a new `ShaderMaterial` and assign `chronal_distortion.gdshader` to it. Apply this `ShaderMaterial` to the object's `material` property (or `material_override`, or `next_pass` for `StandardMaterial3D`/`ORMMaterial3D`). The `MnemicChronalFlux` manager will automatically update the `time_scale` uniform.\n\n7.  **Audio Effects**: For `AudioStreamPlayer` nodes that are children of or registered as affected nodes, their `stream_playback_speed` will be automatically adjusted by the `MnemicChronalFlux` manager.\n\n8.  **Control Flux**: Adjust the `memory_stability` and `hunter_proximity_factor` properties on the `MnemicChronalFlux` node in your scene to dynamically control the time warping effect.",
+    "parameters": [
+      {
+        "name": "memory_stability",
+        "type": "float",
+        "default": "1.0",
+        "description": "Current memory stability (1.0 = stable, 0.0 = crumbling). Affects time scale, pushing towards slow (stable) or fast (crumbling)."
+      },
+      {
+        "name": "hunter_proximity_factor",
+        "type": "float",
+        "default": "0.0",
+        "description": "Proximity of Silence hunters (1.0 = very close, 0.0 = far). Pushes time scale towards faster."
+      },
+      {
+        "name": "base_time_scale",
+        "type": "float",
+        "default": "1.0",
+        "description": "The normal time scale when effects are minimal."
+      },
+      {
+        "name": "min_time_scale",
+        "type": "float",
+        "default": "0.1",
+        "description": "The slowest possible time scale, achieved with high memory stability (e.g., when grasping a memory fragment)."
+      },
+      {
+        "name": "max_time_scale",
+        "type": "float",
+        "default": "2.0",
+        "description": "The fastest possible time scale, achieved with low memory stability or high hunter proximity."
+      },
+      {
+        "name": "time_scale_lerp_speed",
+        "type": "float",
+        "default": "5.0",
+        "description": "The speed at which the current time scale interpolates towards the calculated target time scale."
+      }
+    ],
+    "dependencies": [
+      "chronal_affected_node.gd (custom script, see usage)",
+      "chronal_distortion.gdshader (custom shader, see usage)",
+      "Godot Engine (for Engine.get_physics_interpolation_fraction())"
+    ],
+    "verdict": "Time itself becomes a fragile echo of Lyra's fading self, a relentless current that either drowns her in chaos or offers a fleeting, agonizing breath of clarity.",
+    "impact": "This mechanic will fundamentally alter the player's perception of time and urgency, directly translating Lyra's internal struggle and external threats into a visceral, ever-changing pace of gameplay. Every moment of clarity gained from a memory fragment will feel like a hard-won reprieve, while every loss or close encounter with the Silence will plunge the player into a frantic, disorienting race against time, making the act of survival and memory reclamation deeply personal and intensely felt.",
+    "score": 85,
+    "inventedAt": "2026-11-29T09:36:34.142Z"
+  },
+  {
     "name": "mnemonic_cull_projector",
     "label": "Mnemonic Cull Projector",
     "domain": "weapons",

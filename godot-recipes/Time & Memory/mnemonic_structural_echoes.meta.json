@@ -1,0 +1,52 @@
+{
+  "name": "mnemonic_structural_echoes",
+  "label": "Ghost Architectures",
+  "domain": "Time & Memory",
+  "godotFeature": "Godot Physics Engine (RigidBody3D, StaticBody3D), ShaderMaterial, Tween, VisibilityNotifier3D",
+  "poeticVision": "The player feels the crushing weight of a past reality trying to reassert itself, or the fleeting hope of a stable memory that might allow passage. It's the anxiety of balancing on the edge of what *was* versus what *is*, knowing that any 'solid' ground is merely a hallucination that might vanish underfoot, or that a 'collapsed' path might briefly reform, requiring precise timing. The very architecture of memory is treacherous, becoming a dynamic ally or enemy that Lyra must exploit to survive while it dissolves around her.",
+  "usage": "1. Create a new StaticBody3D scene. Name it appropriately (e.g., 'MemoryEcho').\n2. Attach this GDScript file ('mnemonic_structural_echoes.gd') to the StaticBody3D node.\n3. Add a MeshInstance3D child to the StaticBody3D. Name it 'MeshInstance3D'. Assign a Mesh (e.g., BoxMesh) to it.\n4. Create a new ShaderMaterial for the MeshInstance3D. Load the 'mnemonic_structural_echoes.gdshader' (provided separately) into this ShaderMaterial.\n5. Add a CollisionShape3D child to the StaticBody3D. Name it 'CollisionShape3D'. Assign a Shape (e.g., BoxShape3D) that matches the Mesh.\n6. Add a VisibilityNotifier3D child to the StaticBody3D. Name it 'VisibilityNotifier3D'. Adjust its AABB to encompass the object.\n7. Add a Tween child to the StaticBody3D. Name it 'Tween'.\n8. Configure the 'initial_coherence', 'decay_rate', 'transition_duration', 'solid_collision_layer', and 'ethereal_collision_layer' properties in the Inspector for the StaticBody3D node.\n9. Ensure your player or other interacting bodies have their collision masks set to interact with the 'solid_collision_layer' when the echo is solid.",
+  "parameters": [
+    {
+      "name": "initial_coherence",
+      "type": "float",
+      "default": "1.0",
+      "description": "Initial memory coherence, affecting starting solidity and visual state. Ranges from 0.0 (fully ethereal) to 1.0 (fully solid)."
+    },
+    {
+      "name": "decay_rate",
+      "type": "float",
+      "default": "0.05",
+      "description": "Rate at which memory coherence decays per second when the object is visible to the player."
+    },
+    {
+      "name": "transition_duration",
+      "type": "float",
+      "default": "0.5",
+      "description": "Duration (in seconds) of the visual and collision state transitions when coherence changes."
+    },
+    {
+      "name": "solid_collision_layer",
+      "type": "int",
+      "default": "1",
+      "description": "The collision layer this object will occupy when its memory coherence makes it solid. It will also mask this layer, colliding with objects on it."
+    },
+    {
+      "name": "ethereal_collision_layer",
+      "type": "int",
+      "default": "2",
+      "description": "The collision layer this object will occupy when its memory coherence makes it ethereal. It will mask no layers, effectively becoming non-collidable."
+    }
+  ],
+  "dependencies": [
+    "StaticBody3D",
+    "MeshInstance3D",
+    "CollisionShape3D",
+    "VisibilityNotifier3D",
+    "Tween",
+    "mnemonic_structural_echoes.gdshader"
+  ],
+  "verdict": "In the crumbling theatre of memory, every step is a gamble against oblivion, where the very stage beneath Lyra's feet dissolves into the echoes of what once was.",
+  "impact": "The player will experience constant environmental instability, transforming every path into a treacherous gamble. This mechanic forces split-second decisions, precise movement, and a perpetual awareness of the dissolving world, amplifying the game's core themes of memory loss and urgent survival. It ensures that the environment is never a static backdrop but an active, dynamic threat and a potential, fleeting ally.",
+  "score": 85,
+  "inventedAt": "2026-11-29T09:48:51.713Z"
+}

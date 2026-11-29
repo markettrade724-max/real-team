@@ -1,0 +1,55 @@
+{
+  "name": "mnemic_chronal_flux",
+  "label": "Mnemic Chronal Flux",
+  "domain": "time",
+  "godotFeature": "PhysicsServer (for localized time-scale adjustments), Godot's '_process' and '_physics_process' delta manipulation, AudioServer (for pitch/speed shifts)",
+  "poeticVision": "The player will experience moments where the very fabric of time warps around Lyra, accelerating or decelerating based on the stability of her memories. As the Silence closes in or a memory crumbles, time itself seems to rush past, blurring her perception, making every action desperate and frantic. But in the fleeting grasp of a fresh memory fragment, the world will briefly slow, offering a precious, agonizing moment of clarity and control amidst the chaos, a stark reminder of what she fights to reclaim.",
+  "usage": "To use the Mnemic Chronal Flux system:\n\n1.  **Create `mnemic_chronal_flux.gd`**: Save the provided GDScript code as `mnemic_chronal_flux.gd` in your project.\n2.  **Add to Scene**: Create a new `Node` in your main scene (e.g., named \"GameManager\") and attach `mnemic_chronal_flux.gd` to it. This node will automatically add itself to the \"mnemic_flux_manager\" group.\n3.  **Create `chronal_affected_node.gd`**: Create a new GDScript file named `chronal_affected_node.gd` with the following content:\n\n    gdscript\n    # chronal_affected_node.gd\n    # Base class for nodes that are affected by Mnemic Chronal Flux.\n    # These nodes will use a scaled delta time provided by the MnemicChronalFlux manager.\n\n    extends Node\n\n    class_name ChronalAffectedNode\n\n    var _chronal_scaled_delta: float = 0.0 # This will be updated by the manager\n\n    func _ready() -> void:\n    \t# Register with the global MnemicChronalFlux manager\n    \tif get_tree().has_group(\"mnemic_flux_manager\"):\n    \t\tvar manager = get_tree().get_first_node_in_group(\"mnemic_flux_manager\")\n    \t\tif manager and manager.has_method(\"register_affected_node\"):\n    \t\t\tmanager.register_affected_node(self)\n    \t\telse:\n    \t\t\tpush_warning(\"MnemicChronalFlux manager not found or not correctly set up.\")\n    \telse:\n    \t\tpush_warning(\"MnemicChronalFlux manager group 'mnemic_flux_manager' not found.\")\n\n    func _exit_tree() -> void:\n    \t# Unregister when leaving the scene\n    \tif get_tree().has_group(\"mnemic_flux_manager\"):\n    \t\tvar manager = get_tree().get_first_node_in_group(\"mnemic_flux_manager\")\n    \t\tif manager and manager.has_method(\"unregister_affected_node\"):\n    \t\t\tmanager.unregister_affected_node(self)\n\n    # This method is called by the MnemicChronalFlux manager to provide the scaled delta\n    func apply_chronal_delta(scaled_delta: float) -> void:\n    \t_chronal_scaled_delta = scaled_delta\n\n    # Inheriting classes should override _process and _physics_process to use _chronal_scaled_delta.\n    # Example for an inheriting class (e.g., PlayerCharacter.gd):\n    #\n    # extends ChronalAffectedNode\n    #\n    # @export var speed: float = 10.0\n    #\n    # func _physics_process(delta: float) -> void:\n    #     var actual_delta = _chronal_scaled_delta if _chronal_scaled_delta > 0 else delta\n    #     # Use actual_delta for physics calculations (e.g., CharacterBody3D.move_and_slide)\n    #     # For CharacterBody3D: move_and_slide(velocity * actual_delta)\n    #     pass\n    #\n    # func _process(delta: float) -> void:\n    #     var actual_delta = _chronal_scaled_delta if _chronal_scaled_delta > 0 else delta\n    #     # Apply animations, visual effects, etc. using actual_delta\n    #     pass\n    \n\n4.  **Make Nodes Affected**: For any `Node` (e.g., Lyra, enemies, projectiles) that should be affected by the time flux, change its script to `extends ChronalAffectedNode`. In its `_process` and `_physics_process` methods, use the `_chronal_scaled_delta` variable for all time-dependent calculations (movement, animation, timers, etc.) instead of the default `delta` parameter.\n\n5.  **Create `chronal_distortion.gdshader`**: Create a new `Shader` resource (e.g., `chronal_distortion.gdshader`) with the following GLSL code:\n\n    glsl\n    // chronal_distortion.gdshader\n    // A simple spatial shader to visually distort objects based on time scale.\n\n    shader_type spatial;\n    render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_lambert, specular_schlick_ggx;\n\n    uniform float time_scale : hint_range(0.0, 2.0) = 1.0;\n    uniform float distortion_strength : hint_range(0.0, 0.1) = 0.01;\n    uniform float distortion_speed : hint_range(0.0, 10.0) = 5.0;\n    uniform vec4 distortion_color : source_color = vec4(0.0, 0.5, 1.0, 0.5); // Blueish tint\n\n    void vertex() {\n    \t// Simple vertex distortion based on time_scale\n    \tfloat distort_amount = (1.0 - time_scale) * distortion_strength;\n    \tVERTEX.x += sin(TIME * distortion_speed * time_scale + VERTEX.y) * distort_amount;\n    \tVERTEX.y += cos(TIME * distortion_speed * time_scale + VERTEX.x) * distort_amount;\n    \tVERTEX.z += sin(TIME * distortion_speed * time_scale + VERTEX.z) * distort_amount;\n    }\n\n    void fragment() {\n    \t// Tint objects more as time scale deviates from normal\n    \tfloat time_deviation = abs(1.0 - time_scale);\n    \tALBEDO = mix(ALBEDO, distortion_color.rgb, time_deviation * distortion_color.a);\n    \tALPHA = ALPHA * (1.0 - time_deviation * 0.2); // Slight transparency\n    }\n    \n\n6.  **Apply Visual Distortion**: For affected `CanvasItem` or `Node3D` objects, create a new `ShaderMaterial` and assign `chronal_distortion.gdshader` to it. Apply this `ShaderMaterial` to the object's `material` property (or `material_override`, or `next_pass` for `StandardMaterial3D`/`ORMMaterial3D`). The `MnemicChronalFlux` manager will automatically update the `time_scale` uniform.\n\n7.  **Audio Effects**: For `AudioStreamPlayer` nodes that are children of or registered as affected nodes, their `stream_playback_speed` will be automatically adjusted by the `MnemicChronalFlux` manager.\n\n8.  **Control Flux**: Adjust the `memory_stability` and `hunter_proximity_factor` properties on the `MnemicChronalFlux` node in your scene to dynamically control the time warping effect.",
+  "parameters": [
+    {
+      "name": "memory_stability",
+      "type": "float",
+      "default": "1.0",
+      "description": "Current memory stability (1.0 = stable, 0.0 = crumbling). Affects time scale, pushing towards slow (stable) or fast (crumbling)."
+    },
+    {
+      "name": "hunter_proximity_factor",
+      "type": "float",
+      "default": "0.0",
+      "description": "Proximity of Silence hunters (1.0 = very close, 0.0 = far). Pushes time scale towards faster."
+    },
+    {
+      "name": "base_time_scale",
+      "type": "float",
+      "default": "1.0",
+      "description": "The normal time scale when effects are minimal."
+    },
+    {
+      "name": "min_time_scale",
+      "type": "float",
+      "default": "0.1",
+      "description": "The slowest possible time scale, achieved with high memory stability (e.g., when grasping a memory fragment)."
+    },
+    {
+      "name": "max_time_scale",
+      "type": "float",
+      "default": "2.0",
+      "description": "The fastest possible time scale, achieved with low memory stability or high hunter proximity."
+    },
+    {
+      "name": "time_scale_lerp_speed",
+      "type": "float",
+      "default": "5.0",
+      "description": "The speed at which the current time scale interpolates towards the calculated target time scale."
+    }
+  ],
+  "dependencies": [
+    "chronal_affected_node.gd (custom script, see usage)",
+    "chronal_distortion.gdshader (custom shader, see usage)",
+    "Godot Engine (for Engine.get_physics_interpolation_fraction())"
+  ],
+  "verdict": "Time itself becomes a fragile echo of Lyra's fading self, a relentless current that either drowns her in chaos or offers a fleeting, agonizing breath of clarity.",
+  "impact": "This mechanic will fundamentally alter the player's perception of time and urgency, directly translating Lyra's internal struggle and external threats into a visceral, ever-changing pace of gameplay. Every moment of clarity gained from a memory fragment will feel like a hard-won reprieve, while every loss or close encounter with the Silence will plunge the player into a frantic, disorienting race against time, making the act of survival and memory reclamation deeply personal and intensely felt.",
+  "score": 85,
+  "inventedAt": "2026-11-29T09:36:34.142Z"
+}

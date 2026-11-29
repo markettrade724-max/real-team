@@ -1,0 +1,86 @@
+{
+  "name": "mnemonic_structural_desynthesis",
+  "label": "The Architecture of Forgetting",
+  "domain": "world",
+  "godotFeature": "PhysicsServer3D for dynamic collision and structural integrity manipulation, ShaderMaterial for visual state transitions, AnimationPlayer for collapse/reconstruction.",
+  "poeticVision": "The player will experience profound destabilization as the very ground beneath them, the walls enclosing them, and the pathways ahead physically desynchronize and vanish, or become treacherous, mirroring Lyra's internal loss of self. Each architectural rupture is a visceral reminder of a memory unravelling, forcing split-second decisions not just about navigation but about what identity fragments are critically holding the world together. There's a constant, terrifying question: \"If I lose *this* memory, will the path ahead simply cease to exist?\"",
+  "usage": "Attach this script to a Node3D that acts as a container for an architectural piece. This Node3D should have a MeshInstance3D, a StaticBody3D, and optionally an AnimationPlayer as direct children. Configure the 'memory_tag' to associate this piece with a specific memory. A central 'Memory Manager' (not provided in this recipe) would then call the 'desynthesize()' or 'resynthesize()' methods on instances of this script when the corresponding memory is lost or recovered. The MeshInstance3D should use a ShaderMaterial with a shader that exposes a float uniform named 'desynthesis_factor' (or whatever 'desynthesis_shader_param' is set to) to control the visual transition.",
+  "parameters": [
+    {
+      "name": "memory_tag",
+      "type": "String",
+      "default": "default_memory",
+      "description": "Unique identifier for the memory associated with this architectural piece."
+    },
+    {
+      "name": "initial_state_coherent",
+      "type": "bool",
+      "default": "true",
+      "description": "If true, the piece starts in a solid, coherent state. Otherwise, it starts desynthesized."
+    },
+    {
+      "name": "coherent_collision_layer",
+      "type": "int",
+      "default": "1",
+      "description": "Collision layer when the piece is coherent."
+    },
+    {
+      "name": "coherent_collision_mask",
+      "type": "int",
+      "default": "1",
+      "description": "Collision mask when the piece is coherent."
+    },
+    {
+      "name": "desynthesized_collision_layer",
+      "type": "int",
+      "default": "0",
+      "description": "Collision layer when the piece is desynthesized (e.g., 0 to disable collision)."
+    },
+    {
+      "name": "desynthesized_collision_mask",
+      "type": "int",
+      "default": "0",
+      "description": "Collision mask when the piece is desynthesized (e.g., 0 to disable collision)."
+    },
+    {
+      "name": "desynthesized_body_mode",
+      "type": "PhysicsServer3D.BodyMode",
+      "default": "PhysicsServer3D.BODY_MODE_STATIC",
+      "description": "Physics body mode when desynthesized (e.g., STATIC for vanishing, RIGID for collapsing)."
+    },
+    {
+      "name": "desynthesis_duration",
+      "type": "float",
+      "default": "0.5",
+      "description": "Duration of the visual desynthesis/resynthesis animation in seconds."
+    },
+    {
+      "name": "desynthesis_shader_param",
+      "type": "String",
+      "default": "desynthesis_factor",
+      "description": "Name of the shader uniform parameter controlling the desynthesis effect."
+    },
+    {
+      "name": "animation_collapse_name",
+      "type": "String",
+      "default": "collapse",
+      "description": "Name of the AnimationPlayer animation to play when desynthesizing."
+    },
+    {
+      "name": "animation_reconstruct_name",
+      "type": "String",
+      "default": "reconstruct",
+      "description": "Name of the AnimationPlayer animation to play when resynthesizing."
+    }
+  ],
+  "dependencies": [
+    "MeshInstance3D (child node)",
+    "StaticBody3D (child node)",
+    "AnimationPlayer (child node, optional)",
+    "ShaderMaterial (applied to MeshInstance3D, using mnemonic_structural_desynthesis.gdshader)"
+  ],
+  "verdict": "A brilliant mechanism that transmutes the abstract agony of self-loss into the visceral, crumbling architecture of a forgotten world, forcing players to confront their identity with every collapsing step.",
+  "impact": "This invention fundamentally transforms environmental interaction from static backdrops into dynamic, existential threats. Players will constantly question the stability of their world, making every step a gamble against forgetting. It elevates navigation from a purely physical challenge to a deeply personal struggle for identity, where the very ground beneath Lyra's feet is a manifestation of her crumbling self.",
+  "score": 92,
+  "inventedAt": "2026-11-29T09:45:36.825Z"
+}

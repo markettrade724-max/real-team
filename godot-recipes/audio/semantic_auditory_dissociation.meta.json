@@ -1,0 +1,50 @@
+{
+  "name": "semantic_auditory_dissociation",
+  "label": "The Silence's Whisper of Meaninglessness",
+  "domain": "audio",
+  "godotFeature": "AudioServer with custom AudioEffect plugins and real-time AudioBus manipulation",
+  "poeticVision": "The world's sounds unravel, not into chaos, but into an unsettling tapestry of meaningless vibration. As Lyra loses herself, the comforting or alarming anchors of sound detach, leaving her to interpret raw acoustic data without the blueprint of memory. A hunter's roar might sound like a distant lullaby, a loved one's plea like static, forcing a frantic re-learning of reality through sheer, panicked observation, mirroring Lyra's own desperate fight to re-anchor her mind.",
+  "usage": "The code-agent should instantiate this `semantic_auditory_dissociation.gd` script as a Node in the scene tree (e.g., as a child of a global AudioManager or GameState node). It must configure the `affected_bus_names` array in the Inspector to include the names of the audio buses that should be affected (e.g., \"DangerCues\", \"Dialogue\", \"Environmental\"). These buses must be pre-configured in Godot's Project Settings -> Audio -> Buses. The `effect_strength_curve` should be assigned a `Curve` resource to define how Lyra's normalized memory loss (0.0 to 1.0) maps to the intensity of the audio effects. When Lyra's memory loss state changes, the code-agent calls the `apply_dissociation_effect(memory_loss_normalized: float)` method on this node, passing a value from 0.0 (no memory loss, no effect) to 1.0 (full memory loss, maximum effect). This will dynamically add, update, or remove `AudioEffectDistortion` and `AudioEffectChorus` on the specified audio buses, making sounds progressively more distorted and 'swimmy' as memory loss increases, forcing the player to re-interpret auditory information.",
+  "parameters": [
+    {
+      "name": "affected_bus_names",
+      "type": "Array[String]",
+      "default": "[\"DangerCues\", \"Dialogue\", \"Environmental\"]",
+      "description": "Names of the audio buses to apply dissociation effects to. These buses must exist in Project Settings -> Audio -> Buses."
+    },
+    {
+      "name": "effect_strength_curve",
+      "type": "Curve",
+      "default": "null",
+      "description": "A Curve resource that maps Lyra's normalized memory loss (0.0 to 1.0) to the overall strength of the dissociation effects (0.0 to 1.0)."
+    },
+    {
+      "name": "max_distortion_drive",
+      "type": "float",
+      "default": "0.8",
+      "description": "The maximum drive value for the distortion effect when memory loss is at its peak (1.0). Ranges from 0.0 to 1.0."
+    },
+    {
+      "name": "max_chorus_rate",
+      "type": "float",
+      "default": "1.5",
+      "description": "The maximum rate (in Hz) for the chorus effect when memory loss is at its peak (1.0). Ranges from 0.0 to 10.0."
+    },
+    {
+      "name": "max_chorus_depth",
+      "type": "float",
+      "default": "0.8",
+      "description": "The maximum depth (normalized, 0.0-1.0) for the chorus effect when memory loss is at its peak (1.0). This is internally scaled to milliseconds."
+    }
+  ],
+  "dependencies": [
+    "AudioServer",
+    "AudioEffectDistortion",
+    "AudioEffectChorus",
+    "Curve"
+  ],
+  "verdict": "A symphony of forgotten meanings, this invention masterfully twists the familiar into a terrifying echo of Lyra's dissolving self, forcing players to hear the silence of their own unraveling.",
+  "impact": "This mechanic will profoundly deepen the player's empathy for Lyra's struggle. It transforms auditory cues from simple information into a constant, unsettling puzzle, forcing players to actively re-interpret their environment. Every sound becomes a potential trap or a false comfort, amplifying the game's core themes of identity loss and desperate survival. The world itself becomes a mirror of Lyra's fracturing mind, making the player feel her disorientation and panic firsthand, directly impacting their ability to survive and make meaningful choices.",
+  "score": 92,
+  "inventedAt": "2026-11-29T09:43:20.365Z"
+}
