@@ -133,8 +133,8 @@ func die() -> void:
 	    queue_free()
 
 # New methods to allow other scripts to query player health
-func get_current_health() -> int:
-	return int(current_health) # Cast to int for return type
+func get_current_health() -> float: # Changed return type to float
+	return current_health
 
 func get_max_health() -> float: # Changed return type to float
 	return max_health
