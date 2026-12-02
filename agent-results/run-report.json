@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-01T2319",
-  "mode": "game-fix",
+  "runId": "2026-12-02T0401",
+  "mode": "screenplay-production",
   "success": true,
-  "timestamp": "2026-12-01T23:20:31.266Z",
-  "totalDuration": "62.7s",
+  "timestamp": "2026-12-02T04:10:48.150Z",
+  "totalDuration": "558.9s",
   "budget": {
-    "total": 7,
+    "total": 6,
     "limit": 40,
-    "left": 33,
+    "left": 34,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 7,
+        "total": 6,
         "limit": 20,
-        "left": 13,
+        "left": 14,
         "exhausted": false,
         "library": 0,
-        "agents": 7
+        "agents": 6
       },
       {
         "key": "KEY_2",
@@ -35,24 +35,64 @@
     "percent": "100%"
   },
   "series": {
-    "episodes": 51,
-    "next": 55
+    "episodes": 52,
+    "next": 56
   },
   "progress": {
-    "nextEpisode": 55,
-    "totalEpisodes": 55,
+    "nextEpisode": 56,
+    "totalEpisodes": 56,
     "gamesDone": 1
   },
   "agents": {
-    "gamefix": {
+    "screenplay": {
       "success": true,
-      "duration": "59.1s",
+      "duration": "—",
+      "error": null
+    },
+    "voice": {
+      "success": true,
+      "duration": "15.1s",
+      "error": null
+    },
+    "scene": {
+      "success": true,
+      "duration": "2ms",
+      "error": null
+    },
+    "visual": {
+      "success": true,
+      "duration": "17.7s",
+      "error": null
+    },
+    "subtitle": {
+      "success": true,
+      "duration": "13ms",
+      "error": null
+    },
+    "music": {
+      "success": true,
+      "duration": "4ms",
+      "error": null
+    },
+    "edit": {
+      "success": true,
+      "duration": "419.2s",
+      "error": null
+    },
+    "trailer": {
+      "success": true,
+      "duration": "25.9s",
+      "error": null
+    },
+    "upload": {
+      "success": true,
+      "duration": "21ms",
       "error": null
     }
   },
   "summary": {
-    "total": 1,
-    "passed": 1,
+    "total": 9,
+    "passed": 9,
     "failed": 0
   }
 }
