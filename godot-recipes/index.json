@@ -1,5 +1,297 @@
 [
   {
+    "name": "procedural_stellar_ruin_galaxy_grammar",
+    "label": "Stellar Ruin Context-Free Galaxy Grammar",
+    "domain": "world",
+    "godotFeature": "Godot 4.6.2 Custom Node3D procedural generation pipeline with Shape Grammar parsing and runtime MultiMeshInstance3D scattering",
+    "poeticVision": "You will feel the crushing terror of an infinite, shifting galaxy of forgotten memories, where every star system collapses behind you as the Silence rewrites the stellar topology in real-time.",
+    "usage": "Attach this script to a Node3D in your Godot 4.6.2 scene. Assign the player path to stream contextual memory ruins in real-time using context-free grammar shape parsing, ensuring the Silence destroys the topology behind Lyra as she runs.",
+    "parameters": [
+      {
+        "name": "chunk_size",
+        "type": "float",
+        "default": "64.0",
+        "description": "Size of each procedural memory chunk boundary."
+      },
+      {
+        "name": "render_distance",
+        "type": "int",
+        "default": "3",
+        "description": "Radius of chunks generated around the player."
+      },
+      {
+        "name": "player_path",
+        "type": "NodePath",
+        "default": "",
+        "description": "Path to Lyra's character node to track spatial progression."
+      }
+    ],
+    "dependencies": [
+      "Node3D",
+      "MeshInstance3D",
+      "BoxMesh",
+      "StandardMaterial3D"
+    ],
+    "verdict": "A brilliant synthesis of context-free procedural generation and relentless survival pressure that turns every step into a desperate sentence written against the void.",
+    "impact": "Transforms level streaming into a breathless flight through collapsing grammatical memory-worlds where the terrain itself rewrites behind the fleeing player under the pressure of the Silence.",
+    "score": 88,
+    "inventedAt": "2026-12-06T09:37:45.834Z"
+  },
+  {
+    "name": "mnemonic_heartbeat_dissolution_display",
+    "label": "The Fading Pulse UI",
+    "domain": "ui",
+    "godotFeature": "Godot 4.6.2 CanvasItem::_draw() with custom procedural fragment shaders driving real-time structural alpha decay and chromatic aberration",
+    "poeticVision": "You feel the terror of your own mind dissolving as the health bars and minimaps physically fray, untwining into meaningless data dust with every heartbeat of the pursuing Silence.",
+    "usage": "Attach this shader to a CanvasItem or Control node overlay in Godot 4.6.2. Bind 'identity_loss' to Lyra's current memory degradation metric and 'hunter_proximity' to the physical distance of the Silence hunters to dynamically disintegrate the UI elements into data dust.",
+    "parameters": [
+      {
+        "name": "identity_loss",
+        "type": "float",
+        "default": "0.0",
+        "description": "Percentage of Lyra's identity lost, accelerating UI polygon decay."
+      },
+      {
+        "name": "hunter_proximity",
+        "type": "float",
+        "default": "0.0",
+        "description": "Closeness of Silence hunters, triggering real-time structural alpha decay and chromatic aberration."
+      },
+      {
+        "name": "noise_texture",
+        "type": "sampler2D",
+        "default": "null",
+        "description": "Procedural noise pattern used to drive the pixel erosion granularity."
+      }
+    ],
+    "dependencies": [
+      "Control",
+      "FastNoiseLite texture for noise_texture uniform"
+    ],
+    "verdict": "When the interface itself forgets what it is, the player no longer just watches Lyra die—they feel their own consciousness fraying into the void.",
+    "impact": "Transforms the standard heads-up display from a static utility into a visceral, degrading countdown of Lyra's vanishing humanity and the approaching Silence.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:37:39.841Z"
+  },
+  {
+    "name": "mnemonic_pitch_sunder_acoustics",
+    "label": "Mnemonic Pitch Sunder Acoustics",
+    "domain": "audio",
+    "godotFeature": "Godot 4.6.2 AudioEffectPitchShift combined with procedural AudioStreamGenerator for real-time acoustic identity tearing",
+    "poeticVision": "You feel your own memories tearing away as the Silence's hunting frequencies warp the pitch of the world around you, transforming your footsteps and breath into discordant proof of your fading self.",
+    "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2. Call set_identity_and_threat(identity, threat) each frame during Lyra's run sequences to dynamically warp world audio and synthesize procedural identity-tearing dissonance as the Silence closes in.",
+    "parameters": [
+      {
+        "name": "identity_percentage",
+        "type": "float",
+        "default": "100.0",
+        "description": "Lyra's remaining identity percentage (0 to 100), scaling audio distortion and pitch descent."
+      },
+      {
+        "name": "hunter_proximity",
+        "type": "float",
+        "default": "0.0",
+        "description": "Distance factor of Silence hunters (0 to 1), compounding reverb and dissonance frequencies."
+      },
+      {
+        "name": "base_pitch_shift",
+        "type": "float",
+        "default": "0.0",
+        "description": "Baseline pitch modulation offset."
+      }
+    ],
+    "dependencies": [
+      "AudioStreamPlayer",
+      "AudioStreamGenerator",
+      "AudioEffectPitchShift",
+      "AudioEffectReverb"
+    ],
+    "verdict": "A brilliant masterclass in ludic acoustics where the terrifying pitch-shift of your own fading mind makes forgetting sound as lethal as any blade.",
+    "impact": "Transforms auditory feedback into an intimate, mechanical manifestation of cognitive decay, directly tying the player's survival mechanics to a haunting, procedurally warped soundscape that heightens the terror of the Silence.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:37:04.583Z"
+  },
+  {
+    "name": "mnemic_omniscience_pursuit_ai",
+    "label": "Omniscient Mnemonic Stalker",
+    "domain": "ai",
+    "godotFeature": "NavigationAgent3D with dynamic NavigationServer3D region baking and procedural obstacle avoidance overrides",
+    "poeticVision": "The chilling terror of realizing the hunter does not chase your current position, but actively predicts the exact memories you are trying to forget, warping the labyrinth ahead of your footsteps.",
+    "usage": "Attach this script to a Node3D acting as a Silence hunter. Ensure a NavigationAgent3D is its child. The hunter dynamically reads Lyra's identity shard inventory to warp its predictive intercept vector using NavigationServer3D, collapsing structural paths right before Lyra reaches them.",
+    "parameters": [
+      {
+        "name": "prediction_weight",
+        "type": "float",
+        "default": "1.5",
+        "description": "Multiplication factor scaling prediction distance based on held memory shards."
+      },
+      {
+        "name": "collapse_threshold",
+        "type": "float",
+        "default": "4.0",
+        "description": "Proximity distance to trigger structural memory node collapses."
+      },
+      {
+        "name": "base_speed",
+        "type": "float",
+        "default": "6.5",
+        "description": "Base movement velocity of the Silence hunter before shard scaling."
+      }
+    ],
+    "dependencies": [
+      "NavigationAgent3D",
+      "MeshInstance3D"
+    ],
+    "verdict": "When the pursuer maps the architecture of your forgetting, every retrieved memory becomes a heavier anchor dragging you toward structural collapse.",
+    "impact": "Transforms standard chase mechanics into an existential dread by making the hunter predict the player's identity trajectory, directly penalizing asset hoarding and forcing continuous, harrowing forward momentum.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:36:58.480Z"
+  },
+  {
+    "name": "mnemonic_fragmentation_chromatic_aberration_mesh",
+    "label": "Mnemonic Fragmentation Chromatic Aberration Mesh",
+    "domain": "shaders",
+    "godotFeature": "Godot 4.6.2 CompositorEffect with custom compute shader for real-time per-pixel chromatic displacement driven by memory decay density textures",
+    "poeticVision": "You feel your very identity splitting apart in real-time as the world's light refracts into jagged, bleeding color bands whenever the Silence's hunters draw near, forcing you to chase fleeing memory shards through a shattered spectrum of your own forgotten past.",
+    "usage": "Attach this shader to a full-screen QuadMesh in the CompositorEffect pipeline or standard post-process pass. Supply a dynamic identity-decay weight map to decay_texture to trigger real-time per-pixel chromatic displacement as the Silence hunters approach Lyra.",
+    "parameters": [
+      {
+        "name": "aberration_intensity",
+        "type": "float",
+        "default": "0.02",
+        "description": "Base intensity of RGB channel splitting driven by memory loss thresholds."
+      },
+      {
+        "name": "time_scale",
+        "type": "float",
+        "default": "2.0",
+        "description": "Speed of the procedural voronoi grid jitter representing cognitive destabilization."
+      }
+    ],
+    "dependencies": [
+      "MeshInstance3D with QuadMesh",
+      "ShaderMaterial",
+      "Dynamic decay density texture target"
+    ],
+    "verdict": "A brilliant synthesis of chromatic terror and identity dissolution that weaponizes the renderer itself to make forgetting feel physically fatal.",
+    "impact": "The visual fracturing of color channels dynamically tied to memory decay and hunter proximity transforms standard screen filters into an oppressive, visceral mechanical feedback loop of self-loss.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:36:52.350Z"
+  },
+  {
+    "name": "mnemonic_vector_shearing_surge",
+    "label": "Mnemonic Vector Shearing Surge",
+    "domain": "movement",
+    "godotFeature": "Godot 4.6.2 PhysicsServer3D custom body state integration and direct linear velocity tensor manipulation",
+    "poeticVision": "The player feels the terrifying sensation of their physical momentum ripping apart from their identity, where executing a desperate evasive dash leaves a trailing physical echo of mass that the Silence's hunters intercept instead of her actual fleeting self.",
+    "usage": "Attach this script to Lyra's player RigidBody3D node. When the player presses the dash action while fleeing the Silence's hunters, it consumes identity health, splits the physical velocity vector via PhysicsServer3D state integration, and leaves behind a fading kinematic echo that misdirects incoming predatory entities.",
+    "parameters": [
+      {
+        "name": "identity_health",
+        "type": "float",
+        "default": "100.0",
+        "description": "The current integrity of Lyra's memory pool used as a resource for evasive maneuvers."
+      },
+      {
+        "name": "shear_cost",
+        "type": "float",
+        "default": "25.0",
+        "description": "Amount of identity health drained per vector shear dash."
+      },
+      {
+        "name": "dash_impulse",
+        "type": "float",
+        "default": "35.0",
+        "description": "The magnitude of the burst velocity applied during the shear."
+      },
+      {
+        "name": "echo_duration",
+        "type": "float",
+        "default": "1.2",
+        "description": "Lifetime in seconds of the decoy kinematic echo left behind for hunters."
+      }
+    ],
+    "dependencies": [
+      "RigidBody3D node configured in Godot 4.6.2",
+      "Input map containing the 'dash' action"
+    ],
+    "verdict": "A breathtaking mechanical embodiment of self-erasure where surviving the chase requires leaving pieces of your soul behind for the hunters to consume.",
+    "impact": "It forces the player to literally spend pieces of their memory and identity as a physical resource to survive the Silence, turning every evasive maneuver into a heart-wrenching trade-off between dodging death and losing who they are.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:36:43.233Z"
+  },
+  {
+    "name": "temporal_shard_hindsight_lock",
+    "label": "Temporal Shard Hindsight Lock",
+    "domain": "time",
+    "godotFeature": "Godot 4.6.2 SceneReplicationPeer and custom AnimationPlayer track interpolation for rewind-state collision validation",
+    "poeticVision": "The terror of realizing your past actions are being hunted down by your future self. You leave physical echo-shards of your escape paths that the Silence weaponizes against you, forcing you to constantly outrun not just the pursuers, but the very memories of your previous survival attempts.",
+    "usage": "Attach this script to Lyra's CharacterBody2D node in the stellar memory ruins scene. Call trigger_hindsight_lock() when the Silence forces a temporal fault, creating a defensive echo-shard trap while draining identity fragments.",
+    "parameters": [
+      {
+        "name": "speed",
+        "type": "float",
+        "default": "300.0",
+        "description": "Lyra's movement velocity through crumbling memory-worlds."
+      },
+      {
+        "name": "buffer_capacity",
+        "type": "int",
+        "default": "300",
+        "description": "Maximum kinematic states stored for the hindsight lock."
+      },
+      {
+        "name": "rewind_penalty",
+        "type": "float",
+        "default": "0.15",
+        "description": "Identity loss percentage triggered upon executing a temporal rewind."
+      }
+    ],
+    "dependencies": [
+      "AnimationPlayer",
+      "Sprite2D"
+    ],
+    "verdict": "By forcing Lyra to outrun the literal echo of her own choices, this mechanic turns memory into both anchor and executioner.",
+    "impact": "Transforms spatial navigation into an agonizing tactical choice where every past movement recorded becomes a weapon the Silence can turn against the player, fusing identity loss with mechanical punishment.",
+    "score": 88,
+    "inventedAt": "2026-12-06T09:36:06.989Z"
+  },
+  {
+    "name": "temporal_identity_debt_drain",
+    "label": "Temporal Identity Debt Drain",
+    "domain": "Time & Memory",
+    "godotFeature": "Godot 4.6.2 SceneTreeTimer combined with custom Compute Shaders for real-time temporal distortion per vertex",
+    "poeticVision": "You feel the panic of borrowing seconds from your own future to survive an immediate strike by the Silence’s hunters, watching your past self dissolve into ash as the debt comes due.",
+    "usage": "Attach this shader to the memory-ruin environment meshes to visually render the temporal distortion and memory decay when Lyra incurs identity debt against the Silence's hunters.",
+    "parameters": [
+      {
+        "name": "time_distortion",
+        "type": "float",
+        "default": "0.0",
+        "description": "Controls the magnitude of vertex deformation during temporal evasion."
+      },
+      {
+        "name": "ghost_position",
+        "type": "vec3",
+        "default": "vec3(0.0)",
+        "description": "The world position of the past ghost entity for proximity distortion."
+      },
+      {
+        "name": "memory_decay",
+        "type": "float",
+        "default": "0.0",
+        "description": "Visual tint and degradation factor representing lost identity fragments."
+      }
+    ],
+    "dependencies": [
+      "MeshInstance3D with a ShaderMaterial utilizing this shader"
+    ],
+    "verdict": "By forcing the player to mortgage tomorrow to survive today, this mechanic turns the agony of self-loss into an unforgettable gameplay weapon.",
+    "impact": "It forces players to literally trade their future stability for immediate survival, turning every defensive reflex into a permanent loss of their own narrative identity.",
+    "score": 92,
+    "inventedAt": "2026-12-06T09:36:01.143Z"
+  },
+  {
     "name": "mnemonic_structural_echoes",
     "label": "Ghost Architectures",
     "domain": "Time & Memory",

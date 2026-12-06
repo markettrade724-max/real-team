@@ -1,0 +1,42 @@
+{
+  "name": "mnemonic_vector_shearing_surge",
+  "label": "Mnemonic Vector Shearing Surge",
+  "domain": "movement",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D custom body state integration and direct linear velocity tensor manipulation",
+  "poeticVision": "The player feels the terrifying sensation of their physical momentum ripping apart from their identity, where executing a desperate evasive dash leaves a trailing physical echo of mass that the Silence's hunters intercept instead of her actual fleeting self.",
+  "usage": "Attach this script to Lyra's player RigidBody3D node. When the player presses the dash action while fleeing the Silence's hunters, it consumes identity health, splits the physical velocity vector via PhysicsServer3D state integration, and leaves behind a fading kinematic echo that misdirects incoming predatory entities.",
+  "parameters": [
+    {
+      "name": "identity_health",
+      "type": "float",
+      "default": "100.0",
+      "description": "The current integrity of Lyra's memory pool used as a resource for evasive maneuvers."
+    },
+    {
+      "name": "shear_cost",
+      "type": "float",
+      "default": "25.0",
+      "description": "Amount of identity health drained per vector shear dash."
+    },
+    {
+      "name": "dash_impulse",
+      "type": "float",
+      "default": "35.0",
+      "description": "The magnitude of the burst velocity applied during the shear."
+    },
+    {
+      "name": "echo_duration",
+      "type": "float",
+      "default": "1.2",
+      "description": "Lifetime in seconds of the decoy kinematic echo left behind for hunters."
+    }
+  ],
+  "dependencies": [
+    "RigidBody3D node configured in Godot 4.6.2",
+    "Input map containing the 'dash' action"
+  ],
+  "verdict": "A breathtaking mechanical embodiment of self-erasure where surviving the chase requires leaving pieces of your soul behind for the hunters to consume.",
+  "impact": "It forces the player to literally spend pieces of their memory and identity as a physical resource to survive the Silence, turning every evasive maneuver into a heart-wrenching trade-off between dodging death and losing who they are.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:36:43.233Z"
+}

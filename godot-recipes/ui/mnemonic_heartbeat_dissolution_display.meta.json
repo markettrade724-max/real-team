@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_heartbeat_dissolution_display",
+  "label": "The Fading Pulse UI",
+  "domain": "ui",
+  "godotFeature": "Godot 4.6.2 CanvasItem::_draw() with custom procedural fragment shaders driving real-time structural alpha decay and chromatic aberration",
+  "poeticVision": "You feel the terror of your own mind dissolving as the health bars and minimaps physically fray, untwining into meaningless data dust with every heartbeat of the pursuing Silence.",
+  "usage": "Attach this shader to a CanvasItem or Control node overlay in Godot 4.6.2. Bind 'identity_loss' to Lyra's current memory degradation metric and 'hunter_proximity' to the physical distance of the Silence hunters to dynamically disintegrate the UI elements into data dust.",
+  "parameters": [
+    {
+      "name": "identity_loss",
+      "type": "float",
+      "default": "0.0",
+      "description": "Percentage of Lyra's identity lost, accelerating UI polygon decay."
+    },
+    {
+      "name": "hunter_proximity",
+      "type": "float",
+      "default": "0.0",
+      "description": "Closeness of Silence hunters, triggering real-time structural alpha decay and chromatic aberration."
+    },
+    {
+      "name": "noise_texture",
+      "type": "sampler2D",
+      "default": "null",
+      "description": "Procedural noise pattern used to drive the pixel erosion granularity."
+    }
+  ],
+  "dependencies": [
+    "Control",
+    "FastNoiseLite texture for noise_texture uniform"
+  ],
+  "verdict": "When the interface itself forgets what it is, the player no longer just watches Lyra die—they feel their own consciousness fraying into the void.",
+  "impact": "Transforms the standard heads-up display from a static utility into a visceral, degrading countdown of Lyra's vanishing humanity and the approaching Silence.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:37:39.841Z"
+}

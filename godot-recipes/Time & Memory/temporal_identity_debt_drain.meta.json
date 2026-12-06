@@ -1,0 +1,35 @@
+{
+  "name": "temporal_identity_debt_drain",
+  "label": "Temporal Identity Debt Drain",
+  "domain": "Time & Memory",
+  "godotFeature": "Godot 4.6.2 SceneTreeTimer combined with custom Compute Shaders for real-time temporal distortion per vertex",
+  "poeticVision": "You feel the panic of borrowing seconds from your own future to survive an immediate strike by the Silence’s hunters, watching your past self dissolve into ash as the debt comes due.",
+  "usage": "Attach this shader to the memory-ruin environment meshes to visually render the temporal distortion and memory decay when Lyra incurs identity debt against the Silence's hunters.",
+  "parameters": [
+    {
+      "name": "time_distortion",
+      "type": "float",
+      "default": "0.0",
+      "description": "Controls the magnitude of vertex deformation during temporal evasion."
+    },
+    {
+      "name": "ghost_position",
+      "type": "vec3",
+      "default": "vec3(0.0)",
+      "description": "The world position of the past ghost entity for proximity distortion."
+    },
+    {
+      "name": "memory_decay",
+      "type": "float",
+      "default": "0.0",
+      "description": "Visual tint and degradation factor representing lost identity fragments."
+    }
+  ],
+  "dependencies": [
+    "MeshInstance3D with a ShaderMaterial utilizing this shader"
+  ],
+  "verdict": "By forcing the player to mortgage tomorrow to survive today, this mechanic turns the agony of self-loss into an unforgettable gameplay weapon.",
+  "impact": "It forces players to literally trade their future stability for immediate survival, turning every defensive reflex into a permanent loss of their own narrative identity.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:36:01.143Z"
+}

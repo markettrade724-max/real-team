@@ -1,0 +1,31 @@
+{
+  "name": "mnemonic_fragmentation_chromatic_aberration_mesh",
+  "label": "Mnemonic Fragmentation Chromatic Aberration Mesh",
+  "domain": "shaders",
+  "godotFeature": "Godot 4.6.2 CompositorEffect with custom compute shader for real-time per-pixel chromatic displacement driven by memory decay density textures",
+  "poeticVision": "You feel your very identity splitting apart in real-time as the world's light refracts into jagged, bleeding color bands whenever the Silence's hunters draw near, forcing you to chase fleeing memory shards through a shattered spectrum of your own forgotten past.",
+  "usage": "Attach this shader to a full-screen QuadMesh in the CompositorEffect pipeline or standard post-process pass. Supply a dynamic identity-decay weight map to decay_texture to trigger real-time per-pixel chromatic displacement as the Silence hunters approach Lyra.",
+  "parameters": [
+    {
+      "name": "aberration_intensity",
+      "type": "float",
+      "default": "0.02",
+      "description": "Base intensity of RGB channel splitting driven by memory loss thresholds."
+    },
+    {
+      "name": "time_scale",
+      "type": "float",
+      "default": "2.0",
+      "description": "Speed of the procedural voronoi grid jitter representing cognitive destabilization."
+    }
+  ],
+  "dependencies": [
+    "MeshInstance3D with QuadMesh",
+    "ShaderMaterial",
+    "Dynamic decay density texture target"
+  ],
+  "verdict": "A brilliant synthesis of chromatic terror and identity dissolution that weaponizes the renderer itself to make forgetting feel physically fatal.",
+  "impact": "The visual fracturing of color channels dynamically tied to memory decay and hunter proximity transforms standard screen filters into an oppressive, visceral mechanical feedback loop of self-loss.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:36:52.350Z"
+}

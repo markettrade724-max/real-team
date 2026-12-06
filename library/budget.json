@@ -1,9 +1,97 @@
 {
-  "date": "2026-12-05",
-  "total": 0,
+  "date": "2026-12-06",
+  "total": 20,
   "limit": 20,
   "library": 0,
-  "agents": 0,
-  "exhausted": false,
-  "log": []
+  "agents": 12,
+  "exhausted": true,
+  "log": [
+    {
+      "time": "09:35:56",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 1,
+      "left": 19
+    },
+    {
+      "time": "09:35:57",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 2,
+      "left": 18
+    },
+    {
+      "time": "09:35:59",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 3,
+      "left": 17
+    },
+    {
+      "time": "09:36:01",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 4,
+      "left": 16
+    },
+    {
+      "time": "09:36:03",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 5,
+      "left": 15
+    },
+    {
+      "time": "09:36:05",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 6,
+      "left": 14
+    },
+    {
+      "time": "09:36:07",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 7,
+      "left": 13
+    },
+    {
+      "time": "09:36:08",
+      "caller": "inventor-agent",
+      "success": false,
+      "total": 8,
+      "left": 12,
+      "errorType": "503"
+    },
+    {
+      "time": "09:36:39",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 9,
+      "left": 11
+    },
+    {
+      "time": "09:36:42",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 10,
+      "left": 10
+    },
+    {
+      "time": "09:36:43",
+      "caller": "inventor-agent",
+      "success": true,
+      "total": 11,
+      "left": 9
+    },
+    {
+      "time": "09:36:44",
+      "caller": "inventor-agent",
+      "success": false,
+      "total": 12,
+      "left": 8,
+      "errorType": "429_RPD"
+    }
+  ],
+  "exhaustedAt": "2026-12-06T09:36:44.958Z"
 }

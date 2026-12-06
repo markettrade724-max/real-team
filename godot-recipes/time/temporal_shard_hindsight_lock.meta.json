@@ -1,0 +1,36 @@
+{
+  "name": "temporal_shard_hindsight_lock",
+  "label": "Temporal Shard Hindsight Lock",
+  "domain": "time",
+  "godotFeature": "Godot 4.6.2 SceneReplicationPeer and custom AnimationPlayer track interpolation for rewind-state collision validation",
+  "poeticVision": "The terror of realizing your past actions are being hunted down by your future self. You leave physical echo-shards of your escape paths that the Silence weaponizes against you, forcing you to constantly outrun not just the pursuers, but the very memories of your previous survival attempts.",
+  "usage": "Attach this script to Lyra's CharacterBody2D node in the stellar memory ruins scene. Call trigger_hindsight_lock() when the Silence forces a temporal fault, creating a defensive echo-shard trap while draining identity fragments.",
+  "parameters": [
+    {
+      "name": "speed",
+      "type": "float",
+      "default": "300.0",
+      "description": "Lyra's movement velocity through crumbling memory-worlds."
+    },
+    {
+      "name": "buffer_capacity",
+      "type": "int",
+      "default": "300",
+      "description": "Maximum kinematic states stored for the hindsight lock."
+    },
+    {
+      "name": "rewind_penalty",
+      "type": "float",
+      "default": "0.15",
+      "description": "Identity loss percentage triggered upon executing a temporal rewind."
+    }
+  ],
+  "dependencies": [
+    "AnimationPlayer",
+    "Sprite2D"
+  ],
+  "verdict": "By forcing Lyra to outrun the literal echo of her own choices, this mechanic turns memory into both anchor and executioner.",
+  "impact": "Transforms spatial navigation into an agonizing tactical choice where every past movement recorded becomes a weapon the Silence can turn against the player, fusing identity loss with mechanical punishment.",
+  "score": 88,
+  "inventedAt": "2026-12-06T09:36:06.989Z"
+}

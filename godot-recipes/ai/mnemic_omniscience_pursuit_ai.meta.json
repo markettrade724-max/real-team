@@ -1,0 +1,36 @@
+{
+  "name": "mnemic_omniscience_pursuit_ai",
+  "label": "Omniscient Mnemonic Stalker",
+  "domain": "ai",
+  "godotFeature": "NavigationAgent3D with dynamic NavigationServer3D region baking and procedural obstacle avoidance overrides",
+  "poeticVision": "The chilling terror of realizing the hunter does not chase your current position, but actively predicts the exact memories you are trying to forget, warping the labyrinth ahead of your footsteps.",
+  "usage": "Attach this script to a Node3D acting as a Silence hunter. Ensure a NavigationAgent3D is its child. The hunter dynamically reads Lyra's identity shard inventory to warp its predictive intercept vector using NavigationServer3D, collapsing structural paths right before Lyra reaches them.",
+  "parameters": [
+    {
+      "name": "prediction_weight",
+      "type": "float",
+      "default": "1.5",
+      "description": "Multiplication factor scaling prediction distance based on held memory shards."
+    },
+    {
+      "name": "collapse_threshold",
+      "type": "float",
+      "default": "4.0",
+      "description": "Proximity distance to trigger structural memory node collapses."
+    },
+    {
+      "name": "base_speed",
+      "type": "float",
+      "default": "6.5",
+      "description": "Base movement velocity of the Silence hunter before shard scaling."
+    }
+  ],
+  "dependencies": [
+    "NavigationAgent3D",
+    "MeshInstance3D"
+  ],
+  "verdict": "When the pursuer maps the architecture of your forgetting, every retrieved memory becomes a heavier anchor dragging you toward structural collapse.",
+  "impact": "Transforms standard chase mechanics into an existential dread by making the hunter predict the player's identity trajectory, directly penalizing asset hoarding and forcing continuous, harrowing forward momentum.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:36:58.480Z"
+}

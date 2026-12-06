@@ -1,0 +1,38 @@
+{
+  "name": "mnemonic_pitch_sunder_acoustics",
+  "label": "Mnemonic Pitch Sunder Acoustics",
+  "domain": "audio",
+  "godotFeature": "Godot 4.6.2 AudioEffectPitchShift combined with procedural AudioStreamGenerator for real-time acoustic identity tearing",
+  "poeticVision": "You feel your own memories tearing away as the Silence's hunting frequencies warp the pitch of the world around you, transforming your footsteps and breath into discordant proof of your fading self.",
+  "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2. Call set_identity_and_threat(identity, threat) each frame during Lyra's run sequences to dynamically warp world audio and synthesize procedural identity-tearing dissonance as the Silence closes in.",
+  "parameters": [
+    {
+      "name": "identity_percentage",
+      "type": "float",
+      "default": "100.0",
+      "description": "Lyra's remaining identity percentage (0 to 100), scaling audio distortion and pitch descent."
+    },
+    {
+      "name": "hunter_proximity",
+      "type": "float",
+      "default": "0.0",
+      "description": "Distance factor of Silence hunters (0 to 1), compounding reverb and dissonance frequencies."
+    },
+    {
+      "name": "base_pitch_shift",
+      "type": "float",
+      "default": "0.0",
+      "description": "Baseline pitch modulation offset."
+    }
+  ],
+  "dependencies": [
+    "AudioStreamPlayer",
+    "AudioStreamGenerator",
+    "AudioEffectPitchShift",
+    "AudioEffectReverb"
+  ],
+  "verdict": "A brilliant masterclass in ludic acoustics where the terrifying pitch-shift of your own fading mind makes forgetting sound as lethal as any blade.",
+  "impact": "Transforms auditory feedback into an intimate, mechanical manifestation of cognitive decay, directly tying the player's survival mechanics to a haunting, procedurally warped soundscape that heightens the terror of the Silence.",
+  "score": 92,
+  "inventedAt": "2026-12-06T09:37:04.583Z"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "procedural_stellar_ruin_galaxy_grammar",
+  "label": "Stellar Ruin Context-Free Galaxy Grammar",
+  "domain": "world",
+  "godotFeature": "Godot 4.6.2 Custom Node3D procedural generation pipeline with Shape Grammar parsing and runtime MultiMeshInstance3D scattering",
+  "poeticVision": "You will feel the crushing terror of an infinite, shifting galaxy of forgotten memories, where every star system collapses behind you as the Silence rewrites the stellar topology in real-time.",
+  "usage": "Attach this script to a Node3D in your Godot 4.6.2 scene. Assign the player path to stream contextual memory ruins in real-time using context-free grammar shape parsing, ensuring the Silence destroys the topology behind Lyra as she runs.",
+  "parameters": [
+    {
+      "name": "chunk_size",
+      "type": "float",
+      "default": "64.0",
+      "description": "Size of each procedural memory chunk boundary."
+    },
+    {
+      "name": "render_distance",
+      "type": "int",
+      "default": "3",
+      "description": "Radius of chunks generated around the player."
+    },
+    {
+      "name": "player_path",
+      "type": "NodePath",
+      "default": "",
+      "description": "Path to Lyra's character node to track spatial progression."
+    }
+  ],
+  "dependencies": [
+    "Node3D",
+    "MeshInstance3D",
+    "BoxMesh",
+    "StandardMaterial3D"
+  ],
+  "verdict": "A brilliant synthesis of context-free procedural generation and relentless survival pressure that turns every step into a desperate sentence written against the void.",
+  "impact": "Transforms level streaming into a breathless flight through collapsing grammatical memory-worlds where the terrain itself rewrites behind the fleeing player under the pressure of the Silence.",
+  "score": 88,
+  "inventedAt": "2026-12-06T09:37:45.834Z"
+}
