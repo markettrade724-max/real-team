@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-07T1630",
+  "runId": "2026-12-07T2033",
   "mode": "screenplay-production",
-  "success": false,
-  "timestamp": "2026-12-07T16:31:18.871Z",
-  "totalDuration": "48.1s",
+  "success": true,
+  "timestamp": "2026-12-07T20:42:09.939Z",
+  "totalDuration": "548.4s",
   "budget": {
-    "total": 5,
+    "total": 12,
     "limit": 40,
-    "left": 35,
+    "left": 28,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 5,
+        "total": 12,
         "limit": 20,
-        "left": 15,
+        "left": 8,
         "exhausted": false,
         "library": 0,
-        "agents": 5
+        "agents": 12
       },
       {
         "key": "KEY_2",
@@ -35,24 +35,64 @@
     "percent": "100%"
   },
   "series": {
-    "episodes": 52,
-    "next": 56
+    "episodes": 53,
+    "next": 57
   },
   "progress": {
-    "nextEpisode": 56,
-    "totalEpisodes": 56,
+    "nextEpisode": 57,
+    "totalEpisodes": 57,
     "gamesDone": 1
   },
   "agents": {
     "screenplay": {
-      "success": false,
+      "success": true,
       "duration": "—",
-      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "error": null
+    },
+    "voice": {
+      "success": true,
+      "duration": "11.5s",
+      "error": null
+    },
+    "scene": {
+      "success": true,
+      "duration": "1ms",
+      "error": null
+    },
+    "visual": {
+      "success": true,
+      "duration": "17.7s",
+      "error": null
+    },
+    "subtitle": {
+      "success": true,
+      "duration": "14ms",
+      "error": null
+    },
+    "music": {
+      "success": true,
+      "duration": "5ms",
+      "error": null
+    },
+    "edit": {
+      "success": true,
+      "duration": "397.2s",
+      "error": null
+    },
+    "trailer": {
+      "success": true,
+      "duration": "24.9s",
+      "error": null
+    },
+    "upload": {
+      "success": true,
+      "duration": "20ms",
+      "error": null
     }
   },
   "summary": {
-    "total": 1,
-    "passed": 0,
-    "failed": 1
+    "total": 9,
+    "passed": 9,
+    "failed": 0
   }
 }

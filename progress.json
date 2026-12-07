@@ -1,17 +1,10 @@
 {
   "version": "1.1",
-  "updatedAt": "2026-12-07T16:31:18.866Z",
-  "current": {
-    "type": "episode",
-    "episode": 56,
-    "id": null,
-    "startedAt": "2026-12-07T16:30:30.808Z",
-    "updatedAt": "2026-12-07T16:31:18.866Z",
-    "failReason": "screenplay-failed: Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"me"
-  },
+  "updatedAt": "2026-12-07T20:42:09.934Z",
+  "current": null,
   "series": {
-    "nextEpisode": 56,
-    "totalEpisodes": 56,
+    "nextEpisode": 57,
+    "totalEpisodes": 57,
     "episodes": {
       "1": {
         "status": "complete",
@@ -1609,17 +1602,33 @@
         "failReason": null
       },
       "56": {
-        "status": "failed",
-        "completedSteps": [],
-        "pendingSteps": [
+        "status": "complete",
+        "completedSteps": [
           "backbone",
           "scenes",
           "dialogue"
         ],
-        "data": {},
+        "pendingSteps": [],
+        "data": {
+          "backbone": {
+            "savedAt": "2026-12-07T20:33:39.996Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "scenes": {
+            "savedAt": "2026-12-07T20:34:18.539Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "dialogue": {
+            "savedAt": "2026-12-07T20:34:38.685Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          }
+        },
         "startedAt": "2026-12-07T16:30:30.808Z",
-        "completedAt": null,
-        "failReason": "screenplay-failed: Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"me"
+        "completedAt": "2026-12-07T20:42:09.934Z",
+        "failReason": null
       }
     }
   },
