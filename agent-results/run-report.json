@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-08T1605",
+  "runId": "2026-12-08T1921",
   "mode": "game-fix",
-  "success": false,
-  "timestamp": "2026-12-08T16:05:49.523Z",
-  "totalDuration": "41.8s",
+  "success": true,
+  "timestamp": "2026-12-08T19:22:23.776Z",
+  "totalDuration": "60.2s",
   "budget": {
-    "total": 6,
+    "total": 10,
     "limit": 40,
-    "left": 34,
+    "left": 30,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 6,
+        "total": 10,
         "limit": 20,
-        "left": 14,
+        "left": 10,
         "exhausted": false,
         "library": 0,
-        "agents": 6
+        "agents": 10
       },
       {
         "key": "KEY_2",
@@ -45,14 +45,14 @@
   },
   "agents": {
     "gamefix": {
-      "success": false,
-      "duration": "41.8s",
-      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experien"
+      "success": true,
+      "duration": "55.0s",
+      "error": null
     }
   },
   "summary": {
     "total": 1,
-    "passed": 0,
-    "failed": 1
+    "passed": 1,
+    "failed": 0
   }
 }
