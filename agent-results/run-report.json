@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-07T2033",
-  "mode": "screenplay-production",
-  "success": true,
-  "timestamp": "2026-12-07T20:42:09.939Z",
-  "totalDuration": "548.4s",
+  "runId": "2026-12-08T1231",
+  "mode": "game-fix",
+  "success": false,
+  "timestamp": "2026-12-08T12:31:55.976Z",
+  "totalDuration": "47.6s",
   "budget": {
-    "total": 12,
+    "total": 2,
     "limit": 40,
-    "left": 28,
+    "left": 38,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 12,
+        "total": 2,
         "limit": 20,
-        "left": 8,
+        "left": 18,
         "exhausted": false,
         "library": 0,
-        "agents": 12
+        "agents": 2
       },
       {
         "key": "KEY_2",
@@ -44,55 +44,15 @@
     "gamesDone": 1
   },
   "agents": {
-    "screenplay": {
-      "success": true,
-      "duration": "—",
-      "error": null
-    },
-    "voice": {
-      "success": true,
-      "duration": "11.5s",
-      "error": null
-    },
-    "scene": {
-      "success": true,
-      "duration": "1ms",
-      "error": null
-    },
-    "visual": {
-      "success": true,
-      "duration": "17.7s",
-      "error": null
-    },
-    "subtitle": {
-      "success": true,
-      "duration": "14ms",
-      "error": null
-    },
-    "music": {
-      "success": true,
-      "duration": "5ms",
-      "error": null
-    },
-    "edit": {
-      "success": true,
-      "duration": "397.2s",
-      "error": null
-    },
-    "trailer": {
-      "success": true,
-      "duration": "24.9s",
-      "error": null
-    },
-    "upload": {
-      "success": true,
-      "duration": "20ms",
-      "error": null
+    "gamefix": {
+      "success": false,
+      "duration": "47.6s",
+      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experien"
     }
   },
   "summary": {
-    "total": 9,
-    "passed": 9,
-    "failed": 0
+    "total": 1,
+    "passed": 0,
+    "failed": 1
   }
 }

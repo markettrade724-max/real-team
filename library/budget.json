@@ -1,99 +1,26 @@
 {
-  "date": "2026-12-07",
-  "total": 12,
+  "date": "2026-12-08",
+  "total": 2,
   "limit": 20,
   "library": 0,
-  "agents": 12,
+  "agents": 2,
   "exhausted": false,
   "log": [
     {
-      "time": "10:40:00",
-      "caller": "screenplay-agent",
-      "success": true,
+      "time": "12:31:08",
+      "caller": "code-agent-fix",
+      "success": false,
       "total": 1,
-      "left": 19
+      "left": 19,
+      "errorType": "503"
     },
     {
-      "time": "10:40:03",
-      "caller": "screenplay-agent",
+      "time": "12:31:39",
+      "caller": "code-agent-fix",
       "success": false,
       "total": 2,
       "left": 18,
       "errorType": "503"
-    },
-    {
-      "time": "10:40:35",
-      "caller": "screenplay-agent",
-      "success": false,
-      "total": 3,
-      "left": 17,
-      "errorType": "503"
-    },
-    {
-      "time": "16:30:45",
-      "caller": "screenplay-agent",
-      "success": false,
-      "total": 4,
-      "left": 16,
-      "errorType": "503"
-    },
-    {
-      "time": "16:31:18",
-      "caller": "screenplay-agent",
-      "success": false,
-      "total": 5,
-      "left": 15,
-      "errorType": "503"
-    },
-    {
-      "time": "20:33:16",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 6,
-      "left": 14
-    },
-    {
-      "time": "20:33:19",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 7,
-      "left": 13
-    },
-    {
-      "time": "20:33:32",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 8,
-      "left": 12
-    },
-    {
-      "time": "20:33:55",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 9,
-      "left": 11
-    },
-    {
-      "time": "20:34:05",
-      "caller": "screenplay-agent",
-      "success": false,
-      "total": 10,
-      "left": 10,
-      "errorType": "json_truncated"
-    },
-    {
-      "time": "20:34:13",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 11,
-      "left": 9
-    },
-    {
-      "time": "20:34:33",
-      "caller": "screenplay-agent",
-      "success": true,
-      "total": 12,
-      "left": 8
     }
   ]
 }
