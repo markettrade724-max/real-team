@@ -1,85 +1,41 @@
 {
-  "date": "2026-12-08",
-  "total": 10,
+  "date": "2026-12-09",
+  "total": 4,
   "limit": 20,
   "library": 0,
-  "agents": 10,
+  "agents": 4,
   "exhausted": false,
   "log": [
     {
-      "time": "12:31:08",
-      "caller": "code-agent-fix",
+      "time": "13:52:11",
+      "caller": "screenplay-agent",
       "success": false,
       "total": 1,
       "left": 19,
       "errorType": "503"
     },
     {
-      "time": "12:31:39",
-      "caller": "code-agent-fix",
-      "success": false,
+      "time": "13:52:42",
+      "caller": "screenplay-agent",
+      "success": true,
       "total": 2,
-      "left": 18,
-      "errorType": "503"
+      "left": 18
     },
     {
-      "time": "16:05:07",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "13:52:50",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 3,
-      "left": 17
+      "left": 17,
+      "errorType": "503"
     },
     {
-      "time": "16:05:11",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "13:53:23",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 4,
-      "left": 16
-    },
-    {
-      "time": "16:05:13",
-      "caller": "code-agent-fix",
-      "success": false,
-      "total": 5,
-      "left": 15,
+      "left": 16,
       "errorType": "503"
-    },
-    {
-      "time": "16:05:45",
-      "caller": "code-agent-fix",
-      "success": false,
-      "total": 6,
-      "left": 14,
-      "errorType": "503"
-    },
-    {
-      "time": "19:21:23",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 7,
-      "left": 13
-    },
-    {
-      "time": "19:21:24",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 8,
-      "left": 12
-    },
-    {
-      "time": "19:21:33",
-      "caller": "code-agent-fix",
-      "success": false,
-      "total": 9,
-      "left": 11,
-      "errorType": "503"
-    },
-    {
-      "time": "19:22:04",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 10,
-      "left": 10
     }
   ]
 }
