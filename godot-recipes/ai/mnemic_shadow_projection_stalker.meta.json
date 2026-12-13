@@ -1,0 +1,42 @@
+{
+  "name": "mnemic_shadow_projection_stalker",
+  "label": "The Predator of Forgotten Footsteps",
+  "domain": "ai",
+  "godotFeature": "Godot 4.6.2 NavigationAgent3D combined with procedural vertex shader displacement for shadow clones",
+  "poeticVision": "You feel the absolute dread of being hunted not by an external monster, but by the physical manifestations of the very memories you are failing to hold onto, turning your own forgotten past into an aggressive shadow that mimics your desperate escape vectors.",
+  "usage": "Attach this script to a CharacterBody3D node with a child NavigationAgent3D. Assign the player NodePath in the inspector. The hunter records the player's historical positions and projects an interception vector using Godot 4.6.2 NavigationAgent3D, embodying the relentless Silence.",
+  "parameters": [
+    {
+      "name": "player_path",
+      "type": "NodePath",
+      "default": "",
+      "description": "Path to Lyra's character node to track her historical positions."
+    },
+    {
+      "name": "history_delay",
+      "type": "float",
+      "default": "1.5",
+      "description": "Time lag for shadow projection based on past movement."
+    },
+    {
+      "name": "prediction_weight",
+      "type": "float",
+      "default": "0.7",
+      "description": "Weight applied to velocity extrapolation for predictive interception."
+    },
+    {
+      "name": "max_speed",
+      "type": "float",
+      "default": "6.0",
+      "description": "Movement speed of the memory shadow hunter."
+    }
+  ],
+  "dependencies": [
+    "NavigationAgent3D",
+    "CharacterBody3D"
+  ],
+  "verdict": "By turning memory tracking into a predictive predator, this invention makes the player's own history the most terrifying obstacle in the ruins.",
+  "impact": "Transforms the mechanical pursuit into an existential mirror, forcing the player to literally outrun their own past mistakes as delayed ghosts seal off escape vectors.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:11:12.082Z"
+}

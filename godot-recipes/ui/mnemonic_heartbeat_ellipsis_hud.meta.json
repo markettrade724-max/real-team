@@ -1,0 +1,29 @@
+{
+  "name": "mnemonic_heartbeat_ellipsis_hud",
+  "label": "Mnemonic Heartbeat Ellipsis HUD",
+  "domain": "ui",
+  "godotFeature": "CanvasItem._draw() custom procedural vector paths with dynamic curve smoothing and dynamic font char truncation",
+  "poeticVision": "As the Silence encroaches and memory fragments slip away, your health and identity do not drop with numbers or simple bars—they vanish as the words of your own name and vital statistics literally bleed away into ellipses and silence, forcing you to feel the terrifying erasure of your self on the screen.",
+  "usage": "Attach this script to a Control node in Godot 4.6.2. Bind player_proximity to the distance/threat level of the Silence hunters to dynamically decay Lyra's name into ellipses and draw a jagged vector waveform.",
+  "parameters": [
+    {
+      "name": "player_proximity",
+      "type": "float",
+      "default": "0.0",
+      "description": "Normalized threat factor from 0.0 (safe) to 1.0 (imminent erasure)."
+    },
+    {
+      "name": "identity_string",
+      "type": "String",
+      "default": "\"LYRA VANCE\"",
+      "description": "The base identity string that dissolves into ellipses as decay increases."
+    }
+  ],
+  "dependencies": [
+    "Control node"
+  ],
+  "verdict": "When your very name bleeds into dots upon the screen, survival ceases to be a metric and becomes an agonizing battle to remember who you are.",
+  "impact": "Transforming UI health meters into the literal typographic erasure of the player's name directly fuses the game's central narrative grief of self-loss with high-tension real-time survival feedback.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:11:21.355Z"
+}

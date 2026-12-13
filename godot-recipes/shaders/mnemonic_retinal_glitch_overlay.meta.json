@@ -1,0 +1,30 @@
+{
+  "name": "mnemonic_retinal_glitch_overlay",
+  "label": "Retinal Glitch of the Fading Self",
+  "domain": "shaders",
+  "godotFeature": "Godot 4.6.2 CanvasLayer with custom screen-space fragment shader using texture-lookup displacement and chromatic aberration based on identity degradation vectors",
+  "poeticVision": "You feel your very perception of reality tearing apart as the Silence closes in; the screen shatters into chromatic echoes and digital memory-tears that force you to run harder just to keep your vision coherent.",
+  "usage": "Attach this custom GLSL fragment shader to a ColorRect inside a CanvasLayer node set to layer 128. Dynamically update 'identity_decay' as Lyra loses memory shards and 'hunter_proximity' as Silence entities approach to fracture visual perception per the soul document.",
+  "parameters": [
+    {
+      "name": "identity_decay",
+      "type": "float",
+      "default": "0.3",
+      "description": "Represents the degree of memory loss; higher values increase chromatic aberration and digital tearing."
+    },
+    {
+      "name": "hunter_proximity",
+      "type": "float",
+      "default": "0.0",
+      "description": "Driven by distance to Silence hunters; scales glitch intensity and dynamic screen static."
+    }
+  ],
+  "dependencies": [
+    "CanvasLayer",
+    "ColorRect"
+  ],
+  "verdict": "A brilliant technical translation of fading memory into a terrifying visual assault that forces the player to outrun their own erasure.",
+  "impact": "It visually translates the agony of self-loss and imminent physical pursuit directly onto the player's perception, making every near-miss with the Silence a visceral, chromatic fight for visual and existential coherence.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:10:36.473Z"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "mnemonic_horizon_eclipse_fog",
+  "label": "Mnemonic Horizon Eclipse Fog",
+  "domain": "world",
+  "godotFeature": "Godot 4.6.2 VolumetricFog density and temporal reprojection parameter manipulation via custom compute shaders",
+  "poeticVision": "You feel the crushing weight of forgetting as the horizon itself swallows your past. A wall of rolling, sentient fog consumes the stellar ruins ahead, its density driven by your dwindling memory fragments, turning the space into a suffocating trap where every breath and step shrinks your safe perimeter.",
+  "usage": "Attach this script to a WorldEnvironment node in Godot 4.6.2. As Lyra loses identity fragments, the compute shader dynamically increases the VolumetricFog density in real-time, shrinking the safe perimeter and forcing tactical survival choices.",
+  "parameters": [
+    {
+      "name": "identity_loss_rate",
+      "type": "float",
+      "default": "0.05",
+      "description": "Rate at which identity dissolves per second, driving fog density."
+    },
+    {
+      "name": "base_density",
+      "type": "float",
+      "default": "0.1",
+      "description": "Base volumetric fog density when identity is fully intact."
+    }
+  ],
+  "dependencies": [
+    "WorldEnvironment"
+  ],
+  "verdict": "When code itself begins to forget, the engine and the soul bleed into a single, terrifying horizon.",
+  "impact": "Transforms the technical layer of Godot's RenderingDevice into an agonizing visceral experience where cognitive decay visibly shrinks the navigable world through suffocating volumetric fog.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:11:27.199Z"
+}

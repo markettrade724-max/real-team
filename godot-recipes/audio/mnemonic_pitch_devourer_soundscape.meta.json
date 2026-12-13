@@ -1,0 +1,42 @@
+{
+  "name": "mnemonic_pitch_devourer_soundscape",
+  "label": "Pitch Devourer Soundscape",
+  "domain": "audio",
+  "godotFeature": "AudioEffectPitchShift combined with AudioEffectCapture and procedural AudioStreamGenerator playback",
+  "poeticVision": "As the Silence's hunter closes in, the pitch of the entire stellar ruin drops into an agonizing, slow-motion crawl, stealing your own voice's frequency until speech becomes a heavy, drowning distortion of your fading past.",
+  "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2. Ensure the Master audio bus has an AudioEffectPitchShift applied at the end of its effect chain to dynamically drop the soundscape pitch as the Silence hunter approaches.",
+  "parameters": [
+    {
+      "name": "hunter_path",
+      "type": "NodePath",
+      "default": "",
+      "description": "Path to the Identity Hunter node in the scene."
+    },
+    {
+      "name": "max_distance",
+      "type": "float",
+      "default": "50.0",
+      "description": "Distance at which the pitch shift effect begins to take full cognitive decay effect."
+    },
+    {
+      "name": "min_pitch",
+      "type": "float",
+      "default": "0.4",
+      "description": "Lowest pitch scale multiplier when the hunter is right on top of Lyra."
+    },
+    {
+      "name": "max_pitch",
+      "type": "float",
+      "default": "1.0",
+      "description": "Normal pitch scale multiplier when the hunter is far away."
+    }
+  ],
+  "dependencies": [
+    "AudioStreamPlayer",
+    "AudioEffectPitchShift on Master Bus"
+  ],
+  "verdict": "When the universe itself slows down to swallow your voice, survival ceases to be a reflex and becomes a desperate orchestration against oblivion.",
+  "impact": "Transforms auditory feedback into an immediate, physical terror where the dying pitch of the world mimics Lyra's dying identity, turning spatial distance into a visceral threat that constricts both movement and voice.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:11:16.733Z"
+}

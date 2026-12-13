@@ -1,0 +1,30 @@
+{
+  "name": "mnemonic_fragmentation_executioner_blade",
+  "label": "The Blade of Forgetting",
+  "domain": "weapons",
+  "godotFeature": "Node3D mesh deformation with custom vertex shaders and physics-based ragdoll shedding",
+  "poeticVision": "You swing your only weapon against the Silence's hounds, but every successful strike shatters a physical piece of your own blade—which is forged from your forgotten childhood memories. To deal lethal damage, you must willingly carve away the last remaining proof of who you were, feeling the physical weight of your sword and your soul grow lighter, duller, and closer to nothingness with every glorious, tragic blow.",
+  "usage": "Attach this script to a Node3D containing the BladeMesh. When Lyra strikes a Silence hunter, durability decreases, weapon scales down, and a physical memory-shard RigidBody is spawned into the world, trading identity and weapon mass for lethal kinetic impact.",
+  "parameters": [
+    {
+      "name": "max_durability",
+      "type": "int",
+      "default": "5",
+      "description": "Total memory shards embedded in the blade before complete dissolution."
+    },
+    {
+      "name": "shard_scene",
+      "type": "PackedScene",
+      "default": "null",
+      "description": "RigidBody scene representing the physical memory fragment shed upon striking."
+    }
+  ],
+  "dependencies": [
+    "MeshInstance3D",
+    "ShaderMaterial"
+  ],
+  "verdict": "By turning the sword into a dying memory, this mechanic forces the player to bleed their very soul to survive the dark.",
+  "impact": "Transforms weapon durability from a tedious maintenance chore into an agonizing, existential sacrifice where every successful strike permanently erases the player's identity and shrinks their physical reach.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:11:31.672Z"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "mnemonic_identity_blood_weapon",
+  "label": "The Scythe of Fading Names",
+  "domain": "weapons",
+  "godotFeature": "Godot 4.6.2 ComputeShader and RDTexture with dynamic vertex displacement via PhysicsServer2D/3D custom forces",
+  "poeticVision": "You swing a weapon forged from your own forgotten memories; the heavier the blow against the Silence's hounds, the more of your own identity shatters into physical shrapnel, turning self-loss into your only offensive leverage.",
+  "usage": "Attach this compute shader script to a RenderingDevice pipeline in Godot 4.6.2 to dynamically disintegrate and displace weapon mesh vertices based on Lyra's remaining identity health pool when striking the Silence's hunters.",
+  "parameters": [
+    {
+      "name": "vertex_count",
+      "type": "uint",
+      "default": "1024",
+      "description": "Total number of vertices in the scythe mesh buffer."
+    },
+    {
+      "name": "attack_intensity",
+      "type": "float",
+      "default": "1.5",
+      "description": "Multiplier for vertex displacement during combat strikes."
+    },
+    {
+      "name": "identity_health",
+      "type": "float",
+      "default": "1.0",
+      "description": "Current percentage of retained identity, scaling down weapon integrity."
+    }
+  ],
+  "dependencies": [
+    "RenderingDevice",
+    "RDShaderFile",
+    "RDVertexAttribute"
+  ],
+  "verdict": "A brilliant mechanical synthesis of the soul's central paradox, weaponizing forgetting into a desperate, beautiful struggle for survival.",
+  "impact": "Transforms self-loss into a visceral combat mechanic where every heavy blow deforms both the enemy space and Lyra's remaining identity through compute-driven vertex displacement.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:10:16.781Z"
+}

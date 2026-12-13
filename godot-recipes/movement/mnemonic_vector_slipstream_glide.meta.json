@@ -1,0 +1,41 @@
+{
+  "name": "mnemonic_vector_slipstream_glide",
+  "label": "Mnemonic Vector Slipstream Glide",
+  "domain": "movement",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D custom velocity integration callback and body_set_direct_state_callback",
+  "poeticVision": "You feel the agonizing pull of your identity being erased behind you as sliding through collapsing stellar memory shards propels you forward with dangerous, physics-bending momentum. Every glide tests your precise risk management: maintain velocity to outrun the Silence's hunting entities, or bleed speed to anchor fading fragments of who you once were.",
+  "usage": "Attach this script as a child node of a stellar memory sector scene containing a RigidBody3D player. It intercepts physics integration via PhysicsServer3D to apply dynamic drag and vector shearing based on Lyra's current identity decay percentage.",
+  "parameters": [
+    {
+      "name": "base_drag",
+      "type": "float",
+      "default": "0.05",
+      "description": "Base linear drag coefficient during slipstream glide."
+    },
+    {
+      "name": "decay_drag_multiplier",
+      "type": "float",
+      "default": "3.5",
+      "description": "Multiplier scaling drag relative to identity decay percentage."
+    },
+    {
+      "name": "max_velocity",
+      "type": "float",
+      "default": "45.0",
+      "description": "Hard velocity ceiling preventing physical instability."
+    },
+    {
+      "name": "centrifugal_shear",
+      "type": "float",
+      "default": "1.2",
+      "description": "Factor determining how angular rotation distorts linear velocity."
+    }
+  ],
+  "dependencies": [
+    "RigidBody3D"
+  ],
+  "verdict": "This mechanism turns the terrifying physics of erasure into an unforgettable, high-velocity dance with oblivion.",
+  "impact": "Transforms movement into a heartbreaking tactical dilemma where preserving physical momentum directly accelerates the irreversible loss of Lyra's memories.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:10:31.783Z"
+}

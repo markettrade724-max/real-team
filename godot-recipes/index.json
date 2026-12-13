@@ -1,5 +1,316 @@
 [
   {
+    "name": "mnemonic_fragmentation_executioner_blade",
+    "label": "The Blade of Forgetting",
+    "domain": "weapons",
+    "godotFeature": "Node3D mesh deformation with custom vertex shaders and physics-based ragdoll shedding",
+    "poeticVision": "You swing your only weapon against the Silence's hounds, but every successful strike shatters a physical piece of your own blade—which is forged from your forgotten childhood memories. To deal lethal damage, you must willingly carve away the last remaining proof of who you were, feeling the physical weight of your sword and your soul grow lighter, duller, and closer to nothingness with every glorious, tragic blow.",
+    "usage": "Attach this script to a Node3D containing the BladeMesh. When Lyra strikes a Silence hunter, durability decreases, weapon scales down, and a physical memory-shard RigidBody is spawned into the world, trading identity and weapon mass for lethal kinetic impact.",
+    "parameters": [
+      {
+        "name": "max_durability",
+        "type": "int",
+        "default": "5",
+        "description": "Total memory shards embedded in the blade before complete dissolution."
+      },
+      {
+        "name": "shard_scene",
+        "type": "PackedScene",
+        "default": "null",
+        "description": "RigidBody scene representing the physical memory fragment shed upon striking."
+      }
+    ],
+    "dependencies": [
+      "MeshInstance3D",
+      "ShaderMaterial"
+    ],
+    "verdict": "By turning the sword into a dying memory, this mechanic forces the player to bleed their very soul to survive the dark.",
+    "impact": "Transforms weapon durability from a tedious maintenance chore into an agonizing, existential sacrifice where every successful strike permanently erases the player's identity and shrinks their physical reach.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:11:31.672Z"
+  },
+  {
+    "name": "mnemonic_horizon_eclipse_fog",
+    "label": "Mnemonic Horizon Eclipse Fog",
+    "domain": "world",
+    "godotFeature": "Godot 4.6.2 VolumetricFog density and temporal reprojection parameter manipulation via custom compute shaders",
+    "poeticVision": "You feel the crushing weight of forgetting as the horizon itself swallows your past. A wall of rolling, sentient fog consumes the stellar ruins ahead, its density driven by your dwindling memory fragments, turning the space into a suffocating trap where every breath and step shrinks your safe perimeter.",
+    "usage": "Attach this script to a WorldEnvironment node in Godot 4.6.2. As Lyra loses identity fragments, the compute shader dynamically increases the VolumetricFog density in real-time, shrinking the safe perimeter and forcing tactical survival choices.",
+    "parameters": [
+      {
+        "name": "identity_loss_rate",
+        "type": "float",
+        "default": "0.05",
+        "description": "Rate at which identity dissolves per second, driving fog density."
+      },
+      {
+        "name": "base_density",
+        "type": "float",
+        "default": "0.1",
+        "description": "Base volumetric fog density when identity is fully intact."
+      }
+    ],
+    "dependencies": [
+      "WorldEnvironment"
+    ],
+    "verdict": "When code itself begins to forget, the engine and the soul bleed into a single, terrifying horizon.",
+    "impact": "Transforms the technical layer of Godot's RenderingDevice into an agonizing visceral experience where cognitive decay visibly shrinks the navigable world through suffocating volumetric fog.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:11:27.199Z"
+  },
+  {
+    "name": "mnemonic_heartbeat_ellipsis_hud",
+    "label": "Mnemonic Heartbeat Ellipsis HUD",
+    "domain": "ui",
+    "godotFeature": "CanvasItem._draw() custom procedural vector paths with dynamic curve smoothing and dynamic font char truncation",
+    "poeticVision": "As the Silence encroaches and memory fragments slip away, your health and identity do not drop with numbers or simple bars—they vanish as the words of your own name and vital statistics literally bleed away into ellipses and silence, forcing you to feel the terrifying erasure of your self on the screen.",
+    "usage": "Attach this script to a Control node in Godot 4.6.2. Bind player_proximity to the distance/threat level of the Silence hunters to dynamically decay Lyra's name into ellipses and draw a jagged vector waveform.",
+    "parameters": [
+      {
+        "name": "player_proximity",
+        "type": "float",
+        "default": "0.0",
+        "description": "Normalized threat factor from 0.0 (safe) to 1.0 (imminent erasure)."
+      },
+      {
+        "name": "identity_string",
+        "type": "String",
+        "default": "\"LYRA VANCE\"",
+        "description": "The base identity string that dissolves into ellipses as decay increases."
+      }
+    ],
+    "dependencies": [
+      "Control node"
+    ],
+    "verdict": "When your very name bleeds into dots upon the screen, survival ceases to be a metric and becomes an agonizing battle to remember who you are.",
+    "impact": "Transforming UI health meters into the literal typographic erasure of the player's name directly fuses the game's central narrative grief of self-loss with high-tension real-time survival feedback.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:11:21.355Z"
+  },
+  {
+    "name": "mnemonic_pitch_devourer_soundscape",
+    "label": "Pitch Devourer Soundscape",
+    "domain": "audio",
+    "godotFeature": "AudioEffectPitchShift combined with AudioEffectCapture and procedural AudioStreamGenerator playback",
+    "poeticVision": "As the Silence's hunter closes in, the pitch of the entire stellar ruin drops into an agonizing, slow-motion crawl, stealing your own voice's frequency until speech becomes a heavy, drowning distortion of your fading past.",
+    "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2. Ensure the Master audio bus has an AudioEffectPitchShift applied at the end of its effect chain to dynamically drop the soundscape pitch as the Silence hunter approaches.",
+    "parameters": [
+      {
+        "name": "hunter_path",
+        "type": "NodePath",
+        "default": "",
+        "description": "Path to the Identity Hunter node in the scene."
+      },
+      {
+        "name": "max_distance",
+        "type": "float",
+        "default": "50.0",
+        "description": "Distance at which the pitch shift effect begins to take full cognitive decay effect."
+      },
+      {
+        "name": "min_pitch",
+        "type": "float",
+        "default": "0.4",
+        "description": "Lowest pitch scale multiplier when the hunter is right on top of Lyra."
+      },
+      {
+        "name": "max_pitch",
+        "type": "float",
+        "default": "1.0",
+        "description": "Normal pitch scale multiplier when the hunter is far away."
+      }
+    ],
+    "dependencies": [
+      "AudioStreamPlayer",
+      "AudioEffectPitchShift on Master Bus"
+    ],
+    "verdict": "When the universe itself slows down to swallow your voice, survival ceases to be a reflex and becomes a desperate orchestration against oblivion.",
+    "impact": "Transforms auditory feedback into an immediate, physical terror where the dying pitch of the world mimics Lyra's dying identity, turning spatial distance into a visceral threat that constricts both movement and voice.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:11:16.733Z"
+  },
+  {
+    "name": "mnemic_shadow_projection_stalker",
+    "label": "The Predator of Forgotten Footsteps",
+    "domain": "ai",
+    "godotFeature": "Godot 4.6.2 NavigationAgent3D combined with procedural vertex shader displacement for shadow clones",
+    "poeticVision": "You feel the absolute dread of being hunted not by an external monster, but by the physical manifestations of the very memories you are failing to hold onto, turning your own forgotten past into an aggressive shadow that mimics your desperate escape vectors.",
+    "usage": "Attach this script to a CharacterBody3D node with a child NavigationAgent3D. Assign the player NodePath in the inspector. The hunter records the player's historical positions and projects an interception vector using Godot 4.6.2 NavigationAgent3D, embodying the relentless Silence.",
+    "parameters": [
+      {
+        "name": "player_path",
+        "type": "NodePath",
+        "default": "",
+        "description": "Path to Lyra's character node to track her historical positions."
+      },
+      {
+        "name": "history_delay",
+        "type": "float",
+        "default": "1.5",
+        "description": "Time lag for shadow projection based on past movement."
+      },
+      {
+        "name": "prediction_weight",
+        "type": "float",
+        "default": "0.7",
+        "description": "Weight applied to velocity extrapolation for predictive interception."
+      },
+      {
+        "name": "max_speed",
+        "type": "float",
+        "default": "6.0",
+        "description": "Movement speed of the memory shadow hunter."
+      }
+    ],
+    "dependencies": [
+      "NavigationAgent3D",
+      "CharacterBody3D"
+    ],
+    "verdict": "By turning memory tracking into a predictive predator, this invention makes the player's own history the most terrifying obstacle in the ruins.",
+    "impact": "Transforms the mechanical pursuit into an existential mirror, forcing the player to literally outrun their own past mistakes as delayed ghosts seal off escape vectors.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:11:12.082Z"
+  },
+  {
+    "name": "mnemonic_retinal_glitch_overlay",
+    "label": "Retinal Glitch of the Fading Self",
+    "domain": "shaders",
+    "godotFeature": "Godot 4.6.2 CanvasLayer with custom screen-space fragment shader using texture-lookup displacement and chromatic aberration based on identity degradation vectors",
+    "poeticVision": "You feel your very perception of reality tearing apart as the Silence closes in; the screen shatters into chromatic echoes and digital memory-tears that force you to run harder just to keep your vision coherent.",
+    "usage": "Attach this custom GLSL fragment shader to a ColorRect inside a CanvasLayer node set to layer 128. Dynamically update 'identity_decay' as Lyra loses memory shards and 'hunter_proximity' as Silence entities approach to fracture visual perception per the soul document.",
+    "parameters": [
+      {
+        "name": "identity_decay",
+        "type": "float",
+        "default": "0.3",
+        "description": "Represents the degree of memory loss; higher values increase chromatic aberration and digital tearing."
+      },
+      {
+        "name": "hunter_proximity",
+        "type": "float",
+        "default": "0.0",
+        "description": "Driven by distance to Silence hunters; scales glitch intensity and dynamic screen static."
+      }
+    ],
+    "dependencies": [
+      "CanvasLayer",
+      "ColorRect"
+    ],
+    "verdict": "A brilliant technical translation of fading memory into a terrifying visual assault that forces the player to outrun their own erasure.",
+    "impact": "It visually translates the agony of self-loss and imminent physical pursuit directly onto the player's perception, making every near-miss with the Silence a visceral, chromatic fight for visual and existential coherence.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:10:36.473Z"
+  },
+  {
+    "name": "mnemonic_vector_slipstream_glide",
+    "label": "Mnemonic Vector Slipstream Glide",
+    "domain": "movement",
+    "godotFeature": "Godot 4.6.2 PhysicsServer3D custom velocity integration callback and body_set_direct_state_callback",
+    "poeticVision": "You feel the agonizing pull of your identity being erased behind you as sliding through collapsing stellar memory shards propels you forward with dangerous, physics-bending momentum. Every glide tests your precise risk management: maintain velocity to outrun the Silence's hunting entities, or bleed speed to anchor fading fragments of who you once were.",
+    "usage": "Attach this script as a child node of a stellar memory sector scene containing a RigidBody3D player. It intercepts physics integration via PhysicsServer3D to apply dynamic drag and vector shearing based on Lyra's current identity decay percentage.",
+    "parameters": [
+      {
+        "name": "base_drag",
+        "type": "float",
+        "default": "0.05",
+        "description": "Base linear drag coefficient during slipstream glide."
+      },
+      {
+        "name": "decay_drag_multiplier",
+        "type": "float",
+        "default": "3.5",
+        "description": "Multiplier scaling drag relative to identity decay percentage."
+      },
+      {
+        "name": "max_velocity",
+        "type": "float",
+        "default": "45.0",
+        "description": "Hard velocity ceiling preventing physical instability."
+      },
+      {
+        "name": "centrifugal_shear",
+        "type": "float",
+        "default": "1.2",
+        "description": "Factor determining how angular rotation distorts linear velocity."
+      }
+    ],
+    "dependencies": [
+      "RigidBody3D"
+    ],
+    "verdict": "This mechanism turns the terrifying physics of erasure into an unforgettable, high-velocity dance with oblivion.",
+    "impact": "Transforms movement into a heartbreaking tactical dilemma where preserving physical momentum directly accelerates the irreversible loss of Lyra's memories.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:10:31.783Z"
+  },
+  {
+    "name": "mnemonic_chronal_hindsight_sever",
+    "label": "Chronal Hindsight Sever",
+    "domain": "time",
+    "godotFeature": "Godot 4.6.2 PhysicsServer3D and custom SceneTreeTimer time-dilation manipulation",
+    "poeticVision": "The player feels the suffocating panic of running forward while their past seconds are physically weaponized against them by the Silence. You must shatter your own recent timeline to survive the hunter locking onto your exact trajectory three seconds ago.",
+    "usage": "Attach this script to Lyra's CharacterBody3D node in Godot 4.6.2. Assign a ghost PackedScene representing the physical snapshot of her past self. Press the 'sever_timeline' input action during immediate pursuit by the Silence to eject your past self 3 seconds ago as a decoy-bomb while entering brief relativistic time dilation.",
+    "parameters": [
+      {
+        "name": "max_buffer_frames",
+        "type": "int",
+        "default": "180",
+        "description": "Number of physics frames stored in the rolling circular buffer (180 frames = 3 seconds at 60fps)."
+      },
+      {
+        "name": "ghost_scene",
+        "type": "PackedScene",
+        "default": "null",
+        "description": "The physical decoy instance spawned at the severed timeline point to distract the Silence."
+      }
+    ],
+    "dependencies": [
+      "CharacterBody3D",
+      "Engine",
+      "SceneTreeTimer"
+    ],
+    "verdict": "By forcing Lyra to shatter her own footsteps to survive, this mechanic brilliantly turns the agony of forgetting into a high-stakes tactical shield.",
+    "impact": "Players must actively weaponize and sacrifice their immediate past to escape predictable trajectory hunters, fusing desperate physical escape with the existential horror of losing chunks of their timeline.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:10:27.085Z"
+  },
+  {
+    "name": "mnemonic_identity_blood_weapon",
+    "label": "The Scythe of Fading Names",
+    "domain": "weapons",
+    "godotFeature": "Godot 4.6.2 ComputeShader and RDTexture with dynamic vertex displacement via PhysicsServer2D/3D custom forces",
+    "poeticVision": "You swing a weapon forged from your own forgotten memories; the heavier the blow against the Silence's hounds, the more of your own identity shatters into physical shrapnel, turning self-loss into your only offensive leverage.",
+    "usage": "Attach this compute shader script to a RenderingDevice pipeline in Godot 4.6.2 to dynamically disintegrate and displace weapon mesh vertices based on Lyra's remaining identity health pool when striking the Silence's hunters.",
+    "parameters": [
+      {
+        "name": "vertex_count",
+        "type": "uint",
+        "default": "1024",
+        "description": "Total number of vertices in the scythe mesh buffer."
+      },
+      {
+        "name": "attack_intensity",
+        "type": "float",
+        "default": "1.5",
+        "description": "Multiplier for vertex displacement during combat strikes."
+      },
+      {
+        "name": "identity_health",
+        "type": "float",
+        "default": "1.0",
+        "description": "Current percentage of retained identity, scaling down weapon integrity."
+      }
+    ],
+    "dependencies": [
+      "RenderingDevice",
+      "RDShaderFile",
+      "RDVertexAttribute"
+    ],
+    "verdict": "A brilliant mechanical synthesis of the soul's central paradox, weaponizing forgetting into a desperate, beautiful struggle for survival.",
+    "impact": "Transforms self-loss into a visceral combat mechanic where every heavy blow deforms both the enemy space and Lyra's remaining identity through compute-driven vertex displacement.",
+    "score": 92,
+    "inventedAt": "2026-12-13T15:10:16.781Z"
+  },
+  {
     "name": "procedural_stellar_ruin_galaxy_grammar",
     "label": "Stellar Ruin Context-Free Galaxy Grammar",
     "domain": "world",

@@ -1,0 +1,31 @@
+{
+  "name": "mnemonic_chronal_hindsight_sever",
+  "label": "Chronal Hindsight Sever",
+  "domain": "time",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D and custom SceneTreeTimer time-dilation manipulation",
+  "poeticVision": "The player feels the suffocating panic of running forward while their past seconds are physically weaponized against them by the Silence. You must shatter your own recent timeline to survive the hunter locking onto your exact trajectory three seconds ago.",
+  "usage": "Attach this script to Lyra's CharacterBody3D node in Godot 4.6.2. Assign a ghost PackedScene representing the physical snapshot of her past self. Press the 'sever_timeline' input action during immediate pursuit by the Silence to eject your past self 3 seconds ago as a decoy-bomb while entering brief relativistic time dilation.",
+  "parameters": [
+    {
+      "name": "max_buffer_frames",
+      "type": "int",
+      "default": "180",
+      "description": "Number of physics frames stored in the rolling circular buffer (180 frames = 3 seconds at 60fps)."
+    },
+    {
+      "name": "ghost_scene",
+      "type": "PackedScene",
+      "default": "null",
+      "description": "The physical decoy instance spawned at the severed timeline point to distract the Silence."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D",
+    "Engine",
+    "SceneTreeTimer"
+  ],
+  "verdict": "By forcing Lyra to shatter her own footsteps to survive, this mechanic brilliantly turns the agony of forgetting into a high-stakes tactical shield.",
+  "impact": "Players must actively weaponize and sacrifice their immediate past to escape predictable trajectory hunters, fusing desperate physical escape with the existential horror of losing chunks of their timeline.",
+  "score": 92,
+  "inventedAt": "2026-12-13T15:10:27.085Z"
+}
