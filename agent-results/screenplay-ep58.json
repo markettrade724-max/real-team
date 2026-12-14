@@ -1,16 +1,16 @@
 {
   "episode": 58,
   "title": "Shattered Horizon",
-  "logline": "Lyra scrambles across collapsing stellar debris while a Loom of Oblivion hunts her, forcing her to choose between keeping a vital memory shard and surviving the plunge.",
-  "theme": "Survival requires letting go of what you hold most dear before the void takes it for you.",
-  "emotionalJourney": "From raw panic and desperate defiance to profound grief as a piece of her past slips away forever.",
+  "logline": "Hunted across a crumbling bridge of light by the Loom of Oblivion, Lyra must use a priceless shard of Kael's voice to survive, even as the Silence whispers that it is only putting her out of her misery.",
+  "theme": "Survival requires sacrifice, but what remains when the memory of why you fought is gone?",
+  "emotionalJourney": "From desperate panic to agonizing sacrifice, ending in chilling dread as the Silence proves it is already ahead of her.",
   "turningPoints": [
-    "Lyra's footing gives way on the fracturing asteroid ring, forcing her to climb blind.",
-    "The Loom's gravitational force pries open Lyra's hand, destroying her childhood memory shard.",
-    "The Silence pauses its assault and speaks her next destination aloud, proving it controls the path ahead."
+    "Lyra realizes the Silence views its destruction as an act of profound mercy.",
+    "Lyra sacrifices Kael's facial memory to deflect the swarm of Echo Shards.",
+    "The Loom blocks her only exit by revealing it already controls the coordinates of her sanctuary."
   ],
-  "cliffhanger": "The Silence reveals it already occupies the Stellar Archive she is desperately racing toward.",
-  "nextEpisodeHint": "The archive doors are already open, and someone is waiting inside.",
+  "cliffhanger": "The Silence halts its attack, projecting a massive holographic map of her final destination onto the void, proving it has known her endpoint all along.",
+  "nextEpisodeHint": "The sanctuary awaits, but it is already empty and waiting for her.",
   "acts": [
     {
       "act": 1,
@@ -18,118 +18,100 @@
       "scenes": [
         {
           "id": "S01",
-          "location": "Fracturing Asteroid Ring",
+          "location": "Stellar Walkway, Orbiting Ruins",
           "time": "night",
           "mood": "urgent",
-          "goal": "Survive the impact and escape the shredding Echo Shards.",
-          "duration": 55,
-          "camera": "Close-up tracking Lyra's boots hitting the disintegrating rock, panning up rapidly to the trailing razor shards.",
-          "lighting": "Harsh, blinding stellar glare casting long, violent shadows against swirling space debris.",
-          "action": "Lyra lands hard, tumbling across crumbling space-rock as razor-sharp Echo Shards shred the vacuum inches behind her. She scrambles up instantly, lungs burning.",
-          "sfx": "Deafening rock fracture, screaming stellar wind, whirring kinetic shards.",
-          "music": "High-tempo, erratic electronic pulses mixed with heavy bass drops.",
+          "goal": "Cross the collapsing walkway before the Loom shears away the remaining footing.",
+          "duration": 60,
+          "camera": "Low-angle tracking shot racing alongside Lyra, tilting violently as the metallic floor drops into the abyss.",
+          "lighting": "Blinding cyan plasma flares from the collapsing structure, cutting harsh shadows across Lyra's sweat-streaked face.",
+          "action": "Lyra sprints across buckling alloy plates, leaping over gaping chasms while clutching a vibrating voice-shard to her chest.",
+          "sfx": "Screaming metal, tearing gravity fields, low-frequency tectonic bass rumbles.",
+          "music": "High-tempo electronic pulses mixed with frantic, jagged cello stabs.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "Move! They're shredding the crust!",
+              "line": "Floor's gone! Jump!",
               "emotion": "urgent",
-              "direction": "Scrambling across tumbling rock fragments while shards buzz past her face."
+              "direction": "Leaps across structural beams while metal drops into the abyss."
             },
             {
-              "character": "Echo Shard",
-              "line": "Let the weight fall, little spark.",
+              "character": "Loom of Oblivion",
+              "line": "Cease the resistance. Return to peace.",
               "emotion": "dread",
-              "direction": "Hovering inches from her shoulder, refracting razor-sharp light."
-            },
-            {
-              "character": "Lyra",
-              "line": "Not today! Keep breathing, Kael!",
-              "emotion": "desperate",
-              "direction": "Clutching a glowing blue crystal hard against her bruised ribs."
+              "direction": "Mechanical shears slice through the remaining walkway behind her."
             },
             {
               "character": "Kael",
-              "line": "The ice... it smells like the end, Lyra.",
+              "line": "I remember... falling before.",
               "emotion": "tense",
-              "direction": "Voice warping through the shard like a distant radio signal."
+              "direction": "A soft chime echoes from the crystal shard clenched in Lyra's fist."
             }
           ]
         },
         {
           "id": "S02",
-          "location": "Vertical Wall of Frozen Light",
+          "location": "Edge of the Stellar Walkway",
           "time": "night",
           "mood": "tense",
-          "goal": "Climb the vertical wall while clutching Kael's voice shard.",
+          "goal": "Defend against the pursuing Loom tentacles while maintaining the integrity of Kael's voice-shard.",
           "duration": 50,
-          "camera": "Low angle looking straight up at Lyra's strained face against the blinding vertical light.",
-          "lighting": "Brilliant cyan bioluminescence illuminating her sweat-soaked skin and clenched fist.",
-          "action": "Lyra scales the vertical wall of frozen light with desperate fingers, clutching a glowing shard tightly. Kael's voice leaks out, warning her to let go.",
-          "sfx": "Searing light hum, heavy panting, crystal resonance.",
-          "music": "Driving synth beats building with a discordant metallic whine.",
+          "camera": "Close-up profile shot focusing on Lyra's trembling hands and the glowing, fracturing shard.",
+          "lighting": "Pulse of deep violet light from the approaching Loom entity, casting long, writhing shadows.",
+          "action": "Lyra drops to one knee, dodging a razor-sharp energy tendril that carves through the wall inches from her head, gasping for air.",
+          "sfx": "Whistling plasma whips, heavy gasps, glass-like fracturing resonance.",
+          "music": "Sustained dissonant strings building unbearable pressure.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "My fingers are slipping—hold on!",
+              "line": "Not this shard. Not Kael!",
               "emotion": "desperate",
-              "direction": "Dangling by one hand from a vertical plane of frozen starlight."
+              "direction": "Blocks a sweeping tentacle with her elbow, protecting her grip."
             },
             {
               "character": "Kael",
-              "line": "You don't need this memory. Drop it.",
+              "line": "Protect the frequency, Lyra. Let go of me.",
               "emotion": "tense",
-              "direction": "Flickering faintly within the stone, his image distorting."
+              "direction": "The blue light within the crystal flickers under the impact."
             },
             {
-              "character": "Lyra",
-              "line": "It's all I have left of our names!",
-              "emotion": "urgent",
-              "direction": "Hinching upward with a grunt, boots scraping slick light."
-            },
-            {
-              "character": "Echo Shard",
-              "line": "Names rust in the dark. Give them back.",
+              "character": "Loom of Oblivion",
+              "line": "Pain is just unallocated data.",
               "emotion": "dread",
-              "direction": "Swarming the lower ledges like a cloud of glass wasps."
+              "direction": "Tentacles whip forward, targeting the glowing shard."
             }
           ]
         },
         {
           "id": "S03",
-          "location": "Loom's Threshold",
+          "location": "Threshold of the Memory-Vault",
           "time": "night",
           "mood": "dread",
-          "goal": "Find a way past the Loom's gravitational blockade.",
-          "duration": 65,
-          "camera": "Wide establishing shot of the massive Loom of Oblivion crushing the space ahead, dwarfing Lyra.",
-          "lighting": "Deep bruised purple and obsidian shadows radiating from the gravitational anomaly.",
-          "action": "Lyra hits the threshold as a heavy gravity wave slams into her chest. She braces against the pressure, searching frantically for a gap in the void.",
-          "sfx": "Deep gravitational hum, metal groaning, muffled shockwaves.",
-          "music": "Low, ominous synth drones accompanied by a relentless ticking rhythm.",
+          "goal": "Survive the Loom's psychological assault and breach the descending vault doors.",
+          "duration": 55,
+          "camera": "POV shot looking up at the towering, shifting mass of the Loom as synthetic voices echo from its core.",
+          "lighting": "Strobe effect of cold white and sickly amber, disorienting and clinical.",
+          "action": "Lyra presses her back against the sealing door, hearing the Loom whisper that erasing her pain is an act of mercy, before she triggers the emergency override.",
+          "sfx": "Multitoned synthetic voices overlapping, heavy hydraulic door slams, warning klaxons.",
+          "music": "Eerie ambient drones swelling into a chilling choral whisper.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "The gravity shear is locking the gate!",
-              "emotion": "dread",
-              "direction": "Staring up at massive geometric pillars shifting into a cage."
+              "line": "Open! Damn you, open!",
+              "emotion": "urgent",
+              "direction": "Slams her palm against the heavy vault keypad as stone grinds downward."
             },
             {
               "character": "Loom of Oblivion",
-              "line": "We weave what you refuse to mend.",
+              "line": "You only lock yourself inside the quiet.",
               "emotion": "dread",
-              "direction": "Resonating through the metal deck plates with heavy, sickening thrums."
+              "direction": "Massive steel teeth descend rapidly toward the floor."
             },
             {
               "character": "Kael",
-              "line": "I remember... the pull was colder before.",
+              "line": "The code... use the day we lost the sky.",
               "emotion": "tense",
-              "direction": "Fading in and out, static swallowing half his consonants."
-            },
-            {
-              "character": "Lyra",
-              "line": "Shut up and push! We jump now!",
-              "emotion": "urgent",
-              "direction": "Throwing her entire weight against a trembling seal."
+              "direction": "Flashes of a long-dead horizon ripple across the closing gap."
             }
           ]
         }
@@ -141,196 +123,166 @@
       "scenes": [
         {
           "id": "S04",
-          "location": "Shifting Memory-Scaffoldings",
+          "location": "Decaying Memory-Vault",
           "time": "night",
           "mood": "desperate",
-          "goal": "Cross the collapsing scaffoldings before the floor shears apart.",
+          "goal": "Navigate the zero-gravity fracture zone as Echo Shards swarm the chamber.",
           "duration": 70,
-          "camera": "Dynamic Dutch angle spinning as the stellar floor breaks away beneath Lyra's feet.",
-          "lighting": "Flashing amber warning strobes cutting through total spatial darkness.",
-          "action": "The Loom strikes, ripping the stellar floor apart. Lyra leaps across shifting memory-scaffoldings, sliding on her knees as fragments vanish into the abyss.",
-          "sfx": "Violent tearing metal, shattering glass echoes, roaring vacuum.",
-          "music": "Frantic, chaotic percussion layered with distorted vocal cries.",
+          "camera": "Floating 360-degree camera spin capturing Lyra tumbling through erratic gravity pockets.",
+          "lighting": "Flickering amber emergency lanterns reflecting off thousands of razor-sharp glass hornets.",
+          "action": "Lyra pushes off a floating console, spinning through the air to evade a cloud of glass shards darting toward her throat.",
+          "sfx": "Swarming insectoid hums, rushing air leaks, metallic scraping.",
+          "music": "Erratic, pulsing synth rhythms with chaotic percussion.",
           "dialogue": [
             {
-              "character": "Lyra",
-              "line": "Floor's gone! Jump!",
-              "emotion": "urgent",
-              "direction": "Leaping across a gaping chasm as metal panels drop into the void."
+              "character": "Echo Shard",
+              "line": "Give us back to the dark.",
+              "emotion": "dread",
+              "direction": "Swarms of tiny crystalline fragments buzz around Lyra's face in zero-G."
             },
             {
-              "character": "Echo Shard",
-              "line": "Falling is just forgetting how to rise.",
-              "emotion": "dread",
-              "direction": "Diving beneath her feet, slicing through dangling cables."
+              "character": "Lyra",
+              "line": "I am keeping every piece!",
+              "emotion": "desperate",
+              "direction": "Swims through the floating debris, batting shards away with her boots."
             },
             {
               "character": "Kael",
-              "line": "Don't look down. The abyss knows you.",
+              "line": "They only want to stop the hurting.",
               "emotion": "tense",
-              "direction": "Pulsing erratic red light from inside her clenched fist."
-            },
-            {
-              "character": "Lyra",
-              "line": "I won't let it take this face!",
-              "emotion": "desperate",
-              "direction": "Slamming hard onto the opposite rusted beam, skin tearing."
+              "direction": "Drifts helplessly near Lyra's shoulder, half-transparent."
             }
           ]
         },
         {
           "id": "S05",
-          "location": "Scaffolding Apex",
+          "location": "Central Core of the Vault",
           "time": "night",
-          "mood": "tense",
-          "goal": "Retain consciousness against the escalating gravitational pull.",
-          "duration": 60,
-          "camera": "Medium shot focusing on Lyra's trembling hand trying to shield the glowing shard.",
-          "lighting": "Stark white pulsar beams cutting sharply across the scene.",
-          "action": "Kael's voice echoes from her fist, arguing that the Silence only wants to ease her burden. Lyra screams back, refusing, her arm buckling under the weight.",
-          "sfx": "Pulsing audio distortion, heavy groans of effort, crystalline cracking.",
-          "music": "Tense, melancholic synth-strings fighting against a heavy bass pulse.",
+          "mood": "desperate",
+          "goal": "Use Kael's shard as a kinetic shield against the concentrated swarm.",
+          "duration": 65,
+          "camera": "Tight medium shot framing Lyra's eyes as she makes the agonizing decision to hurl the shard.",
+          "lighting": "Brilliant blinding white flash as the shard ignites in defense.",
+          "action": "Lyra hurls Kael's voice-shard directly into the path of the swarm, detonating it in a shockwave of crystalline energy.",
+          "sfx": "Deafening glass explosion, echoing shockwave, fading resonant hum.",
+          "music": "A sudden, mournful piano note cutting through the chaotic industrial noise.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "Gravity... it's crushing my chest!",
-              "emotion": "tense",
-              "direction": "Pinned flat against the apex platform, teeth bared against the weight."
-            },
-            {
-              "character": "Loom of Oblivion",
-              "line": "Peace is the absence of a history.",
-              "emotion": "dread",
-              "direction": "Massive rings of dark steel contracting overhead like a lens."
+              "line": "Stay with me, Kael! Hold!",
+              "emotion": "desperate",
+              "direction": "Presses the pulsing shard forward like a shield against the swarm."
             },
             {
               "character": "Kael",
-              "line": "Breathe out, Lyra. Let the past thin out.",
+              "line": "I am... wearing thin.",
               "emotion": "tense",
-              "direction": "The shard growing ice-cold against her palm, frost biting her skin."
+              "direction": "The crystal cracks down the center, spraying blue light."
             },
             {
-              "character": "Lyra",
-              "line": "I'll break the rings first!",
-              "emotion": "desperate",
-              "direction": "Crawling forward an inch at a time, muscles screaming."
+              "character": "Echo Shard",
+              "line": "Surrender the weight.",
+              "emotion": "dread",
+              "direction": "The swarm crashes against the shard's barrier, clawing for purchase."
             }
           ]
         },
         {
           "id": "S06",
-          "location": "The Gravity Well's Edge",
+          "location": "Shattered Core Perimeter",
           "time": "night",
-          "mood": "dread",
-          "goal": "Fight the gravitational force prying open her fingers.",
-          "duration": 75,
-          "camera": "Extreme close-up on fingers slipping against raw light pressure.",
-          "lighting": "Blinding white light bleeding out from the crushed shard, erasing surrounding shadows.",
-          "action": "The crushing gravity forces Lyra's fingers open. The memory shatters violently, sending a shockwave through her nervous system as her childhood name vanishes from her mind.",
-          "sfx": "Glass explosion, echoing silent gasp, static white noise.",
-          "music": "A sharp, heartbreaking drop into sudden, echoing silence.",
+          "mood": "tense",
+          "goal": "Withstand the internal erosion of identity as Kael's face fades from memory.",
+          "duration": 45,
+          "camera": "Extreme close-up on Lyra's face, blurring the background as her internal vision distorts.",
+          "lighting": "Monochrome desaturation bleeding outward from the center of the frame.",
+          "action": "Lyra clutches her temples, stumbling against a console as she realizes she can no longer picture Kael's smile, whispering a quiet acceptance.",
+          "sfx": "Muffled heartbeat, soft static white noise, distant fading whisper.",
+          "music": "Melancholic, solitary cello line fading into silence.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "My fingers—they're turning to glass!",
+              "line": "What color were your eyes? Damn it!",
               "emotion": "desperate",
-              "direction": "Staring in horror at translucent fingertips shedding crystalline dust."
-            },
-            {
-              "character": "Echo Shard",
-              "line": "You are spending yourself to keep a ghost.",
-              "emotion": "dread",
-              "direction": "Gathering around her hand to pluck the memories directly from her veins."
+              "direction": "Stares in horror at her hand as her fingers begin to blur and fade."
             },
             {
               "character": "Kael",
-              "line": "Let go of the shard. Save your hands.",
+              "line": "Blue... like the core. Or maybe grey.",
               "emotion": "tense",
-              "direction": "Voice dropping to a thin, reedy whisper as the crystal dims."
+              "direction": "His voice drops an octave, sounding distant and hollow."
             },
             {
               "character": "Lyra",
-              "line": "Never. Take my name, not his!",
-              "emotion": "urgent",
-              "direction": "Slamming the shard against the well wall to shatter the pursuing swarm."
+              "line": "Don't you dare forget me!",
+              "emotion": "desperate",
+              "direction": "Squeezes the fractured crystal until her palm bleeds."
             }
           ]
         },
         {
           "id": "S07",
-          "location": "Fractured Chasm",
+          "location": "Collapsing Vault Exit Corridor",
           "time": "night",
-          "mood": "desperate",
-          "goal": "Maintain balance on the unstable, memory-eroded ledge.",
-          "duration": 50,
-          "camera": "Over-the-shoulder shot looking down into the endless, empty dark void below.",
-          "lighting": "Fading blue rim lighting against the dark, featureless backdrop.",
-          "action": "Stumbling backward, Lyra clutches her head as the blank spot in her identity spreads, nearly causing her to lose her footing entirely.",
-          "sfx": "Faint ringing in the ears, sliding boots on stone, deep breath exhales.",
-          "music": "Unsteady, haunting ambient tones with a rising pulse.",
+          "mood": "urgent",
+          "goal": "Sprint through the disintegrating corridor before the floor completely dissolves.",
+          "duration": 60,
+          "camera": "Tracking shot moving backward in front of Lyra as she leaps over falling chunks of floor.",
+          "lighting": "Red emergency flare wash pulsing rhythmically down the narrow tube.",
+          "action": "Lyra forces her legs to move past exhaustion, diving through the closing bulkhead just as the corridor collapses into the void.",
+          "sfx": "Rushing debris, sliding heavy doors, rapid panting breaths.",
+          "music": "Driving, relentless rhythm section returning with aggressive synth bass.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "The ledge is dissolving into math!",
+              "line": "Run! Run!",
               "emotion": "urgent",
-              "direction": "Running across crumbling polygonal tiles that turn into equations and vanish."
+              "direction": "Sprints as the tiled floor shatters into dust behind her heels."
             },
             {
               "character": "Loom of Oblivion",
-              "line": "Your math does not balance the void.",
+              "line": "There is nowhere unmapped.",
               "emotion": "dread",
-              "direction": "Sweeping a massive shadow across the pathway, eating the floor."
+              "direction": "Gravity fails ahead, turning the hallway into a vertical chute."
             },
             {
               "character": "Kael",
-              "line": "We crossed this bridge... the day the sky broke.",
+              "line": "The end of the line, Lyra.",
               "emotion": "tense",
-              "direction": "A brief, sharp flash of shared imagery: two figures running through fire."
-            },
-            {
-              "character": "Lyra",
-              "line": "Help me remember the other side!",
-              "emotion": "desperate",
-              "direction": "Leaping blindly into a swirling vortex of white noise."
+              "direction": "Echoes faintly from the crumbling pocket of her coat."
             }
           ]
         },
         {
           "id": "S08",
-          "location": "The Loom's Core Perimeter",
+          "location": "The Dead-End Overlook",
           "time": "night",
-          "mood": "urgent",
-          "goal": "Reach the final escape vector across the chasm.",
-          "duration": 65,
-          "camera": "Fast tracking shot moving parallel to Lyra as she sprints toward a collapsing ledge.",
-          "lighting": "Intense red emergency hues flashing from the looming entity ahead.",
-          "action": "Lyra sprints forward, ignoring the phantom pain in her mind, leaping across a widening gap as debris rains down around her.",
-          "sfx": "Rapid footsteps, heavy wind rush, crumbling rock avalanche.",
-          "music": "Accelerating electronic drums building to a fever pitch.",
+          "mood": "dread",
+          "goal": "Assess the unwritten space and find an escape route before the Loom catches up.",
+          "duration": 50,
+          "camera": "Wide epic shot revealing Lyra standing on a tiny metallic platform overlooking an infinite, static-filled void.",
+          "lighting": "Static grey light radiating from the void, washing out all color.",
+          "action": "Lyra reaches the absolute edge of the platform, frantically scanning the horizon for a tether or drift-path, finding only empty space.",
+          "sfx": "Wind rushing through a vacuum, crackling static electricity.",
+          "music": "Low, vibrating sub-bass notes creating a sense of profound isolation.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "Vector locked! The exit's right there!",
-              "emotion": "urgent",
-              "direction": "Lunging toward a pulsing tear in the stellar fabric."
-            },
-            {
-              "character": "Echo Shard",
-              "line": "There is no outside for things that were unmade.",
+              "line": "A wall? No. No, no, no!",
               "emotion": "dread",
-              "direction": "Forming an impassable wall of glittering blades before the breach."
+              "direction": "Slams fists against the dead-end bulkhead as debris rains down."
             },
             {
               "character": "Kael",
-              "line": "I'm... running out of words, Lyra.",
+              "line": "We built this room to keep them out.",
               "emotion": "tense",
-              "direction": "The shard flickering like a dying bulb, audio breaking into white noise."
+              "direction": "Reaches out a fading hand that phases through the metal wall."
             },
             {
-              "character": "Lyra",
-              "line": "Then I'll carry your silence through!",
-              "emotion": "desperate",
-              "direction": "Charging headfirst into the razor-sharp barrier, screaming."
+              "character": "Loom of Oblivion",
+              "line": "We built it to keep you safe.",
+              "emotion": "dread",
+              "direction": "Massive metallic bulkheads seal off the corridor behind her."
             }
           ]
         }
@@ -342,118 +294,100 @@
       "scenes": [
         {
           "id": "S09",
-          "location": "The Edge of the Void",
+          "location": "The Dead-End Overlook",
           "time": "night",
           "mood": "desperate",
-          "goal": "Secure a grip on the crumbling precipice.",
-          "duration": 55,
-          "camera": "Low tracking shot looking up as Lyra launches herself across the final chasm.",
-          "lighting": "A stark contrast of deep velvet black and a single piercing beam of cold light.",
-          "action": "Lyra leaps across the final collapsing chasm, slamming hard into the opposite cliff face and digging her fingers into the crumbling soil.",
-          "sfx": "Impact thud, sliding gravel, desperate intake of breath.",
-          "music": "Sustained, pulsing tension strings.",
+          "goal": "Prepare to leap blindly into the unpredictable stellar drift to escape.",
+          "duration": 45,
+          "camera": "Over-the-shoulder shot looking down at the dizzying abyss beneath Lyra's boots.",
+          "lighting": "Faint, eerie blue rim light outlining Lyra's tense posture against the grey void.",
+          "action": "Lyra crouches, muscles coiled for a suicidal jump into the drift, gripping the edges of her survival rig.",
+          "sfx": "Creaking harness straps, heavy breathing echoing in the vacuum seal.",
+          "music": "Suspenseful, high-register string tremolos building to a razor edge.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "Got it! No—slipping—!",
+              "line": "Better the drift than you.",
               "emotion": "desperate",
-              "direction": "Hanging by her fingertips over an infinite drop into grey nothingness."
-            },
-            {
-              "character": "Loom of Oblivion",
-              "line": "End the struggle. We are your rest.",
-              "emotion": "dread",
-              "direction": "Hovering vast and silent just beneath her dangling boots."
+              "direction": "Toes the edge of the absolute drop into the stellar void."
             },
             {
               "character": "Kael",
-              "line": "Remember the garden before the fire...",
+              "line": "It's a long fall into nothing.",
               "emotion": "tense",
-              "direction": "A final, warm wave of scent and light washing through her mind."
+              "direction": "Dissolves into tiny glowing particles carried off by the wind."
             },
             {
-              "character": "Lyra",
-              "line": "I remember you. I remember everything!",
-              "emotion": "urgent",
-              "direction": "Yanking herself over the lip with a final, brutal heave."
+              "character": "Loom of Oblivion",
+              "line": "Jump.",
+              "emotion": "dread",
+              "direction": "The entity stops advancing, opening a pathway into the abyss."
             }
           ]
         },
         {
           "id": "S10",
-          "location": "Abyssal Precipice",
+          "location": "The Dead-End Overlook",
           "time": "night",
           "mood": "dread",
-          "goal": "Endure the psychological assault of the Loom's voice.",
-          "duration": 60,
-          "camera": "Close-up on Lyra's wide, terrified eyes staring into the open emptiness.",
-          "lighting": "Eerie, multi-colored prismatic refractions dancing across her face.",
-          "action": "The Loom of Oblivion speaks through the void in a terrifying chorus of familiar voices. The entity halts its physical attack entirely, standing in calm certainty.",
-          "sfx": "Overlapping distorted voices whispering in unison, dead acoustic drop.",
-          "music": "Chilling, minimalist ambient drone with an unsettling choral undertone.",
+          "goal": "React to the sudden cessation of the Loom's attack and its eerie vocalization.",
+          "duration": 55,
+          "camera": "Medium push-in on Lyra as she freezes mid-motion, her head snapping toward the sound.",
+          "lighting": "The grey void suddenly illuminates with shifting geometric patterns of cold violet.",
+          "action": "Lyra stops her jump entirely, muscles locking as the pursuing entities halt their destruction and form a synchronized wall around the platform.",
+          "sfx": "Sudden absolute silence cut by a chorus of familiar voices overlapping in harmony.",
+          "music": "Music drops out completely, replaced by an unsettling harmonic tone.",
           "dialogue": [
             {
               "character": "Lyra",
-              "line": "Get out of my head! Stop talking!",
+              "line": "Why did you stop?",
               "emotion": "dread",
-              "direction": "Clutching her temples as geometric voices echo inside her skull."
+              "direction": "Freezes mid-leap, looking back at the towering entity."
             },
             {
               "character": "Loom of Oblivion",
-              "line": "You are a scar on our clean canvas.",
+              "line": "We guided every step.",
               "emotion": "dread",
-              "direction": "Pressing down with psychic pressure that forces blood from her nose."
-            },
-            {
-              "character": "Kael",
-              "line": "Don't listen. Look at the light.",
-              "emotion": "tense",
-              "direction": "The shard turning completely clear, losing its color forever."
+              "direction": "The tentacles part to reveal the exact platform she planned to escape to."
             },
             {
               "character": "Lyra",
-              "line": "I'm the only canvas left!",
-              "emotion": "urgent",
-              "direction": "Stumbling forward toward the core with bleeding fists."
+              "line": "No...",
+              "emotion": "desperate",
+              "direction": "Staggers backward away from the precipice."
             }
           ]
         },
         {
           "id": "S11",
-          "location": "The Precipice Edge",
+          "location": "The Dead-End Overlook",
           "time": "night",
           "mood": "dread",
-          "goal": "Comprehend the entity's trap before consciousness slips.",
-          "duration": 65,
-          "camera": "Slow zoom out from Lyra's trembling fingers clinging to the edge as the void echoes around her.",
-          "lighting": "Complete darkness swallowing the edges of the frame, leaving only Lyra in a cold spotlight.",
-          "action": "Lyra clings to the edge of the void, her eyes widening as the entity names her exact next destination aloud, proving it is waiting for her there.",
-          "sfx": "Echoing whisper repeating the destination name, faint heartbeat slowdown.",
-          "music": "A final, hanging dissonant chord that cuts off abruptly into total silence.",
+          "goal": "Comprehend the final trap as the Loom reveals it engineered her entire escape.",
+          "duration": 60,
+          "camera": "Symmetrical front-facing shot of Lyra staring in horror as the Loom projects coordinates matching her final sanctuary.",
+          "lighting": "Blinding flash of diagnostic light projecting navigational maps directly across Lyra's terrified eyes.",
+          "action": "Lyra slowly lowers her stance, absolute realization dawning on her face that every step was guided, leaving her paralyzed on the edge of the abyss.",
+          "sfx": "Chilling digital confirmation chimes, low mechanical hum of absolute control.",
+          "music": "A final, crushing orchestral chord that sustains and cuts abruptly to black.",
           "dialogue": [
             {
-              "character": "Lyra",
-              "line": "It's not a trap... it's a mirror.",
+              "character": "Loom of Oblivion",
+              "line": "You ran right where we needed the last door opened.",
               "emotion": "dread",
-              "direction": "Staring into the heart of the Loom where her own forgotten face floats."
-            },
-            {
-              "character": "Echo Shard",
-              "line": "You built us to forget your grief.",
-              "emotion": "dread",
-              "direction": "Shattering peacefully into harmless dust around her boots."
-            },
-            {
-              "character": "Kael",
-              "line": "Goodbye, Lyra. Keep running.",
-              "emotion": "tense",
-              "direction": "The shard going utterly dark, cooling completely in her hand."
+              "direction": "The platform below her illuminates with her own forgotten biometric data."
             },
             {
               "character": "Lyra",
-              "line": "I won't forget. I'll be your memory.",
+              "line": "I made these choices. I did.",
               "emotion": "desperate",
-              "direction": "Stepping into the blinding core as the world dissolves behind her."
+              "direction": "Clutches her head as memories unravel like loose thread."
+            },
+            {
+              "character": "Loom of Oblivion",
+              "line": "You are the key. Welcome home, Lyra.",
+              "emotion": "dread",
+              "direction": "The vault doors before her swing open into complete, absolute darkness."
             }
           ]
         }
@@ -490,8 +424,8 @@
       "flaw": "He knows exactly how the Silence thinks — because he was consumed by it. This makes him hesitate to warn Lyra when the danger is too familiar, as if part of him still recognizes the Silence as home."
     }
   ],
-  "totalDuration": 670,
+  "totalDuration": 615,
   "universeId": "memory-shards-saga",
   "language": "en",
-  "generatedAt": "2026-12-14T16:32:44.815Z"
+  "generatedAt": "2026-12-14T21:53:10.398Z"
 }
