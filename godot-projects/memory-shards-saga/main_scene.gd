@@ -199,7 +199,7 @@ func _spawn_player_if_needed():
 		else:
 			_player_instance.global_position = Vector3(0, 1, 0)
 			
-elif not player_scene:
+				elif not player_scene:
 		push_error("Player scene not assigned in main_scene.gd! Cannot start gameplay.")
 
 func _on_player_died():
