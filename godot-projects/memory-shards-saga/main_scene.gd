@@ -77,7 +77,7 @@ func _create_fallback_label(target_layer: CanvasLayer, default_text: String, pos
 		parent = CanvasLayer.new()
 		parent.name = "AutoCanvasLayer"
 		add_child(parent)
-		
+	
 	var lbl = Label.new()
 	lbl.text = default_text
 	lbl.add_theme_color_override("font_color", Color.WHITE)
@@ -94,7 +94,7 @@ func _create_fallback_label(target_layer: CanvasLayer, default_text: String, pos
 		lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	else:
 		lbl.position = pos
-		
+	
 	parent.add_child(lbl)
 	return lbl
 
@@ -196,9 +196,10 @@ func _spawn_player_if_needed():
 				_player_instance.global_position = spawn_point.global_position
 			else:
 				_player_instance.global_position = Vector3(0, 1, 0)
-		selse:
+		else:
 			_player_instance.global_position = Vector3(0, 1, 0)
-	eli not player_scene:
+			
+elif not player_scene:
 		push_error("Player scene not assigned in main_scene.gd! Cannot start gameplay.")
 
 func _on_player_died():

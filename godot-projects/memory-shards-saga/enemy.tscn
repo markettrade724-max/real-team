@@ -7,7 +7,7 @@ height = 1.8
 radius = 0.4
 
 [node name="Enemy" type="CharacterBody3D"]
-script = ExtResource("1_script")
+script = ExtResource="1_script"
 collision_layer = 2
 collision_mask = 7
 speed = 3.0
@@ -17,8 +17,8 @@ attack_cooldown = 2.0
 health = 100.0
 navigation_agent_node_path = NodePath("NavigationAgent3D")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="-"]
 shape = SubResource("2_capsule")
 position = Vector3(0, 0.9, 0)
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="-"]

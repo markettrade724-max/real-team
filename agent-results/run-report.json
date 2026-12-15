@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-14T2151",
-  "mode": "screenplay-production",
+  "runId": "2026-12-15T0315",
+  "mode": "game-fix",
   "success": true,
-  "timestamp": "2026-12-14T22:04:15.205Z",
-  "totalDuration": "753.2s",
+  "timestamp": "2026-12-15T03:16:11.322Z",
+  "totalDuration": "25.3s",
   "budget": {
-    "total": 16,
+    "total": 3,
     "limit": 40,
-    "left": 24,
+    "left": 37,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 16,
+        "total": 3,
         "limit": 20,
-        "left": 4,
+        "left": 17,
         "exhausted": false,
         "library": 0,
-        "agents": 16
+        "agents": 3
       },
       {
         "key": "KEY_2",
@@ -44,55 +44,15 @@
     "gamesDone": 1
   },
   "agents": {
-    "screenplay": {
+    "gamefix": {
       "success": true,
-      "duration": "—",
-      "error": null
-    },
-    "voice": {
-      "success": true,
-      "duration": "18.4s",
-      "error": null
-    },
-    "scene": {
-      "success": true,
-      "duration": "2ms",
-      "error": null
-    },
-    "visual": {
-      "success": true,
-      "duration": "20.2s",
-      "error": null
-    },
-    "subtitle": {
-      "success": true,
-      "duration": "18ms",
-      "error": null
-    },
-    "music": {
-      "success": true,
-      "duration": "7ms",
-      "error": null
-    },
-    "edit": {
-      "success": true,
-      "duration": "594.0s",
-      "error": null
-    },
-    "trailer": {
-      "success": true,
-      "duration": "32.2s",
-      "error": null
-    },
-    "upload": {
-      "success": true,
-      "duration": "35ms",
+      "duration": "21.9s",
       "error": null
     }
   },
   "summary": {
-    "total": 9,
-    "passed": 9,
+    "total": 1,
+    "passed": 1,
     "failed": 0
   }
 }
