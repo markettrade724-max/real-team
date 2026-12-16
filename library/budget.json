@@ -1,52 +1,26 @@
 {
-  "date": "2026-12-15",
-  "total": 6,
+  "date": "2026-12-16",
+  "total": 2,
   "limit": 20,
   "library": 0,
-  "agents": 6,
+  "agents": 2,
   "exhausted": false,
   "log": [
     {
-      "time": "03:15:46",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "00:51:35",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 1,
-      "left": 19
+      "left": 19,
+      "errorType": "503"
     },
     {
-      "time": "03:15:55",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "00:52:07",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 2,
-      "left": 18
-    },
-    {
-      "time": "03:15:57",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 3,
-      "left": 17
-    },
-    {
-      "time": "20:58:14",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 4,
-      "left": 16
-    },
-    {
-      "time": "20:58:18",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 5,
-      "left": 15
-    },
-    {
-      "time": "20:58:23",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 6,
-      "left": 14
+      "left": 18,
+      "errorType": "503"
     }
   ]
 }
