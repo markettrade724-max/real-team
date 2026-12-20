@@ -2,28 +2,34 @@
   "name": "mnemonic_heartbeat_ellipsis_hud",
   "label": "Mnemonic Heartbeat Ellipsis HUD",
   "domain": "ui",
-  "godotFeature": "CanvasItem._draw() custom procedural vector paths with dynamic curve smoothing and dynamic font char truncation",
-  "poeticVision": "As the Silence encroaches and memory fragments slip away, your health and identity do not drop with numbers or simple bars—they vanish as the words of your own name and vital statistics literally bleed away into ellipses and silence, forcing you to feel the terrifying erasure of your self on the screen.",
-  "usage": "Attach this script to a Control node in Godot 4.6.2. Bind player_proximity to the distance/threat level of the Silence hunters to dynamically decay Lyra's name into ellipses and draw a jagged vector waveform.",
+  "godotFeature": "Godot 4.6.2 CanvasItem::_draw() with custom procedural bezier curves and dynamic audio bus peak reactivity",
+  "poeticVision": "As the Silence closes in, your remaining identity literally pulses out of your chest. The UI is not a static overlay, but a dying rhythm of ellipses that shrink, fracture, and bleed chromatic aberration directly into your peripheral vision with every missed heartbeat.",
+  "usage": "Add this script to a Control node filling the viewport. Bind `identity_integrity` to Lyra's current memory state (0.0 to 1.0). As integrity drops or audio spikes, the HUD renders decaying, fractured rhythmic ellipses and chromatic aberration directly via CanvasItem::_draw().",
   "parameters": [
     {
-      "name": "player_proximity",
+      "name": "identity_integrity",
       "type": "float",
-      "default": "0.0",
-      "description": "Normalized threat factor from 0.0 (safe) to 1.0 (imminent erasure)."
+      "default": "1.0",
+      "description": "Current percentage of Lyra's remaining identity. Directly controls ring count, radius scaling, and visual decay."
     },
     {
-      "name": "identity_string",
+      "name": "pulse_speed",
+      "type": "float",
+      "default": "2.0",
+      "description": "Speed of the heartbeat rhythm driving the expanding and contracting ellipses."
+    },
+    {
+      "name": "audio_bus_name",
       "type": "String",
-      "default": "\"LYRA VANCE\"",
-      "description": "The base identity string that dissolves into ellipses as decay increases."
+      "default": "\"Master\"",
+      "description": "Audio bus monitored for real-time peak reactivity, feeding panic intensity into the chromatic aberration."
     }
   ],
   "dependencies": [
-    "Control node"
+    "Control"
   ],
-  "verdict": "When your very name bleeds into dots upon the screen, survival ceases to be a metric and becomes an agonizing battle to remember who you are.",
-  "impact": "Transforming UI health meters into the literal typographic erasure of the player's name directly fuses the game's central narrative grief of self-loss with high-tension real-time survival feedback.",
+  "verdict": "A brilliant mechanical heartbeat that turns the interface into a fading pulse of soul.",
+  "impact": "Transforms the standard UI overlay into a visceral, living manifestation of cognitive erosion, making every drop of identity integrity physically and emotionally felt through rhythmic chromatic aberration and dying ellipses.",
   "score": 92,
-  "inventedAt": "2026-12-13T15:11:21.355Z"
+  "inventedAt": "2026-12-20T07:18:14.287Z"
 }

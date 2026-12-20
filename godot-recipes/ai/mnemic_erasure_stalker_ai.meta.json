@@ -1,0 +1,37 @@
+{
+  "name": "mnemic_erasure_stalker_ai",
+  "label": "Mnemic Erasure Stalker AI",
+  "domain": "ai",
+  "godotFeature": "Godot 4.6.2 NavigationAgent3D with custom NavigationServer3D region avoidance queries and dynamic callback-driven sensory occlusion mapping",
+  "poeticVision": "You feel the agonizing dread of an apex predator that hunts not your physical body, but your active memories; every time it catches sight of you, specific gameplay actions and identity fragments are permanently locked out of your input buffer, forcing you to rewrite your survival strategy mid-stride as your very history is scrubbed away.",
+  "usage": "Attach this script to a NavigationAgent3D node as a child of the Silence hunter entity in Godot 4.6.2. Connect the memory_erased signal to the player's input buffer manager to dynamically strip combat or movement actions as the predator closes distance.",
+  "parameters": [
+    {
+      "name": "player_path",
+      "type": "NodePath",
+      "default": "NodePath(\"\")",
+      "description": "Path to the player node running away from the Silence."
+    },
+    {
+      "name": "detection_radius",
+      "type": "float",
+      "default": "15.0",
+      "description": "Proximity threshold where line-of-sight triggers memory erasure."
+    },
+    {
+      "name": "erasure_cooldown",
+      "type": "float",
+      "default": "3.0",
+      "description": "Time interval between consecutive memory erasures during active pursuit."
+    }
+  ],
+  "dependencies": [
+    "NavigationAgent3D",
+    "NavigationServer3D",
+    "Player node with prune_identity_buffer() method"
+  ],
+  "verdict": "A brilliant mechanical translation of self-loss that turns every encounter into a frantic battle against your own evaporating identity.",
+  "impact": "It fundamentally transforms mechanical survival into existential dread, forcing players to constantly adapt their combat and movement vocabulary as the enemy physically deletes their ability to execute specific actions.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:17:56.659Z"
+}

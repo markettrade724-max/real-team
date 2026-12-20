@@ -1,0 +1,42 @@
+{
+  "name": "mnemonic_identity_shatter_viewport_aberration",
+  "label": "Mnemonic Identity Shatter Viewport Aberration",
+  "domain": "shaders",
+  "godotFeature": "Godot 4.6.2 ViewportTexture with custom canvas item fragment shader, screen-space chromatic dispersion, and structural vertex displacement",
+  "poeticVision": "You feel your very sense of self splinter under the Silence's crushing gaze. As hunters close in, the screen fractures like cracked glass, refracting reality into echoing color channels that decay and drift away from your hands, forcing you to navigate a collapsing, double-visioned nightmare where your own memories are tearing apart before your eyes.",
+  "usage": "Attach this custom shader to a FullRect ColorRect node positioned above the game viewport. Update the 'identity_loss' uniform dynamically as Lyra takes damage from Silence hunters to induce visual chromatic dispersion and screen tearing.",
+  "parameters": [
+    {
+      "name": "identity_loss",
+      "type": "float",
+      "default": "0.0",
+      "description": "Drives the intensity of screen shearing, color separation, and red vignette corruption."
+    },
+    {
+      "name": "aberration_intensity",
+      "type": "float",
+      "default": "0.02",
+      "description": "Base strength of the RGB color channel splitting."
+    },
+    {
+      "name": "shatter_center",
+      "type": "vec2",
+      "default": "vec2(0.5, 0.5)",
+      "description": "Screen coordinate where memory fragment trauma impacts."
+    },
+    {
+      "name": "shatter_radius",
+      "type": "float",
+      "default": "0.0",
+      "description": "Radius of localized radial displacement upon taking damage."
+    }
+  ],
+  "dependencies": [
+    "CanvasLayer",
+    "ColorRect"
+  ],
+  "verdict": "A breathtaking visual manifestation of fading identity that forces the player to feel every fracture of Lyra's collapsing world.",
+  "impact": "It translates the terrifying loss of self and immediate physical danger into a visceral visual language, turning UI/UX into an active participant in Lyra's desperate escape.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:18:55.353Z"
+}

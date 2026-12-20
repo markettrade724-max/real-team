@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_pitch_devourer_binaural_radar",
+  "label": "Mnemonic Pitch Devourer Binaural Radar",
+  "domain": "audio",
+  "godotFeature": "Godot 4.6.2 AudioStreamPlayer3D with procedural frequency-shifting bus effects and custom binaural HRTF filters",
+  "poeticVision": "You feel the terrifying claustrophobia of your own identity being acoustically stripped away. As the Silence hunters approach through stellar ruins, your remaining memories literally hum at specific frequencies in your ears. When a hunter closes in, it swallows your fundamental pitch, plunging your spatial audio perspective into suffocating silence and forcing you to navigate by the Doppler echo of your forgotten past.",
+  "usage": "Attach this script to Lyra's root Node3D. It dynamically routes spatial audio through a dedicated 'MnemonicSilence' bus, using the physical distance to the Silence hunters and Lyra's current memory integrity to apply real-time acoustic sensory deprivation, low-pass filtering, and volume degradation.",
+  "parameters": [
+    {
+      "name": "hunter_path",
+      "type": "NodePath",
+      "default": "\"\"",
+      "description": "Path to the active Silence hunter entity node in the scene."
+    },
+    {
+      "name": "max_detection_distance",
+      "type": "float",
+      "default": "25.0",
+      "description": "Maximum distance at which the hunter begins devouring the audio frequencies."
+    },
+    {
+      "name": "memory_integrity",
+      "type": "float",
+      "default": "1.0",
+      "description": "Current percentage of Lyra's intact identity (0.0 to 1.0), worsening auditory muffling when low."
+    }
+  ],
+  "dependencies": [
+    "AudioStreamPlayer3D",
+    "AudioServer"
+  ],
+  "verdict": "A brilliant synthesis of acoustic claustrophobia and narrative terror that makes the loss of memory something you can physically hear slipping away.",
+  "impact": "Transforms spatial audio into a visceral countdown of self-erasure, forcing players to fear not just damage, but the literal muting of their own identity frequencies.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:18:05.194Z"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "mnemonic_crumbling_topography_generator",
+  "label": "Mnemonic Crumbling Topography Generator",
+  "domain": "world",
+  "godotFeature": "Godot 4.6.2 Procedural Noise-Driven MultiThreaded TileMapLayer & Spatial Debris Partitioning",
+  "poeticVision": "The profound terror of the ground dissolving beneath your feet not as a scripted event, but as an algorithmic consequence of forgetting; you feel the panic of a world unravelling behind you while racing to anchor your fading memories into the structural ruins before the Silence claims the last stable coordinates.",
+  "usage": "Attach this script to a Node3D in the main scene. It procedurally spawns and instantly purges terrain chunks around the player based on identity entropy, simulating the collapsing memory-worlds as the Silence closes in.",
+  "parameters": [
+    {
+      "name": "noise_seed",
+      "type": "int",
+      "default": "1337",
+      "description": "Seed for the FastNoiseLite generator to maintain consistent procedural layouts."
+    },
+    {
+      "name": "chunk_size",
+      "type": "int",
+      "default": "16",
+      "description": "The size of each terrain chunk in units."
+    },
+    {
+      "name": "purge_distance",
+      "type": "float",
+      "default": "24.0",
+      "description": "The distance behind the player at which chunks dissolve into the Silence."
+    },
+    {
+      "name": "identity_entropy",
+      "type": "float",
+      "default": "0.5",
+      "description": "Measures Lyra's memory degradation, accelerating chunk destruction."
+    }
+  ],
+  "dependencies": [
+    "Node3D",
+    "FastNoiseLite"
+  ],
+  "verdict": "A masterpiece of algorithmic despair that forces players to outrun the very erasure of their own existence.",
+  "impact": "Transforms level generation into a visceral panic where the player's own fading identity dictates the literal collapse of the world behind them, perfectly marrying procedural generation with the soul's desperate narrative.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:18:25.207Z"
+}

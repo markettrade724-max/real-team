@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_momentum_shatter_dash",
+  "label": "Mnemonic Momentum Shatter Dash",
+  "domain": "movement",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D and Custom RigidBody3D integration with velocity shear arrays",
+  "poeticVision": "You feel the terror of your own past disintegrating beneath your boots. To escape the Silence's lunging claws, you must forcefully shatter your stored memory shards into kinetic propulsion, trading precious fractions of your identity for an explosive burst of velocity that cracks the very space around you.",
+  "usage": "Attach this script to the player RigidBody3D node in Godot 4.6.2. Bind the 'shatter_dash' action in input settings. The player sacrifices memory shards for explosive kinematic propulsion directly managed via PhysicsServer3D state integration, driving both survival speed and identity erosion.",
+  "parameters": [
+    {
+      "name": "base_dash_force",
+      "type": "float",
+      "default": "25.0",
+      "description": "Base impulse magnitude applied during a shatter dash."
+    },
+    {
+      "name": "memory_shard_cost",
+      "type": "int",
+      "default": "1",
+      "description": "Amount of identity memory shards consumed per dash activation."
+    },
+    {
+      "name": "max_memory_shards",
+      "type": "int",
+      "default": "10",
+      "description": "Maximum memory capacity determining the scaling velocity multiplier and visual decay."
+    }
+  ],
+  "dependencies": [
+    "RigidBody3D node",
+    "MeshInstance3D with ShaderMaterial override"
+  ],
+  "verdict": "A breathtaking mechanical fusion of existential dread and kinetic propulsion that makes the loss of self feel brutally, beautifully real.",
+  "impact": "Transforms every escape into a heart-wrenching Faustian bargain, forcing the player to sacrifice the very fragments of identity they are trying to save just to stay one step ahead of the Silence.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:18:45.294Z"
+}

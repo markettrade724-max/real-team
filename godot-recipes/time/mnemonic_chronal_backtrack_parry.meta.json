@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_chronal_backtrack_parry",
+  "label": "Mnemonic Chronal Backtrack Parry",
+  "domain": "time",
+  "godotFeature": "Godot 4.6.2 SceneReplicationPeer and custom SceneTreeTimer-driven ring buffer state recording",
+  "poeticVision": "You feel the vertigo of weaponizing your own fading past—turning a defensive retreat from the Silence's hunter into a lethal temporal snap, rewriting the moment of your erasure into a strike against the devourers.",
+  "usage": "Attach this script to Lyra's CharacterBody3D node in the Godot 4.6.2 scene. It tracks movement history in a fixed-size ring buffer. When the player executes a well-timed parry against the Silence's hunters, it consumes a memory shard, instantiates a rigid past-echo projection at the oldest buffered transform, and snaps Lyra backward in time to evade damage and trap pursuers.",
+  "parameters": [
+    {
+      "name": "buffer_duration",
+      "type": "float",
+      "default": "1.5",
+      "description": "Duration in seconds of the temporal ring buffer."
+    },
+    {
+      "name": "sample_hz",
+      "type": "float",
+      "default": "60.0",
+      "description": "Sampling frequency per second for state recording."
+    },
+    {
+      "name": "memory_shard_cost",
+      "type": "int",
+      "default": "1",
+      "description": "Amount of memory shards consumed per chronal parry."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D",
+    "echo_projection.tscn"
+  ],
+  "verdict": "By turning the erasure of the past into a lethal weapon of the present, this mechanic makes forgetting feel both heartbreaking and empowering.",
+  "impact": "Transforms the defensive retreat from a necessary survival action into a devastating offensive temporal weapon, directly binding the player's resource management of fading memories with high-risk, high-reward mechanical mastery.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:18:36.968Z"
+}

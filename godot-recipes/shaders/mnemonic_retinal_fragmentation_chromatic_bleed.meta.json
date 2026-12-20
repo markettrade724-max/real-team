@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_retinal_fragmentation_chromatic_bleed",
+  "label": "Mnemonic Retinal Fragmentation & Chromatic Bleed",
+  "domain": "shaders",
+  "godotFeature": "Godot 4.6.2 Forward+ CompositorEffect and Custom Post-Processing Screen Texture Shader with Derivative-Based Chromatic Aberration",
+  "poeticVision": "You feel your very identity being stripped away directly from your eyes as the screen fractures into shifting prismatic shards, mirroring the agonizing physical toll of the Silence tearing away your past while you sprint for survival.",
+  "usage": "Attach this shader to a ColorRect or CanvasLayer covering the viewport. Dynamically update 'fragmentation_intensity' based on Lyra's remaining identity integrity or health pool to create the agonizing visual tear and chromatic split as the Silence closes in.",
+  "parameters": [
+    {
+      "name": "fragmentation_intensity",
+      "type": "float",
+      "default": "0.5",
+      "description": "Scales the severity of the retinal cell tearing and prismatic displacement."
+    },
+    {
+      "name": "chromatic_strength",
+      "type": "float",
+      "default": "0.015",
+      "description": "Controls the magnitude of RGB channel separation."
+    },
+    {
+      "name": "time_scale",
+      "type": "float",
+      "default": "1.0",
+      "description": "Speed of the procedural noise shifting across memory-worlds."
+    }
+  ],
+  "dependencies": [
+    "CanvasLayer",
+    "ColorRect"
+  ],
+  "verdict": "A brilliant ocular scar that forces the player to feel the brutal erasure of self through every shattered pixel.",
+  "impact": "It visually translates the agony of memory dissolution into immediate chromatic and geometric strain, ensuring every heartbeat of the chase physically fractures the player's view of reality.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:17:17.310Z"
+}

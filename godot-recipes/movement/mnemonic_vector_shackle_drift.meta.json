@@ -1,0 +1,42 @@
+{
+  "name": "mnemonic_vector_shackle_drift",
+  "label": "Mnemonic Vector Shackle Drift",
+  "domain": "movement",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D custom joint constraints and per-body velocity damping integration callbacks",
+  "poeticVision": "You feel the agonizing drag of forgotten years pulling backward against your sprint, where every recovered memory shard acts as a heavy anchor you must violently hurl forward to slingshot across crumbling stellar chasms before the Silence devours your momentum.",
+  "usage": "Attach this script to Lyra's CharacterBody3D node. It overrides physics integration in Godot 4.6.2 to implement the Mnemonic Vector Shackle Drift mechanic, applying dragging forces based on identity fragmentation and rewarding shard interactions with velocity boosts.",
+  "parameters": [
+    {
+      "name": "base_speed",
+      "type": "float",
+      "default": "12.0",
+      "description": "Base movement velocity before identity drag penalties are applied."
+    },
+    {
+      "name": "max_shackle_drag",
+      "type": "float",
+      "default": "0.8",
+      "description": "Maximum fractional speed reduction caused by identity loss."
+    },
+    {
+      "name": "slingshot_boost",
+      "type": "float",
+      "default": "24.0",
+      "description": "Kinetic amplification applied when violently hurling a recovered memory shard."
+    },
+    {
+      "name": "fragmentation_rate",
+      "type": "float",
+      "default": "0.05",
+      "description": "Rate at which identity fractures per second while running from the Silence."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D",
+    "PhysicsDirectBodyState3D"
+  ],
+  "verdict": "By turning identity into a physical anchor that simultaneously burdens your flight and fuels your escape, this mechanics captures the agonizing paradox of running away from the very self you are trying desperately not to lose.",
+  "impact": "Transforms memory recovery from a passive collection task into a violent, physics-driven calculus of survival where holding onto your past literally drags you down until you hurl it forward as an explosive slingshot.",
+  "score": 92,
+  "inventedAt": "2026-12-20T07:17:09.453Z"
+}

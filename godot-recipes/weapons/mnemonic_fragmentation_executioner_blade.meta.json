@@ -1,30 +1,29 @@
 {
   "name": "mnemonic_fragmentation_executioner_blade",
-  "label": "The Blade of Forgetting",
+  "label": "Mnemonic Fragmentation Executioner Blade",
   "domain": "weapons",
-  "godotFeature": "Node3D mesh deformation with custom vertex shaders and physics-based ragdoll shedding",
-  "poeticVision": "You swing your only weapon against the Silence's hounds, but every successful strike shatters a physical piece of your own blade—which is forged from your forgotten childhood memories. To deal lethal damage, you must willingly carve away the last remaining proof of who you were, feeling the physical weight of your sword and your soul grow lighter, duller, and closer to nothingness with every glorious, tragic blow.",
-  "usage": "Attach this script to a Node3D containing the BladeMesh. When Lyra strikes a Silence hunter, durability decreases, weapon scales down, and a physical memory-shard RigidBody is spawned into the world, trading identity and weapon mass for lethal kinetic impact.",
+  "godotFeature": "Godot 4.6.2 PhysicsServer3D custom rigid body state integration with compute shader fragment feedback loops",
+  "poeticVision": "You swing your weapon not just to harm the Silence's hunters, but by carving through them, you tear away pieces of your own forgotten identity to use as temporary hyper-dense kinetic shielding. Every strike costs a memory fragment, forcing you to choose between surviving the next second or remembering who you were.",
+  "usage": "Attach this script to the Mnemonic Fragmentation Executioner Blade RigidBody3D node to manage the core mechanic of sacrificing identity shards for frame-accurate kinetic force multipliers during intense combat encounters with the Silence's hunters.",
   "parameters": [
     {
-      "name": "max_durability",
-      "type": "int",
-      "default": "5",
-      "description": "Total memory shards embedded in the blade before complete dissolution."
+      "name": "durability",
+      "type": "float",
+      "default": "100.0",
+      "description": "Structural integrity of the blade before requiring a recovered memory fragment repair."
     },
     {
-      "name": "shard_scene",
-      "type": "PackedScene",
-      "default": "null",
-      "description": "RigidBody scene representing the physical memory fragment shed upon striking."
+      "name": "kinetic_multiplier",
+      "type": "float",
+      "default": "2.5",
+      "description": "Force multiplication applied upon impact when sacrificing an identity shard."
     }
   ],
   "dependencies": [
-    "MeshInstance3D",
-    "ShaderMaterial"
+    "RigidBody3D"
   ],
-  "verdict": "By turning the sword into a dying memory, this mechanic forces the player to bleed their very soul to survive the dark.",
-  "impact": "Transforms weapon durability from a tedious maintenance chore into an agonizing, existential sacrifice where every successful strike permanently erases the player's identity and shrinks their physical reach.",
+  "verdict": "By turning the loss of identity into a weapon of kinetic salvation, this mechanism brilliantly merges the narrative agony of forgetting with masterclass resource-management combat.",
+  "impact": "Players must actively choose between physical survival and their own past, making every combat engagement a heartbreaking sacrifice of selfhood.",
   "score": 92,
-  "inventedAt": "2026-12-13T15:11:31.672Z"
+  "inventedAt": "2026-12-20T07:18:31.298Z"
 }
