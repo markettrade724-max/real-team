@@ -1,17 +1,10 @@
 {
   "version": "1.1",
-  "updatedAt": "2026-12-20T13:04:05.797Z",
-  "current": {
-    "type": "episode",
-    "episode": 59,
-    "id": null,
-    "startedAt": "2026-12-16T00:51:20.351Z",
-    "updatedAt": "2026-12-20T13:04:05.797Z",
-    "failReason": "inventor-no-quota"
-  },
+  "updatedAt": "2026-12-21T12:40:39.716Z",
+  "current": null,
   "series": {
-    "nextEpisode": 59,
-    "totalEpisodes": 59,
+    "nextEpisode": 60,
+    "totalEpisodes": 60,
     "episodes": {
       "1": {
         "status": "complete",
@@ -1696,17 +1689,33 @@
         "failReason": null
       },
       "59": {
-        "status": "failed",
-        "completedSteps": [],
-        "pendingSteps": [
+        "status": "complete",
+        "completedSteps": [
           "backbone",
           "scenes",
           "dialogue"
         ],
-        "data": {},
+        "pendingSteps": [],
+        "data": {
+          "backbone": {
+            "savedAt": "2026-12-21T12:30:47.020Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "scenes": {
+            "savedAt": "2026-12-21T12:31:19.149Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "dialogue": {
+            "savedAt": "2026-12-21T12:31:40.819Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          }
+        },
         "startedAt": "2026-12-16T00:51:20.351Z",
-        "completedAt": null,
-        "failReason": "inventor-no-quota"
+        "completedAt": "2026-12-21T12:40:39.716Z",
+        "failReason": null
       }
     }
   },
