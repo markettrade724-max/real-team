@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-21T1230",
+  "runId": "2026-12-21T1641",
   "mode": "screenplay-production",
-  "success": true,
-  "timestamp": "2026-12-21T12:40:39.721Z",
-  "totalDuration": "632.8s",
+  "success": false,
+  "timestamp": "2026-12-21T16:43:51.347Z",
+  "totalDuration": "169.1s",
   "budget": {
-    "total": 13,
+    "total": 20,
     "limit": 40,
-    "left": 27,
+    "left": 20,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 13,
+        "total": 20,
         "limit": 20,
-        "left": 7,
+        "left": 0,
         "exhausted": false,
         "library": 0,
-        "agents": 13
+        "agents": 20
       },
       {
         "key": "KEY_2",
@@ -45,54 +45,14 @@
   },
   "agents": {
     "screenplay": {
-      "success": true,
+      "success": false,
       "duration": "—",
-      "error": null
-    },
-    "voice": {
-      "success": true,
-      "duration": "16.4s",
-      "error": null
-    },
-    "scene": {
-      "success": true,
-      "duration": "1ms",
-      "error": null
-    },
-    "visual": {
-      "success": true,
-      "duration": "20.0s",
-      "error": null
-    },
-    "subtitle": {
-      "success": true,
-      "duration": "18ms",
-      "error": null
-    },
-    "music": {
-      "success": true,
-      "duration": "5ms",
-      "error": null
-    },
-    "edit": {
-      "success": true,
-      "duration": "476.8s",
-      "error": null
-    },
-    "trailer": {
-      "success": true,
-      "duration": "25.7s",
-      "error": null
-    },
-    "upload": {
-      "success": true,
-      "duration": "30ms",
-      "error": null
+      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     }
   },
   "summary": {
-    "total": 9,
-    "passed": 9,
-    "failed": 0
+    "total": 1,
+    "passed": 0,
+    "failed": 1
   }
 }
