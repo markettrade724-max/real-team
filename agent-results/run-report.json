@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-21T1641",
-  "mode": "screenplay-production",
-  "success": false,
-  "timestamp": "2026-12-21T16:43:51.347Z",
-  "totalDuration": "169.1s",
+  "runId": "2026-12-22T0807",
+  "mode": "game-fix",
+  "success": true,
+  "timestamp": "2026-12-22T08:08:00.310Z",
+  "totalDuration": "17.9s",
   "budget": {
-    "total": 20,
+    "total": 3,
     "limit": 40,
-    "left": 20,
+    "left": 37,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 20,
+        "total": 3,
         "limit": 20,
-        "left": 0,
+        "left": 17,
         "exhausted": false,
         "library": 0,
-        "agents": 20
+        "agents": 3
       },
       {
         "key": "KEY_2",
@@ -44,15 +44,15 @@
     "gamesDone": 1
   },
   "agents": {
-    "screenplay": {
-      "success": false,
-      "duration": "—",
-      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    "gamefix": {
+      "success": true,
+      "duration": "15.3s",
+      "error": null
     }
   },
   "summary": {
     "total": 1,
-    "passed": 0,
-    "failed": 1
+    "passed": 1,
+    "failed": 0
   }
 }

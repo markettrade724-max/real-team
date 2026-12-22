@@ -143,7 +143,6 @@ func _set_game_state(new_state: GameState):
 	match current_state:
 		GameState.GAMEPLAY:
 			if hud_layer: hud_layer.show()
-			# Ensure fallback labels inside auto-created layers show up if layers were hidden
 			if _score_label and _score_label.get_parent() is CanvasLayer:
 				(_score_label.get_parent() as CanvasLayer).show()
 			if _health_label and _health_label.get_parent() is CanvasLayer:
@@ -183,7 +182,7 @@ func _spawn_player_if_needed():
 		else:
 			push_warning("Player scene does not emit 'player_died' signal. Game over condition will not trigger.")
 			
-		if _player_instance.has_signal("player_health_changed"):
+			if _player_instance.has_signal("player_health_changed"):
 			_player_instance.player_health_changed.connect(_on_player_health_changed)
 		else:
 			push_warning("Player scene does not emit 'player_health_changed' signal. Health display will not update.")
@@ -199,7 +198,7 @@ func _spawn_player_if_needed():
 		else:
 			_player_instance.global_position = Vector3(0, 1, 0)
 			
-				elif not player_scene:
+			elif not player_scene:
 		push_error("Player scene not assigned in main_scene.gd! Cannot start gameplay.")
 
 func _on_player_died():
