@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-22T1450",
-  "mode": "game-fix",
-  "success": false,
-  "timestamp": "2026-12-22T14:50:59.967Z",
-  "totalDuration": "38.4s",
+  "runId": "2026-12-23T0759",
+  "mode": "screenplay-production",
+  "success": true,
+  "timestamp": "2026-12-23T08:07:54.244Z",
+  "totalDuration": "495.3s",
   "budget": {
-    "total": 8,
+    "total": 4,
     "limit": 40,
-    "left": 32,
+    "left": 36,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 8,
+        "total": 4,
         "limit": 20,
-        "left": 12,
+        "left": 16,
         "exhausted": false,
         "library": 0,
-        "agents": 8
+        "agents": 4
       },
       {
         "key": "KEY_2",
@@ -35,24 +35,64 @@
     "percent": "100%"
   },
   "series": {
-    "episodes": 56,
-    "next": 60
+    "episodes": 57,
+    "next": 61
   },
   "progress": {
-    "nextEpisode": 60,
-    "totalEpisodes": 60,
+    "nextEpisode": 61,
+    "totalEpisodes": 61,
     "gamesDone": 1
   },
   "agents": {
-    "gamefix": {
-      "success": false,
-      "duration": "38.4s",
-      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experien"
+    "screenplay": {
+      "success": true,
+      "duration": "—",
+      "error": null
+    },
+    "voice": {
+      "success": true,
+      "duration": "1ms",
+      "error": null
+    },
+    "scene": {
+      "success": true,
+      "duration": "2ms",
+      "error": null
+    },
+    "visual": {
+      "success": true,
+      "duration": "19.9s",
+      "error": null
+    },
+    "subtitle": {
+      "success": true,
+      "duration": "0ms",
+      "error": null
+    },
+    "music": {
+      "success": true,
+      "duration": "5ms",
+      "error": null
+    },
+    "edit": {
+      "success": true,
+      "duration": "360.4s",
+      "error": null
+    },
+    "trailer": {
+      "success": true,
+      "duration": "25.8s",
+      "error": null
+    },
+    "upload": {
+      "success": true,
+      "duration": "25ms",
+      "error": null
     }
   },
   "summary": {
-    "total": 1,
-    "passed": 0,
-    "failed": 1
+    "total": 9,
+    "passed": 9,
+    "failed": 0
   }
 }
