@@ -1,7 +1,14 @@
 {
   "version": "1.1",
-  "updatedAt": "2026-12-23T12:07:02.338Z",
-  "current": null,
+  "updatedAt": "2026-12-23T14:42:11.658Z",
+  "current": {
+    "type": "episode",
+    "episode": 61,
+    "id": null,
+    "startedAt": "2026-12-23T14:41:23.150Z",
+    "updatedAt": "2026-12-23T14:42:11.658Z",
+    "failReason": "screenplay-failed: Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"me"
+  },
   "series": {
     "nextEpisode": 61,
     "totalEpisodes": 61,
@@ -1745,6 +1752,19 @@
         "startedAt": "2026-12-21T16:41:02.301Z",
         "completedAt": "2026-12-23T12:07:02.338Z",
         "failReason": null
+      },
+      "61": {
+        "status": "failed",
+        "completedSteps": [],
+        "pendingSteps": [
+          "backbone",
+          "scenes",
+          "dialogue"
+        ],
+        "data": {},
+        "startedAt": "2026-12-23T14:41:23.150Z",
+        "completedAt": null,
+        "failReason": "screenplay-failed: Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"me"
       }
     }
   },
