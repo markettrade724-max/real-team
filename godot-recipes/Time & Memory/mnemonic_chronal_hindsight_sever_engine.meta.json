@@ -1,0 +1,36 @@
+{
+  "name": "mnemonic_chronal_hindsight_sever_engine",
+  "label": "Chronal Hindsight Sever Engine",
+  "domain": "Time & Memory",
+  "godotFeature": "Godot 4.6.2 SceneReplicationConfig and custom Node3D delta compression with history buffers",
+  "poeticVision": "You feel the panic of unmaking as your past actions detach like bleeding anchors. The Silence hunts the ghost of where you were two seconds ago, forcing you to slice away your recent trajectory to cheat death, permanently sacrificing a fragment of your yesterday to survive today.",
+  "usage": "Attach this script to Lyra's root Node3D. When the Silence hunters close in, invoke trigger_hindsight_sever() passing a shadow scene to deploy a decoy replicating Lyra's past trajectory while instantly warping her forward, paying the cost in memory shards.",
+  "parameters": [
+    {
+      "name": "buffer_seconds",
+      "type": "float",
+      "default": "2.0",
+      "description": "The duration of temporal history retained in the ring buffer."
+    },
+    {
+      "name": "sample_rate",
+      "type": "float",
+      "default": "30.0",
+      "description": "Frequency of transform sampling per second."
+    },
+    {
+      "name": "memory_shard_cost",
+      "type": "int",
+      "default": "1",
+      "description": "Number of memory identity shards consumed per sever activation."
+    }
+  ],
+  "dependencies": [
+    "Node3D",
+    "PackedScene (for the temporal decoy shadow)"
+  ],
+  "verdict": "By forcing players to bleed their yesterday to survive today, this engine bridges mechanical mastery and narrative agony into an unforgettable descent through the ruins of self.",
+  "impact": "Forces players to weaponize their own recent history, turning the erasure of memory into an active, tactile survival mechanic that perfectly mirrors Lyra's desperate flight.",
+  "score": 92,
+  "inventedAt": "2026-12-27T07:57:11.617Z"
+}

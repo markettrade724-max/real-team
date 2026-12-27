@@ -1,0 +1,35 @@
+{
+  "name": "mnemonic_pitch_devourer_binaural_resonance",
+  "label": "Mnemonic Pitch Devourer Binaural Resonance",
+  "domain": "audio",
+  "godotFeature": "AudioStreamGenerator and custom AudioEffect instances with real-time spectrum analysis in Godot 4.6.2",
+  "poeticVision": "The player feels their own identity being stripped away acoustically as the Silence’s hunters track them via frequency bands, forcing them to modulate their movement speed to match shifting harmonic thresholds or face catastrophic auditory desynchronization.",
+  "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2 to generate real-time binaural resonance frequencies that shift dynamically based on player velocity and identity decay thresholds.",
+  "parameters": [
+    {
+      "name": "sample_rate",
+      "type": "float",
+      "default": "44100.0",
+      "description": "Audio sample rate for the generator stream."
+    },
+    {
+      "name": "base_frequency",
+      "type": "float",
+      "default": "432.0",
+      "description": "Base harmonic frequency representing uncorrupted memory state."
+    },
+    {
+      "name": "max_velocity_threshold",
+      "type": "float",
+      "default": "500.0",
+      "description": "Maximum player speed before phase cancellation desynchronization occurs."
+    }
+  ],
+  "dependencies": [
+    "AudioStreamPlayer"
+  ],
+  "verdict": "A brilliant mechanical shiver that forces the player to hear the very dissolution of their own identity.",
+  "impact": "Transforms audio synthesis into a mechanical hunting ground where pitch modulation acts as both radar and life support, weaponizing sound against the player's self-loss.",
+  "score": 88,
+  "inventedAt": "2026-12-27T07:57:27.677Z"
+}

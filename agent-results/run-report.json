@@ -1,31 +1,31 @@
 {
-  "runId": "2026-12-26T1359",
-  "mode": "art-library",
+  "runId": "2026-12-27T0756",
+  "mode": "inventor",
   "success": true,
-  "timestamp": "2026-12-26T14:00:01.194Z",
-  "totalDuration": "16.0s",
+  "timestamp": "2026-12-27T07:57:29.109Z",
+  "totalDuration": "66.6s",
   "budget": {
-    "total": 0,
+    "total": 40,
     "limit": 40,
-    "left": 40,
+    "left": 0,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 0,
+        "total": 20,
         "limit": 20,
-        "left": 20,
-        "exhausted": false,
+        "left": 0,
+        "exhausted": true,
         "library": 0,
-        "agents": 0
+        "agents": 16
       },
       {
         "key": "KEY_2",
-        "total": 0,
+        "total": 20,
         "limit": 20,
-        "left": 20,
-        "exhausted": false,
+        "left": 0,
+        "exhausted": true,
         "library": 0,
-        "agents": 0
+        "agents": 14
       }
     ]
   },
@@ -44,9 +44,9 @@
     "gamesDone": 1
   },
   "agents": {
-    "artLibrary": {
+    "invention": {
       "success": true,
-      "duration": "16.0s",
+      "duration": "66.6s",
       "error": null
     }
   },

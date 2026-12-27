@@ -2,34 +2,35 @@
   "name": "mnemonic_heartbeat_ellipsis_hud",
   "label": "Mnemonic Heartbeat Ellipsis HUD",
   "domain": "ui",
-  "godotFeature": "Godot 4.6.2 CanvasItem::_draw() with custom procedural bezier curves and dynamic audio bus peak reactivity",
-  "poeticVision": "As the Silence closes in, your remaining identity literally pulses out of your chest. The UI is not a static overlay, but a dying rhythm of ellipses that shrink, fracture, and bleed chromatic aberration directly into your peripheral vision with every missed heartbeat.",
-  "usage": "Add this script to a Control node filling the viewport. Bind `identity_integrity` to Lyra's current memory state (0.0 to 1.0). As integrity drops or audio spikes, the HUD renders decaying, fractured rhythmic ellipses and chromatic aberration directly via CanvasItem::_draw().",
+  "godotFeature": "Godot 4.6.2 Control nodes with dynamic custom draw instructions, CanvasLayer shader integration, and audio-reactive Tween parameters",
+  "poeticVision": "The player feels their own identity fading not as an abstract number, but as visual text punctuation and visceral UI erosion. The health and memory meters are written sentences that literally break apart, swallow their own verbs, and leave only trembling ellipses as the Silence closes in.",
+  "usage": "Attach this script to a CanvasLayer Control node in the scene tree. Update the 'corruption_level' property dynamically from the player controller based on the proximity of Silence hunters or the loss of active memory shards. The UI will organically erode text into punctuation and erratic ellipses.",
   "parameters": [
     {
-      "name": "identity_integrity",
+      "name": "memory_sentence",
+      "type": "String",
+      "default": "I remember the weight of the stars against my hands.",
+      "description": "The active identity fragment currently tethering Lyra to her past."
+    },
+    {
+      "name": "corruption_level",
       "type": "float",
-      "default": "1.0",
-      "description": "Current percentage of Lyra's remaining identity. Directly controls ring count, radius scaling, and visual decay."
+      "default": "0.0",
+      "description": "Normalized value from 0.0 (intact) to 1.0 (complete memory dissolution under Silence pursuit)."
     },
     {
       "name": "pulse_speed",
       "type": "float",
-      "default": "2.0",
-      "description": "Speed of the heartbeat rhythm driving the expanding and contracting ellipses."
-    },
-    {
-      "name": "audio_bus_name",
-      "type": "String",
-      "default": "\"Master\"",
-      "description": "Audio bus monitored for real-time peak reactivity, feeding panic intensity into the chromatic aberration."
+      "default": "4.0",
+      "description": "Base frequency of the heartbeat visual jitter and text decay pulsation."
     }
   ],
   "dependencies": [
+    "CanvasLayer",
     "Control"
   ],
-  "verdict": "A brilliant mechanical heartbeat that turns the interface into a fading pulse of soul.",
-  "impact": "Transforms the standard UI overlay into a visceral, living manifestation of cognitive erosion, making every drop of identity integrity physically and emotionally felt through rhythmic chromatic aberration and dying ellipses.",
+  "verdict": "A brilliant mechanical alignment of UI and soul, proving that losing oneself can be rendered as punctuation dissolving into the dark.",
+  "impact": "Transforms abstract health bars into a visceral, breaking sentence where the player watches their own identity syntax shatter letter by letter into ellipsis under pressure.",
   "score": 92,
-  "inventedAt": "2026-12-20T07:18:14.287Z"
+  "inventedAt": "2026-12-27T07:56:34.146Z"
 }

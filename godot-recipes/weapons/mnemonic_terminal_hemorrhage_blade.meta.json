@@ -1,0 +1,31 @@
+{
+  "name": "mnemonic_terminal_hemorrhage_blade",
+  "label": "The Terminal Hemorrhage Blade",
+  "domain": "weapons",
+  "godotFeature": "GPUParticles3D collision with particle attractors/vector fields and custom fragment shader feedback loops",
+  "poeticVision": "You feel the acute terror of your own memories spilling out into the stellar void as you swing your weapon. Every strike drains fragments of your identity into the physical blade, turning your fading self into a lethal edge that slices through the Silence's hunters before they consume what little remains of your mind.",
+  "usage": "Attach this script to a weapon node in Godot 4.6.2 to manage the Terminal Hemorrhage Blade mechanic, draining Lyra's identity dynamically to fuel lethal particle strikes against Silence hunters.",
+  "parameters": [
+    {
+      "name": "identity_health",
+      "type": "float",
+      "default": "100.0",
+      "description": "Current integrity of Lyra's memory/identity."
+    },
+    {
+      "name": "drain_rate",
+      "type": "float",
+      "default": "5.0",
+      "description": "Rate at which identity bleeds into the blade per second."
+    }
+  ],
+  "dependencies": [
+    "GPUParticles3D",
+    "Area3D",
+    "CollisionShape3D"
+  ],
+  "verdict": "A masterclass in ludic tragedy where every swing of the blade carves away the very soul holding the wielder together.",
+  "impact": "Transforms the physical act of combat into a heartbreaking sacrifice of self, turning the player's fading identity into both their weapon's ammunition and their ultimate countdown to oblivion.",
+  "score": 92,
+  "inventedAt": "2026-12-27T07:57:06.587Z"
+}

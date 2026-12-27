@@ -1,0 +1,35 @@
+{
+  "name": "mnemonic_terminal_sacrifice_blade",
+  "label": "The Blade of Dying Echoes",
+  "domain": "Weapons & Combat",
+  "godotFeature": "Custom Godot 4.6.2 C# / Node3D programmatic procedural mesh generation with dynamic bone-weight deformation and immediate-mode CanvasItem shader override",
+  "poeticVision": "You feel the agonizing warmth of your own forgetting. To cleave the encroaching Silence, you must plunge your weapon directly into your remaining memory shards, shattering your own identity profile into raw kinetic damage. Every swing shortens your maximum health and blurs your vision, trading who you were for a single, desperate moment of survival.",
+  "usage": "Attach this C# script to a Node3D child node of Lyra's weapon rig. Call PerformHeavyAttack(target) when the player executes a sacrifice strike. The script procedurally rebuilds a jagged shard mesh, drains identity resources, and updates shader parameters for chromatic aberration and vertex ripple.",
+  "parameters": [
+    {
+      "name": "BaseDamage",
+      "type": "float",
+      "default": "25.0f",
+      "description": "Base kinetic damage dealt before consuming identity."
+    },
+    {
+      "name": "IdentityCostPerSwing",
+      "type": "float",
+      "default": "10.0f",
+      "description": "Amount of identity percentage lost per heavy attack."
+    },
+    {
+      "name": "MaxIdentity",
+      "type": "float",
+      "default": "100.0f",
+      "description": "Maximum capacity of Lyra's memory profile."
+    }
+  ],
+  "dependencies": [
+    "res://shaders/memory_blade.gdshader"
+  ],
+  "verdict": "By turning the weapon of defense into the executioner of one's own identity, this blade forces the player to bleed their very soul to keep the dark at bay.",
+  "impact": "Transforms every combat encounter into an agonizing gamble where self-erasure is the only path to survival, making the cost of victory felt both mechanically and existentially.",
+  "score": 92,
+  "inventedAt": "2026-12-27T07:56:59.298Z"
+}

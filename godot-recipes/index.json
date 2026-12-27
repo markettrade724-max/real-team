@@ -1,5 +1,270 @@
 [
   {
+    "name": "mnemonic_pitch_devourer_binaural_resonance",
+    "label": "Mnemonic Pitch Devourer Binaural Resonance",
+    "domain": "audio",
+    "godotFeature": "AudioStreamGenerator and custom AudioEffect instances with real-time spectrum analysis in Godot 4.6.2",
+    "poeticVision": "The player feels their own identity being stripped away acoustically as the Silence’s hunters track them via frequency bands, forcing them to modulate their movement speed to match shifting harmonic thresholds or face catastrophic auditory desynchronization.",
+    "usage": "Attach this script to an AudioStreamPlayer node in Godot 4.6.2 to generate real-time binaural resonance frequencies that shift dynamically based on player velocity and identity decay thresholds.",
+    "parameters": [
+      {
+        "name": "sample_rate",
+        "type": "float",
+        "default": "44100.0",
+        "description": "Audio sample rate for the generator stream."
+      },
+      {
+        "name": "base_frequency",
+        "type": "float",
+        "default": "432.0",
+        "description": "Base harmonic frequency representing uncorrupted memory state."
+      },
+      {
+        "name": "max_velocity_threshold",
+        "type": "float",
+        "default": "500.0",
+        "description": "Maximum player speed before phase cancellation desynchronization occurs."
+      }
+    ],
+    "dependencies": [
+      "AudioStreamPlayer"
+    ],
+    "verdict": "A brilliant mechanical shiver that forces the player to hear the very dissolution of their own identity.",
+    "impact": "Transforms audio synthesis into a mechanical hunting ground where pitch modulation acts as both radar and life support, weaponizing sound against the player's self-loss.",
+    "score": 88,
+    "inventedAt": "2026-12-27T07:57:27.677Z"
+  },
+  {
+    "name": "mnemonic_phantom_consensus_ai",
+    "label": "Phantom Consensus Stalker",
+    "domain": "ai",
+    "godotFeature": "NavigationServer3D agent avoidance callbacks & dynamic multi-threading actor coordination",
+    "poeticVision": "You feel hunted not by a mindless beast, but by an echo of your own lost decisions — phantom pursuers that split around obstacles by whispering your forgotten names, forcing you to surrender fractions of your memory inventory to misdirect their consensus.",
+    "usage": "Attach this script to a Node3D manager in the scene. Assign the Player's path. When Lyra drops a memory fragment under pressure, call drop_memory_shard(pos) to force decentralized hunter divergence.",
+    "parameters": [
+      {
+        "name": "player_path",
+        "type": "NodePath",
+        "default": "",
+        "description": "NodePath pointing to Lyra (the player)."
+      },
+      {
+        "name": "swarm_size",
+        "type": "int",
+        "default": "8",
+        "description": "Number of phantom consensus hunters active in the stellar ruin."
+      },
+      {
+        "name": "base_speed",
+        "type": "float",
+        "default": "6.5",
+        "description": "Base movement velocity of the Silence hunters."
+      },
+      {
+        "name": "consensus_update_interval",
+        "type": "float",
+        "default": "0.1",
+        "description": "Frequency in seconds to re-evaluate the shared consensus blackboard."
+      }
+    ],
+    "dependencies": [
+      "CharacterBody3D (Lyra)",
+      "NavigationServer3D",
+      "World3D Navigation Mesh"
+    ],
+    "verdict": "A brilliant mechanical translation of self-loss where you must actively feed your past to the hunters just to buy enough time to breathe.",
+    "impact": "It forces players to weaponize their own forgotten history, turning inventory management into a desperate tactical sacrifice where every dropped memory shard is a piece of soul traded for raw survival seconds.",
+    "score": 92,
+    "inventedAt": "2026-12-27T07:57:23.365Z"
+  },
+  {
+    "name": "mnemonic_chronal_backtrack_ghost_echo",
+    "label": "Chronal Backtrack Ghost Echo",
+    "domain": "time",
+    "godotFeature": "Godot 4.6.2 SceneTreeTimer and custom HistoryBuffer ring array for frame-by-frame structural input playback with physical collision query overrides",
+    "poeticVision": "You feel the panic of running out of time while your past mistakes literally hunt you. To survive the Silence's hunter closing in, you must step backward into your own recent kinematic track, splitting your physical form into a fragile past-echo that distracts the void, forcing you to choose between your forward escape and the memory of where you were seconds ago.",
+    "usage": "Attach this script to Lyra's character body node in Godot 4.6.2. Bind the 'backtrack' action in input map. When the Silence hunters close in, triggering backtrack consumes an identity shard, warps Lyra to her buffered past kinematic state, and spawns a physical ghost decoy to trick the pursuing entities.",
+    "parameters": [
+      {
+        "name": "max_health",
+        "type": "float",
+        "default": "100.0",
+        "description": "Lyra's maximum vitality pool before memory dissolution."
+      },
+      {
+        "name": "move_speed",
+        "type": "float",
+        "default": "7.0",
+        "description": "Base running speed during frantic escapes."
+      },
+      {
+        "name": "identity_shards",
+        "type": "float",
+        "default": "100.0",
+        "description": "Current resource pool representing stable memories acting as fuel."
+      },
+      {
+        "name": "backtrack_cost",
+        "type": "float",
+        "default": "35.0",
+        "description": "Amount of identity resource consumed to execute a temporal escape."
+      },
+      {
+        "name": "buffer_size",
+        "type": "int",
+        "default": "300",
+        "description": "Number of physics frames recorded in the circular ring array."
+      }
+    ],
+    "dependencies": [
+      "CharacterBody3D",
+      "Camera3D",
+      "SceneTreeTimer"
+    ],
+    "verdict": "By forcing Lyra to shatter her own timeline into a decoy, this mechanic transforms the agony of self-loss into an ingenious spatial weapon against the void.",
+    "impact": "Forces players to weaponize their own recent past as a decoy against the Silence, creating a desperate tactile loop where sacrificing memory shards is the only path to survival.",
+    "score": 91,
+    "inventedAt": "2026-12-27T07:57:17.408Z"
+  },
+  {
+    "name": "mnemonic_chronal_hindsight_sever_engine",
+    "label": "Chronal Hindsight Sever Engine",
+    "domain": "Time & Memory",
+    "godotFeature": "Godot 4.6.2 SceneReplicationConfig and custom Node3D delta compression with history buffers",
+    "poeticVision": "You feel the panic of unmaking as your past actions detach like bleeding anchors. The Silence hunts the ghost of where you were two seconds ago, forcing you to slice away your recent trajectory to cheat death, permanently sacrificing a fragment of your yesterday to survive today.",
+    "usage": "Attach this script to Lyra's root Node3D. When the Silence hunters close in, invoke trigger_hindsight_sever() passing a shadow scene to deploy a decoy replicating Lyra's past trajectory while instantly warping her forward, paying the cost in memory shards.",
+    "parameters": [
+      {
+        "name": "buffer_seconds",
+        "type": "float",
+        "default": "2.0",
+        "description": "The duration of temporal history retained in the ring buffer."
+      },
+      {
+        "name": "sample_rate",
+        "type": "float",
+        "default": "30.0",
+        "description": "Frequency of transform sampling per second."
+      },
+      {
+        "name": "memory_shard_cost",
+        "type": "int",
+        "default": "1",
+        "description": "Number of memory identity shards consumed per sever activation."
+      }
+    ],
+    "dependencies": [
+      "Node3D",
+      "PackedScene (for the temporal decoy shadow)"
+    ],
+    "verdict": "By forcing players to bleed their yesterday to survive today, this engine bridges mechanical mastery and narrative agony into an unforgettable descent through the ruins of self.",
+    "impact": "Forces players to weaponize their own recent history, turning the erasure of memory into an active, tactile survival mechanic that perfectly mirrors Lyra's desperate flight.",
+    "score": 92,
+    "inventedAt": "2026-12-27T07:57:11.617Z"
+  },
+  {
+    "name": "mnemonic_terminal_hemorrhage_blade",
+    "label": "The Terminal Hemorrhage Blade",
+    "domain": "weapons",
+    "godotFeature": "GPUParticles3D collision with particle attractors/vector fields and custom fragment shader feedback loops",
+    "poeticVision": "You feel the acute terror of your own memories spilling out into the stellar void as you swing your weapon. Every strike drains fragments of your identity into the physical blade, turning your fading self into a lethal edge that slices through the Silence's hunters before they consume what little remains of your mind.",
+    "usage": "Attach this script to a weapon node in Godot 4.6.2 to manage the Terminal Hemorrhage Blade mechanic, draining Lyra's identity dynamically to fuel lethal particle strikes against Silence hunters.",
+    "parameters": [
+      {
+        "name": "identity_health",
+        "type": "float",
+        "default": "100.0",
+        "description": "Current integrity of Lyra's memory/identity."
+      },
+      {
+        "name": "drain_rate",
+        "type": "float",
+        "default": "5.0",
+        "description": "Rate at which identity bleeds into the blade per second."
+      }
+    ],
+    "dependencies": [
+      "GPUParticles3D",
+      "Area3D",
+      "CollisionShape3D"
+    ],
+    "verdict": "A masterclass in ludic tragedy where every swing of the blade carves away the very soul holding the wielder together.",
+    "impact": "Transforms the physical act of combat into a heartbreaking sacrifice of self, turning the player's fading identity into both their weapon's ammunition and their ultimate countdown to oblivion.",
+    "score": 92,
+    "inventedAt": "2026-12-27T07:57:06.587Z"
+  },
+  {
+    "name": "mnemonic_terminal_sacrifice_blade",
+    "label": "The Blade of Dying Echoes",
+    "domain": "Weapons & Combat",
+    "godotFeature": "Custom Godot 4.6.2 C# / Node3D programmatic procedural mesh generation with dynamic bone-weight deformation and immediate-mode CanvasItem shader override",
+    "poeticVision": "You feel the agonizing warmth of your own forgetting. To cleave the encroaching Silence, you must plunge your weapon directly into your remaining memory shards, shattering your own identity profile into raw kinetic damage. Every swing shortens your maximum health and blurs your vision, trading who you were for a single, desperate moment of survival.",
+    "usage": "Attach this C# script to a Node3D child node of Lyra's weapon rig. Call PerformHeavyAttack(target) when the player executes a sacrifice strike. The script procedurally rebuilds a jagged shard mesh, drains identity resources, and updates shader parameters for chromatic aberration and vertex ripple.",
+    "parameters": [
+      {
+        "name": "BaseDamage",
+        "type": "float",
+        "default": "25.0f",
+        "description": "Base kinetic damage dealt before consuming identity."
+      },
+      {
+        "name": "IdentityCostPerSwing",
+        "type": "float",
+        "default": "10.0f",
+        "description": "Amount of identity percentage lost per heavy attack."
+      },
+      {
+        "name": "MaxIdentity",
+        "type": "float",
+        "default": "100.0f",
+        "description": "Maximum capacity of Lyra's memory profile."
+      }
+    ],
+    "dependencies": [
+      "res://shaders/memory_blade.gdshader"
+    ],
+    "verdict": "By turning the weapon of defense into the executioner of one's own identity, this blade forces the player to bleed their very soul to keep the dark at bay.",
+    "impact": "Transforms every combat encounter into an agonizing gamble where self-erasure is the only path to survival, making the cost of victory felt both mechanically and existentially.",
+    "score": 92,
+    "inventedAt": "2026-12-27T07:56:59.298Z"
+  },
+  {
+    "name": "mnemonic_heartbeat_ellipsis_hud",
+    "label": "Mnemonic Heartbeat Ellipsis HUD",
+    "domain": "ui",
+    "godotFeature": "Godot 4.6.2 Control nodes with dynamic custom draw instructions, CanvasLayer shader integration, and audio-reactive Tween parameters",
+    "poeticVision": "The player feels their own identity fading not as an abstract number, but as visual text punctuation and visceral UI erosion. The health and memory meters are written sentences that literally break apart, swallow their own verbs, and leave only trembling ellipses as the Silence closes in.",
+    "usage": "Attach this script to a CanvasLayer Control node in the scene tree. Update the 'corruption_level' property dynamically from the player controller based on the proximity of Silence hunters or the loss of active memory shards. The UI will organically erode text into punctuation and erratic ellipses.",
+    "parameters": [
+      {
+        "name": "memory_sentence",
+        "type": "String",
+        "default": "I remember the weight of the stars against my hands.",
+        "description": "The active identity fragment currently tethering Lyra to her past."
+      },
+      {
+        "name": "corruption_level",
+        "type": "float",
+        "default": "0.0",
+        "description": "Normalized value from 0.0 (intact) to 1.0 (complete memory dissolution under Silence pursuit)."
+      },
+      {
+        "name": "pulse_speed",
+        "type": "float",
+        "default": "4.0",
+        "description": "Base frequency of the heartbeat visual jitter and text decay pulsation."
+      }
+    ],
+    "dependencies": [
+      "CanvasLayer",
+      "Control"
+    ],
+    "verdict": "A brilliant mechanical alignment of UI and soul, proving that losing oneself can be rendered as punctuation dissolving into the dark.",
+    "impact": "Transforms abstract health bars into a visceral, breaking sentence where the player watches their own identity syntax shatter letter by letter into ellipsis under pressure.",
+    "score": 92,
+    "inventedAt": "2026-12-27T07:56:34.146Z"
+  },
+  {
     "name": "mnemonic_identity_shatter_viewport_aberration",
     "label": "Mnemonic Identity Shatter Viewport Aberration",
     "domain": "shaders",
@@ -183,41 +448,6 @@
     "impact": "Transforms level generation into a visceral panic where the player's own fading identity dictates the literal collapse of the world behind them, perfectly marrying procedural generation with the soul's desperate narrative.",
     "score": 92,
     "inventedAt": "2026-12-20T07:18:25.207Z"
-  },
-  {
-    "name": "mnemonic_heartbeat_ellipsis_hud",
-    "label": "Mnemonic Heartbeat Ellipsis HUD",
-    "domain": "ui",
-    "godotFeature": "Godot 4.6.2 CanvasItem::_draw() with custom procedural bezier curves and dynamic audio bus peak reactivity",
-    "poeticVision": "As the Silence closes in, your remaining identity literally pulses out of your chest. The UI is not a static overlay, but a dying rhythm of ellipses that shrink, fracture, and bleed chromatic aberration directly into your peripheral vision with every missed heartbeat.",
-    "usage": "Add this script to a Control node filling the viewport. Bind `identity_integrity` to Lyra's current memory state (0.0 to 1.0). As integrity drops or audio spikes, the HUD renders decaying, fractured rhythmic ellipses and chromatic aberration directly via CanvasItem::_draw().",
-    "parameters": [
-      {
-        "name": "identity_integrity",
-        "type": "float",
-        "default": "1.0",
-        "description": "Current percentage of Lyra's remaining identity. Directly controls ring count, radius scaling, and visual decay."
-      },
-      {
-        "name": "pulse_speed",
-        "type": "float",
-        "default": "2.0",
-        "description": "Speed of the heartbeat rhythm driving the expanding and contracting ellipses."
-      },
-      {
-        "name": "audio_bus_name",
-        "type": "String",
-        "default": "\"Master\"",
-        "description": "Audio bus monitored for real-time peak reactivity, feeding panic intensity into the chromatic aberration."
-      }
-    ],
-    "dependencies": [
-      "Control"
-    ],
-    "verdict": "A brilliant mechanical heartbeat that turns the interface into a fading pulse of soul.",
-    "impact": "Transforms the standard UI overlay into a visceral, living manifestation of cognitive erosion, making every drop of identity integrity physically and emotionally felt through rhythmic chromatic aberration and dying ellipses.",
-    "score": 92,
-    "inventedAt": "2026-12-20T07:18:14.287Z"
   },
   {
     "name": "mnemonic_pitch_devourer_binaural_radar",

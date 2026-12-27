@@ -1,0 +1,49 @@
+{
+  "name": "mnemonic_chronal_backtrack_ghost_echo",
+  "label": "Chronal Backtrack Ghost Echo",
+  "domain": "time",
+  "godotFeature": "Godot 4.6.2 SceneTreeTimer and custom HistoryBuffer ring array for frame-by-frame structural input playback with physical collision query overrides",
+  "poeticVision": "You feel the panic of running out of time while your past mistakes literally hunt you. To survive the Silence's hunter closing in, you must step backward into your own recent kinematic track, splitting your physical form into a fragile past-echo that distracts the void, forcing you to choose between your forward escape and the memory of where you were seconds ago.",
+  "usage": "Attach this script to Lyra's character body node in Godot 4.6.2. Bind the 'backtrack' action in input map. When the Silence hunters close in, triggering backtrack consumes an identity shard, warps Lyra to her buffered past kinematic state, and spawns a physical ghost decoy to trick the pursuing entities.",
+  "parameters": [
+    {
+      "name": "max_health",
+      "type": "float",
+      "default": "100.0",
+      "description": "Lyra's maximum vitality pool before memory dissolution."
+    },
+    {
+      "name": "move_speed",
+      "type": "float",
+      "default": "7.0",
+      "description": "Base running speed during frantic escapes."
+    },
+    {
+      "name": "identity_shards",
+      "type": "float",
+      "default": "100.0",
+      "description": "Current resource pool representing stable memories acting as fuel."
+    },
+    {
+      "name": "backtrack_cost",
+      "type": "float",
+      "default": "35.0",
+      "description": "Amount of identity resource consumed to execute a temporal escape."
+    },
+    {
+      "name": "buffer_size",
+      "type": "int",
+      "default": "300",
+      "description": "Number of physics frames recorded in the circular ring array."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D",
+    "Camera3D",
+    "SceneTreeTimer"
+  ],
+  "verdict": "By forcing Lyra to shatter her own timeline into a decoy, this mechanic transforms the agony of self-loss into an ingenious spatial weapon against the void.",
+  "impact": "Forces players to weaponize their own recent past as a decoy against the Silence, creating a desperate tactile loop where sacrificing memory shards is the only path to survival.",
+  "score": 91,
+  "inventedAt": "2026-12-27T07:57:17.408Z"
+}

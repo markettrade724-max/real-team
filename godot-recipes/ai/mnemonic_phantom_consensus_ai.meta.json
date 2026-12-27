@@ -1,0 +1,43 @@
+{
+  "name": "mnemonic_phantom_consensus_ai",
+  "label": "Phantom Consensus Stalker",
+  "domain": "ai",
+  "godotFeature": "NavigationServer3D agent avoidance callbacks & dynamic multi-threading actor coordination",
+  "poeticVision": "You feel hunted not by a mindless beast, but by an echo of your own lost decisions — phantom pursuers that split around obstacles by whispering your forgotten names, forcing you to surrender fractions of your memory inventory to misdirect their consensus.",
+  "usage": "Attach this script to a Node3D manager in the scene. Assign the Player's path. When Lyra drops a memory fragment under pressure, call drop_memory_shard(pos) to force decentralized hunter divergence.",
+  "parameters": [
+    {
+      "name": "player_path",
+      "type": "NodePath",
+      "default": "",
+      "description": "NodePath pointing to Lyra (the player)."
+    },
+    {
+      "name": "swarm_size",
+      "type": "int",
+      "default": "8",
+      "description": "Number of phantom consensus hunters active in the stellar ruin."
+    },
+    {
+      "name": "base_speed",
+      "type": "float",
+      "default": "6.5",
+      "description": "Base movement velocity of the Silence hunters."
+    },
+    {
+      "name": "consensus_update_interval",
+      "type": "float",
+      "default": "0.1",
+      "description": "Frequency in seconds to re-evaluate the shared consensus blackboard."
+    }
+  ],
+  "dependencies": [
+    "CharacterBody3D (Lyra)",
+    "NavigationServer3D",
+    "World3D Navigation Mesh"
+  ],
+  "verdict": "A brilliant mechanical translation of self-loss where you must actively feed your past to the hunters just to buy enough time to breathe.",
+  "impact": "It forces players to weaponize their own forgotten history, turning inventory management into a desperate tactical sacrifice where every dropped memory shard is a piece of soul traded for raw survival seconds.",
+  "score": 92,
+  "inventedAt": "2026-12-27T07:57:23.365Z"
+}

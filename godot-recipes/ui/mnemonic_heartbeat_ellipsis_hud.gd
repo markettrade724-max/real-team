@@ -1,64 +1,64 @@
 class_name MnemonicHeartbeatEllipsisHUD
 extends Control
 
-@export var identity_integrity: float = 1.0 : set = _set_identity_integrity
-@export var pulse_speed: float = 2.0
-@export var audio_bus_name: String = "Master"
+@export var memory_sentence: String = "I remember the weight of the stars against my hands."
+@export var corruption_level: float = 0.0
+@export var pulse_speed: float = 4.0
 
-var _time_passed: float = 0.0
-var _audio_bus_idx: int = 0
-var _chromatic_intensity: float = 0.0
+var _time_accumulator: float = 0.0
+var _font: Font
 
 func _ready() -> void:
-	set_process(true)
-	_audio_bus_idx = AudioServer.get_bus_index(audio_bus_name)
+	_font = ThemeDB.fallback_font
+	mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 func _process(delta: float) -> void:
-	_time_passed += delta * pulse_speed
-	var audio_peak: float = AudioServer.get_bus_peak_volume_left_db(_audio_bus_idx, 0)
-	var normalized_peak: float = db_to_linear(audio_peak)
-	
-	_chromatic_intensity = lerp(_chromatic_intensity, (1.0 - identity_integrity) + (normalized_peak * 0.5), delta * 5.0)
-	queue_redraw()
-
-func _set_identity_integrity(value: float) -> void:
-	identity_integrity = clampf(value, 0.0, 1.0)
+	_time_accumulator += delta * (pulse_speed + corruption_level * 6.0)
 	queue_redraw()
 
 func _draw() -> void:
-	var center: Vector2 = size * 0.5
-	var base_radius: float = minf(size.x, size.y) * 0.4
-	var pulse: float = sin(_time_passed * 6.28318) * 15.0 * identity_integrity
-	var rings: int = int(lerp(2.0, 8.0, identity_integrity))
+	var corrupted_text := _generate_corrupted_text(memory_sentence, corruption_level)
+	var font_size := 24
+	var text_size := _font.get_string_size(corrupted_text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
+	var draw_pos := Vector2(64, size.y - 96)
 	
-	for i in range(rings):
-		var radius: float = (base_radius + (i * 30.0) + pulse) * identity_integrity
-		if radius <= 0.0:
-			continue
-		
-		var alpha: float = (float(rings - i) / float(rings)) * identity_integrity
-		var color: Color = Color(1.0 - alpha, alpha, 0.8, alpha * 0.7)
-		
-		_draw_fractured_ellipse(center, Vector2(radius, radius * 0.75), color, 4 + i)
-		
-	if _chromatic_intensity > 0.1:
-		_draw_chromatic_aberration(center, base_radius, _chromatic_intensity)
+	var shake_offset := Vector2(
+		cos(_time_accumulator * 13.0) * corruption_level * 8.0,
+		sin(_time_accumulator * 17.0) * corruption_level * 8.0
+	)
+	
+	var alpha := clamp(1.0 - (corruption_level * 0.5), 0.2, 1.0)
+	var text_color := Color(0.9, 0.95, 1.0, alpha)
+	if corruption_level > 0.7:
+		text_color = Color(1.0, 0.3, 0.2, alpha)
+	
+	draw_string(_font, draw_pos + shake_offset, corrupted_text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, text_color)
+	
+	var urgency_bar_width := size.x - 128.0
+	var bar_pos := draw_pos + Vector2(0, 16)
+	draw_line(bar_pos, bar_pos + Vector2(urgency_bar_width, 0), Color(0.2, 0.2, 0.3, 0.8), 2.0)
+	
+	var current_fill := urgency_bar_width * clamp(corruption_level, 0.0, 1.0)
+	draw_line(bar_pos, bar_pos + Vector2(current_fill, 0), Color(1.0, 0.2, 0.4, 0.9), 4.0)
 
-func _draw_fractured_ellipse(center: Vector2, radius: Vector2, color: Color, segments: int) -> void:
-	var points: PackedVector2Array = PackedVector2Array()
-	var angle_step: float = TAU / float(segments)
+func _generate_corrupted_text(source: String, factor: float) -> String:
+	if factor <= 0.0:
+		return source
 	
-	for i in range(segments + 1):
-		var angle: float = i * angle_step
-		var jitter: float = randf_range(0.95, 1.05) if identity_integrity < 0.5 else 1.0
-		var pt: Vector2 = center + Vector2(cos(angle) * radius.x * jitter, sin(angle) * radius.y * jitter)
-		points.append(pt)
+	var chars := source.split("")
+	var collapse_count := int(float(chars.size()) * clamp(factor, 0.0, 1.0))
+	var result := ""
 	
-	for i in range(points.size() - 1):
-		if i % 2 == 0:
-			draw_line(points[i], points[i + 1], color, 2.0, true)
-
-func _draw_chromatic_aberration(center: Vector2, radius: float, intensity: float) -> void:
-	var offset: Vector2 = Vector2(randf_range(-1.0, 1.0), randf_range(-1.0, 1.0)) * intensity * 10.0
-	var glitch_color: Color = Color(1.0, 0.0, 0.2, 0.3 * intensity)
-	draw_arc(center + offset, radius * 1.2, 0.0, TAU, 16, glitch_color, 1.5, true)
+	var seed_val := int(_time_accumulator * 2.0) % max(1, chars.size())
+	for i in range(chars.size()):
+		if i >= chars.size() - collapse_count:
+			if (i + seed_val) % 3 == 0:
+				result += "."
+			elif (i + seed_val) % 3 == 1:
+				result += "…"
+			else:
+				result += " "
+		else:
+			result += chars[i]
+			
+	return result
