@@ -1,31 +1,31 @@
 {
-  "runId": "2026-12-27T1416",
-  "mode": "inventor",
-  "success": false,
-  "timestamp": "2026-12-27T14:16:22.654Z",
-  "totalDuration": "13ms",
+  "runId": "2026-12-28T0858",
+  "mode": "screenplay-production",
+  "success": true,
+  "timestamp": "2026-12-28T09:06:44.897Z",
+  "totalDuration": "517.7s",
   "budget": {
-    "total": 40,
+    "total": 10,
     "limit": 40,
-    "left": 0,
+    "left": 30,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 20,
+        "total": 10,
         "limit": 20,
-        "left": 0,
-        "exhausted": true,
+        "left": 10,
+        "exhausted": false,
         "library": 0,
-        "agents": 16
+        "agents": 10
       },
       {
         "key": "KEY_2",
-        "total": 20,
+        "total": 0,
         "limit": 20,
-        "left": 0,
-        "exhausted": true,
+        "left": 20,
+        "exhausted": false,
         "library": 0,
-        "agents": 14
+        "agents": 0
       }
     ]
   },
@@ -35,18 +35,64 @@
     "percent": "100%"
   },
   "series": {
-    "episodes": 57,
-    "next": 61
+    "episodes": 58,
+    "next": 62
   },
   "progress": {
-    "nextEpisode": 61,
-    "totalEpisodes": 61,
+    "nextEpisode": 62,
+    "totalEpisodes": 62,
     "gamesDone": 1
   },
-  "agents": {},
+  "agents": {
+    "screenplay": {
+      "success": true,
+      "duration": "—",
+      "error": null
+    },
+    "voice": {
+      "success": true,
+      "duration": "1ms",
+      "error": null
+    },
+    "scene": {
+      "success": true,
+      "duration": "1ms",
+      "error": null
+    },
+    "visual": {
+      "success": true,
+      "duration": "16.3s",
+      "error": null
+    },
+    "subtitle": {
+      "success": true,
+      "duration": "0ms",
+      "error": null
+    },
+    "music": {
+      "success": true,
+      "duration": "5ms",
+      "error": null
+    },
+    "edit": {
+      "success": true,
+      "duration": "295.4s",
+      "error": null
+    },
+    "trailer": {
+      "success": true,
+      "duration": "25.3s",
+      "error": null
+    },
+    "upload": {
+      "success": true,
+      "duration": "22ms",
+      "error": null
+    }
+  },
   "summary": {
-    "total": 0,
-    "passed": 0,
+    "total": 9,
+    "passed": 9,
     "failed": 0
   }
 }
