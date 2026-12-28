@@ -1,22 +1,22 @@
 {
-  "runId": "2026-12-28T0858",
+  "runId": "2026-12-28T1347",
   "mode": "screenplay-production",
-  "success": true,
-  "timestamp": "2026-12-28T09:06:44.897Z",
-  "totalDuration": "517.7s",
+  "success": false,
+  "timestamp": "2026-12-28T13:48:27.189Z",
+  "totalDuration": "49.7s",
   "budget": {
-    "total": 10,
+    "total": 13,
     "limit": 40,
-    "left": 30,
+    "left": 27,
     "keys": [
       {
         "key": "KEY_1",
-        "total": 10,
+        "total": 13,
         "limit": 20,
-        "left": 10,
+        "left": 7,
         "exhausted": false,
         "library": 0,
-        "agents": 10
+        "agents": 13
       },
       {
         "key": "KEY_2",
@@ -35,64 +35,24 @@
     "percent": "100%"
   },
   "series": {
-    "episodes": 58,
-    "next": 62
+    "episodes": 57,
+    "next": 61
   },
   "progress": {
-    "nextEpisode": 62,
-    "totalEpisodes": 62,
+    "nextEpisode": 61,
+    "totalEpisodes": 61,
     "gamesDone": 1
   },
   "agents": {
     "screenplay": {
-      "success": true,
+      "success": false,
       "duration": "—",
-      "error": null
-    },
-    "voice": {
-      "success": true,
-      "duration": "1ms",
-      "error": null
-    },
-    "scene": {
-      "success": true,
-      "duration": "1ms",
-      "error": null
-    },
-    "visual": {
-      "success": true,
-      "duration": "16.3s",
-      "error": null
-    },
-    "subtitle": {
-      "success": true,
-      "duration": "0ms",
-      "error": null
-    },
-    "music": {
-      "success": true,
-      "duration": "5ms",
-      "error": null
-    },
-    "edit": {
-      "success": true,
-      "duration": "295.4s",
-      "error": null
-    },
-    "trailer": {
-      "success": true,
-      "duration": "25.3s",
-      "error": null
-    },
-    "upload": {
-      "success": true,
-      "duration": "22ms",
-      "error": null
+      "error": "Gemini API failed: got status: 503 Service Unavailable. {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     }
   },
   "summary": {
-    "total": 9,
-    "passed": 9,
-    "failed": 0
+    "total": 1,
+    "passed": 0,
+    "failed": 1
   }
 }
