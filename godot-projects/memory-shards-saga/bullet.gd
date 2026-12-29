@@ -7,6 +7,8 @@ var direction: Vector3 = Vector3.FORWARD # Will be set by the weapon
 
 func _ready():
 	gravity_scale = 0.0
+	contact_monitor = true
+	max_contacts_reported = 4
 
 	# Set collision layer as specified (layer 4)
 	set_collision_layer_value(4, true) # This bullet is on layer 4
@@ -31,8 +33,6 @@ func _on_body_entered(body: Node3D):
 		# Attempt to call a 'take_damage' method on the enemy
 		if body.has_method("take_damage"):
 			body.take_damage(damage)
-		# Optional: print for debugging
-		# print("Bullet hit enemy: %s, dealt %f damage." % [body.name, damage])
 
 	# The bullet should disappear after hitting something
 	# Check if the node is still in the tree before attempting to free it
