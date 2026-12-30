@@ -1,75 +1,40 @@
 {
-  "date": "2026-12-29",
-  "total": 9,
+  "date": "2026-12-30",
+  "total": 4,
   "limit": 20,
   "library": 0,
-  "agents": 9,
+  "agents": 4,
   "exhausted": false,
   "log": [
     {
-      "time": "08:55:08",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "08:46:51",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 1,
-      "left": 19
+      "left": 19,
+      "errorType": "503"
     },
     {
-      "time": "08:55:12",
-      "caller": "code-agent-fix",
+      "time": "08:47:22",
+      "caller": "screenplay-agent",
       "success": true,
       "total": 2,
       "left": 18
     },
     {
-      "time": "08:55:13",
-      "caller": "code-agent-fix",
+      "time": "08:47:33",
+      "caller": "screenplay-agent",
       "success": false,
       "total": 3,
       "left": 17,
       "errorType": "503"
     },
     {
-      "time": "08:55:46",
-      "caller": "code-agent-fix",
-      "success": true,
+      "time": "08:48:09",
+      "caller": "screenplay-agent",
+      "success": false,
       "total": 4,
-      "left": 16
-    },
-    {
-      "time": "13:13:02",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 5,
-      "left": 15
-    },
-    {
-      "time": "13:13:03",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 6,
-      "left": 14
-    },
-    {
-      "time": "13:13:07",
-      "caller": "code-agent-fix",
-      "success": true,
-      "total": 7,
-      "left": 13
-    },
-    {
-      "time": "15:39:29",
-      "caller": "code-agent-fix",
-      "success": false,
-      "total": 8,
-      "left": 12,
-      "errorType": "503"
-    },
-    {
-      "time": "15:40:00",
-      "caller": "code-agent-fix",
-      "success": false,
-      "total": 9,
-      "left": 11,
+      "left": 16,
       "errorType": "503"
     }
   ]
