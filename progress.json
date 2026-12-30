@@ -1,13 +1,13 @@
 {
   "version": "1.1",
-  "updatedAt": "2026-12-29T15:40:01.146Z",
+  "updatedAt": "2026-12-30T12:39:15.122Z",
   "current": {
     "type": "episode",
     "episode": 61,
     "id": null,
     "startedAt": "2026-12-23T14:41:23.150Z",
-    "updatedAt": "2026-12-29T15:40:01.146Z",
-    "failReason": "game-fix-failed"
+    "updatedAt": "2026-12-30T12:39:15.122Z",
+    "failReason": "production-failed: Timeout after 600s"
   },
   "series": {
     "nextEpisode": 61,
@@ -1755,16 +1755,32 @@
       },
       "61": {
         "status": "failed",
-        "completedSteps": [],
-        "pendingSteps": [
+        "completedSteps": [
           "backbone",
           "scenes",
           "dialogue"
         ],
-        "data": {},
+        "pendingSteps": [],
+        "data": {
+          "backbone": {
+            "savedAt": "2026-12-30T12:27:40.467Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "scenes": {
+            "savedAt": "2026-12-30T12:28:16.633Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          },
+          "dialogue": {
+            "savedAt": "2026-12-30T12:28:38.553Z",
+            "title": "Shattered Horizon",
+            "summary": null
+          }
+        },
         "startedAt": "2026-12-23T14:41:23.150Z",
         "completedAt": null,
-        "failReason": "game-fix-failed"
+        "failReason": "production-failed: Timeout after 600s"
       }
     }
   },
